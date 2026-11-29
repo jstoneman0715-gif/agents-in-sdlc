@@ -1,15 +1,123 @@
 {
-  "lastUpdated": "2026-11-28T19:33:00.357Z",
+  "lastUpdated": "2026-11-29T06:20:11.567Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "Ex-UFC Champion Makes Bold Suggestion for Conor McGregor’s Next Opponent",
+      "description": "Former two-division UFC champion Henry Cejudo made a bold suggestion for Conor McGregor's opponent when he is medically cleared to return. The post Ex-UFC Champion Makes Bold Suggestion for Conor McGregor’s Next Opponent appeared first on HEAVY.",
+      "url": "https://heavy.com/sports/ufc/ufc-champion-suggestion-conor-mcgregor-next-opponent/",
+      "image": "/fightonomics/agents/mma-news-updater/images/ex-ufc-champion-makes-bold-suggestion-for-conor-mcgregor-s-next-opponent-1795933210292.jpeg",
+      "source": "Heavy.com",
+      "publishedAt": "2026-11-28T06:14:55Z",
+      "author": "Giancarlo Aulino"
+    },
+    {
+      "title": "RAF 15 Results: Cejudo vs. Song",
+      "description": "Arman Tsarukyan, Anthony Pettis clash for title in RAF 15 co-main event",
+      "url": "https://www.mmafighting.com/raf-wrestling/523674/raf-15-results-cejudo-vs-song",
+      "image": "/fightonomics/agents/mma-news-updater/images/raf-15-results-cejudo-vs-song-1795933210294.jpeg",
+      "source": "MMA Fighting",
+      "publishedAt": "2026-11-28T05:00:00Z",
+      "author": "Jed Meshew"
+    },
+    {
+      "title": "Midnight Mania: MORE City Kickboxing Drama!",
+      "description": "Bringing you the weird and wild from the world of MMA each and every weeknight!",
+      "url": "https://www.mmamania.com/ufc-news/488812/ex-city-kickboxing-fighter-threatens-to-expose-them-properly-as-gym-drama-ramps-up",
+      "image": "/fightonomics/agents/mma-news-updater/images/midnight-mania-more-city-kickboxing-drama-1795933210295.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-11-28T04:59:00Z",
+      "author": "Andrew Richardson"
+    },
+    {
+      "title": "Top Prospect Elijah Smith Confirms New UFC Contract",
+      "description": "Elijah Smith thought there was a chance he wasn’t going to be re-signed by Ultimate Fighting Championship (UFC), but just a few weeks after becoming the first fighter to knock out Davey Grant he has a new contract to call his own. There’s no debate that Smith…",
+      "url": "https://www.mmamania.com/latest-news/488762/top-prospect-elijah-smith-confirms-new-ufc-contract-i-played-my-cards-right",
+      "image": "/fightonomics/agents/mma-news-updater/images/top-prospect-elijah-smith-confirms-new-ufc-contract-1795933210296.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-11-28T01:30:00Z",
+      "author": "Dan Hiergesell"
+    },
+    {
+      "title": "Could punch machine have role in Tyson Fury vs. Anthony Joshua?",
+      "description": "Anthony Joshua's promoter, Eddie Hearn, is pushing for a punch machine to decide if Joshua or Tyson Fury walks to the ring first for their bout Dec. 11.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/11/27/could-tyson-fury-vs-anthony-joshua-event-include-punch-machine/92981692007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/could-punch-machine-have-role-in-tyson-fury-vs-anthony-joshua-1795933210297.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-11-28T01:00:39Z",
+      "author": "Josh Peter"
+    },
+    {
+      "title": "From backyard brawls to GTA VI: ‘Dada 5000’ takes BKB, West Perrine to the gaming world",
+      "description": "Long before Dhafir “Dada 5000” Harris found himself surrounded by cameras recording his movements for “Grand Theft Auto VI,” he was building a reputation in a South Florida backyard, convinced that bare-knuckle fighting could offer opportunities to people who…",
+      "url": "https://www.sherdog.com/news/articles/From-backyard-brawls-to-GTA-VI-Dada-5000-takes-BKB-West-Perrine-to-the-gaming-world-203766",
+      "image": "/fightonomics/agents/mma-news-updater/images/from-backyard-brawls-to-gta-vi-dada-5000-takes-bkb-west-perrine-to-the-gaming-world-1795933210298.jpeg",
+      "source": "Sherdog.com",
+      "publishedAt": "2026-11-28T00:12:57Z",
+      "author": "Christian Stein"
+    },
+    {
+      "title": "Song Yadong welcomes Merab Dvalishvili fight if not granted UFC title shot",
+      "description": "Song Yadong is willing to fight former champ Merab Dvalishvili if UFC opts to book Petr Yan vs. Sean O'Malley 2.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/11/27/song-yadong-targets-merab-dvalishvili-not-ufc-title-shot/92983455007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/song-yadong-welcomes-merab-dvalishvili-fight-if-not-granted-ufc-title-shot-1795933210299.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-11-28T00:00:54Z",
+      "author": "Mike Bohn"
+    },
+    {
+      "title": "Queen Bee Jackson Hole mom, 46, shared VERY sexy note from lustful husband while running for governor. Now her alleged fondness for Tito's vodka has engulfed her in scandal",
+      "description": "Rebecca Bextel seemed to have it all. A devoted husband, four happy children and a gorgeous $2.2million home in plush Jackson, Wyoming.",
+      "url": "https://www.dailymail.com/news/article-16326957/jackson-hole-mom-sexy-note-vodka-scandal.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/queen-bee-jackson-hole-mom-46-shared-very-sexy-note-from-lustful-husband-while-running-for-governor-now-her-alleged-fondness-for-tito-s-vodka-has-engulfed-her-in-scandal-1795933210300.jpeg",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-11-27T23:29:43Z",
+      "author": "Perkin Amalaraj"
+    },
+    {
+      "title": "Reports: Tyson Fury cleared to fight after confusion over schizophrenia claim",
+      "description": "Tyson Fury has been cleared to fight Anthony Joshua at the same time Tyson's wife retracted her claim Tyson Fury had been diagnosed with schizophrenia.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/11/27/tyson-fury-cleared-boxing-after-schizophrenia-claim/92981291007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/reports-tyson-fury-cleared-to-fight-after-confusion-over-schizophrenia-claim-1795933210302.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-11-27T23:01:13Z",
+      "author": "Josh Peter"
+    },
+    {
+      "title": "Ex-UFC champ Henry Cejudo reflects on heartbreaking sudden death of famed coach Eddie Cha",
+      "description": "Fight Ready MMA striking coach Eddie Cha passes away at 53",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_23665f7a-932f-4846-9062-49c80ffe7ab8",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-11-27T22:27:53Z",
+      "author": null
+    },
+    {
+      "title": "Video: Former GLORY champ Tyjani Beztati marches toward UFC with another quick TKO",
+      "description": "Tyjani rose to the top of the kickboxing world – and now he looks to do the same in MMA.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/mma/2026/11/27/tyjani-beztati-vs-khamidjon-akhunov-video-glory/92981865007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/video-former-glory-champ-tyjani-beztati-marches-toward-ufc-with-another-quick-tko-1795933210304.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-11-27T21:45:30Z",
+      "author": "Nolan King"
+    },
+    {
+      "title": "DHS chief Markwayne Mullin regrets leaving Senate as White House aides sour on him: sources",
+      "description": "The former Oklahoma senator has privately expressed regret about leaving Congress.",
+      "url": "https://nypost.com/2026/11/27/us-news/dhs-chief-markwayne-mullin-expresses-regret-on-leaving-senate-as-white-house-aides-sour-on-him-sources/",
+      "image": "/fightonomics/agents/mma-news-updater/images/dhs-chief-markwayne-mullin-regrets-leaving-senate-as-white-house-aides-sour-on-him-sources-1795933210305.jpeg",
+      "source": "New York Post",
+      "publishedAt": "2026-11-27T21:45:03Z",
+      "author": "Emily Goodin, Steven Nelson, Marisa Schultz"
+    },
+    {
       "title": "Cody Garbrandt confirms UFC 'farewell' fight planned for Cleveland",
       "description": "Cody Garbrandt says he will make his final walk to the UFC cage at February's event in Cleveland.",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/11/27/cody-garbrandts-confirms-ufc-retirement-fight-planned-cleveland/92981556007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/cody-garbrandt-confirms-ufc-farewell-fight-planned-for-cleveland-1795894377678.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/cody-garbrandt-confirms-ufc-farewell-fight-planned-for-cleveland-1795933210305.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-11-27T19:15:45Z",
       "author": "Mike Bohn"
@@ -18,7 +126,7 @@
       "title": "Swiggy executive packs a punch in Dubai boxing ring",
       "description": "Swiggy executive and Kerala boxer Praveen M lost a close WBC Asia Silver title bout in Dubai to unbeaten Uzbek Jonibek Khamidjonov by decision.",
       "url": "https://timesofindia.indiatimes.com/city/kochi/swiggy-executive-packs-a-punch-in-dubai-boxing-ring/articleshow/136232139.cms",
-      "image": "/fightonomics/agents/mma-news-updater/images/swiggy-executive-packs-a-punch-in-dubai-boxing-ring-1795894377679.png",
+      "image": "/fightonomics/agents/mma-news-updater/images/swiggy-executive-packs-a-punch-in-dubai-boxing-ring-1795933210306.png",
       "source": "The Times of India",
       "publishedAt": "2026-11-27T19:10:10Z",
       "author": "Vishal Menon"
@@ -27,7 +135,7 @@
       "title": "ONE Friday Fights 180 Co-Main Event Result: Saencherngnoi’s Punching Frenzy Overwhelms Petthanawat",
       "description": "The Sor Prasobchok warrior had a debut to remember on the global stage in Bangkok on November 27.",
       "url": "https://www.onefc.com/news/one-friday-fights-180-co-main-event-result-saencherngnois-punching-frenzy-overwhelms-petthanawat/",
-      "image": "/fightonomics/agents/mma-news-updater/images/one-friday-fights-180-co-main-event-result-saencherngnoi-s-punching-frenzy-overwhelms-petthanawat-1795894377680.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/one-friday-fights-180-co-main-event-result-saencherngnoi-s-punching-frenzy-overwhelms-petthanawat-1795933210306.jpeg",
       "source": "Onefc.com",
       "publishedAt": "2026-11-27T16:50:49Z",
       "author": "Bear Frazer"
@@ -36,7 +144,7 @@
       "title": "Netflix forced to edit Tyson Fury documentary after medical board debunks bogus schizophrenia claim",
       "description": "The Tyson Fury vs. Anthony Joshua super fight scheduled for Dec. 11 in Cardiff, Wales, was recently put in jeopardy by claims that Fury was schizophrenic, based on comments from his wife, Paris Fury, that surfaced in a Netflix documentary chronicling “The Gyp…",
       "url": "https://www.mmamania.com/boxing/488738/netflix-forced-edit-tyson-fury-documentary-medical-board-debunks-bogus-schizophrenia-claim",
-      "image": "/fightonomics/agents/mma-news-updater/images/netflix-forced-to-edit-tyson-fury-documentary-after-medical-board-debunks-bogus-schizophrenia-claim-1795894377681.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/netflix-forced-to-edit-tyson-fury-documentary-after-medical-board-debunks-bogus-schizophrenia-claim-1795933210307.jpeg",
       "source": "MMA Mania",
       "publishedAt": "2026-11-27T16:45:39Z",
       "author": "Jesse Holland"
@@ -45,7 +153,7 @@
       "title": "UFC Saudi Arabia gets late middleweight addition",
       "description": "A battle between rising middleweights has been added to UFC Saudi Arabia.",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/11/27/ufc-saudi-arabia-gets-late-addition-lineup-full-card/92977909007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-saudi-arabia-gets-late-middleweight-addition-1795894377681.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-saudi-arabia-gets-late-middleweight-addition-1795933210308.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-11-27T16:45:35Z",
       "author": "Farah Hannoun"
@@ -54,7 +162,7 @@
       "title": "Mania Mailbag: Is Joshua Van the best champ we’ve got right now?",
       "description": "You asked we answered!",
       "url": "https://www.mmamania.com/mma-mailbag-questions-answers-ufc/488259/mania-mailbag-is-joshua-van-the-best-champ-weve-got-right-now",
-      "image": "/fightonomics/agents/mma-news-updater/images/mania-mailbag-is-joshua-van-the-best-champ-we-ve-got-right-now-1795894377682.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/mania-mailbag-is-joshua-van-the-best-champ-we-ve-got-right-now-1795933210309.jpeg",
       "source": "MMA Mania",
       "publishedAt": "2026-11-27T16:10:58Z",
       "author": "Tim Edwards"
@@ -63,7 +171,7 @@
       "title": "Eugene Bareman doubts UFC would strip Carlos Ulberg for not fighting Navajo Stirling",
       "description": "Eugene Bareman expects UFC to understand his stance on Carlos Ulberg and Navajo Stirling not fighting.",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/11/27/coach-ufc-wouldnt-strip-carlos-ulberg-for-not-facing-navajo-stirling/92976680007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/eugene-bareman-doubts-ufc-would-strip-carlos-ulberg-for-not-fighting-navajo-stirling-1795894377682.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/eugene-bareman-doubts-ufc-would-strip-carlos-ulberg-for-not-fighting-navajo-stirling-1795933210309.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-11-27T15:31:04Z",
       "author": "Farah Hannoun"
@@ -72,118 +180,10 @@
       "title": "Artem Lobov open to reconcile with Conor McGregor but ‘he did things while this whole court case was going on that I can’t forgive’",
       "description": "Artem Lobov accused Conor McGregor of sending people to burn his car, threaten his mother",
       "url": "https://www.mmafighting.com/ufc/523605/artem-lobov-open-to-reconcile-with-conor-mcgregor-but-he-did-things-while-this-whole-court-case-was-going-on-that-i-cant-forgive",
-      "image": "/fightonomics/agents/mma-news-updater/images/artem-lobov-open-to-reconcile-with-conor-mcgregor-but-he-did-things-while-this-whole-court-case-was-going-on-that-i-can-t-forgive-1795894377683.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/artem-lobov-open-to-reconcile-with-conor-mcgregor-but-he-did-things-while-this-whole-court-case-was-going-on-that-i-can-t-forgive-1795933210310.jpeg",
       "source": "MMA Fighting",
       "publishedAt": "2026-11-27T15:00:00Z",
       "author": "Guilherme Cruz"
-    },
-    {
-      "title": "Israel Adesanya facing many obstacles to end 'nightmare' UFC skid, says analyst",
-      "description": "Alan Jouban sees former champ Israel Adesanya's bout vs. Shara Magomedov as a significant fight for his career.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/11/27/ufc-saudi-arabia-israel-adesanya-losing-skid-nightmare-pressure/92948094007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesanya-facing-many-obstacles-to-end-nightmare-ufc-skid-says-analyst-1795894377684.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-11-27T14:15:34Z",
-      "author": "Mike Bohn"
-    },
-    {
-      "title": "Open Thread: Friday, November 27",
-      "description": "﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿Your daily source for off topic chatter with the MMA Mania faithful.",
-      "url": "https://www.mmamania.com/daily_mania_ufc_mma/488256/open-thread-friday-november-27",
-      "image": "/fightonomics/agents/mma-news-updater/images/open-thread-friday-november-27-1795894377684.jpeg",
-      "source": "MMA Mania",
-      "publishedAt": "2026-11-27T14:05:00Z",
-      "author": "Tim Edwards"
-    },
-    {
-      "title": "Manel Kape warns Joshua Van his time is coming at UFC 336: ‘It’s the end of the road’",
-      "description": "Manel Kape believes he’s ‘levels’ better than Joshua Van",
-      "url": "https://www.mmafighting.com/ufc/521741/manel-kape-warns-joshua-van-his-time-is-coming-at-ufc-336-its-the-end-of-the-road",
-      "image": "/fightonomics/agents/mma-news-updater/images/manel-kape-warns-joshua-van-his-time-is-coming-at-ufc-336-it-s-the-end-of-the-road-1795894377684.jpeg",
-      "source": "MMA Fighting",
-      "publishedAt": "2026-11-27T14:00:00Z",
-      "author": "Jed Meshew"
-    },
-    {
-      "title": "Joe Rogan explains why a 13-time jiu-jitsu world champion has failed in the UFC",
-      "description": "Marcus ‘Buchecha’ Almeida has yet to record a win in the UFC. The Brazilian is one of the most successful jiu-jitsu practitioners, having become a 13-time world champion in the grappling discipline.",
-      "url": "https://www.hitc.com/joe-rogan-explains-why-a-13-time-jiu-jitsu-world-champion-has-failed-in-the-ufc/",
-      "image": "/fightonomics/agents/mma-news-updater/images/joe-rogan-explains-why-a-13-time-jiu-jitsu-world-champion-has-failed-in-the-ufc-1795894377685.jpeg",
-      "source": "HITC - Football, Gaming, Movies, TV, Music",
-      "publishedAt": "2026-11-27T13:36:09Z",
-      "author": "Harvey Leonard"
-    },
-    {
-      "title": "‘I Should Have Tried to Break the Bank’ — Lakers Champion Dwight Howard Regrets Chasing NBA Rings Over Bigger Paydays",
-      "description": "Dwight Howard was inducted into the Naismith Basketball Hall of Fame in 2025 and announced his retirement in March, roughly four years after his last NBA game. Now the former Orlando Magic and Los Angeles Lakers center is taking stock of what drove him throug…",
-      "url": "https://www.profootballnetwork.com/nba/dwight-howard-regrets-chasing-nba-rings-over-bigger-paydays/",
-      "image": "/fightonomics/agents/mma-news-updater/images/i-should-have-tried-to-break-the-bank-lakers-champion-dwight-howard-regrets-chasing-nba-rings-over-bigger-paydays-1795894377685.jpeg",
-      "source": "Pro Football Network",
-      "publishedAt": "2026-11-27T13:21:11Z",
-      "author": "Mohamed Rizvi"
-    },
-    {
-      "title": "‘That Money Is Gone,’ ‘I Cried’ – Dwight Howard Emotionally Revisits Million-Dollar Scam During His Attempt To Buy WNBA’s Atlanta Dream",
-      "description": "In April 2025, a federal judge in New York sentenced Georgia businessman Calvin Darden Jr. to more than 12 years in prison over a fraudulent scheme involving a purported purchase of the Atlanta Dream.",
-      "url": "https://www.profootballnetwork.com/nba/dwight-howard-atlanta-dream-scam/",
-      "image": "/fightonomics/agents/mma-news-updater/images/that-money-is-gone-i-cried-dwight-howard-emotionally-revisits-million-dollar-scam-during-his-attempt-to-buy-wnba-s-atlanta-dream-1795894377685.jpeg",
-      "source": "Pro Football Network",
-      "publishedAt": "2026-11-27T13:18:37Z",
-      "author": "Mohamed Rizvi"
-    },
-    {
-      "title": "Amir Albazi says he's 'nightmare' matchup for UFC flyweight legend",
-      "description": "What's next for Alexandre Pantoja in the UFC flyweight division? Amir Albazi is right here.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/11/27/amir-albazi-says-nightmare-ufc-matchup-alexandre-pantoja/92962677007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/amir-albazi-says-he-s-nightmare-matchup-for-ufc-flyweight-legend-1795894377686.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-11-27T13:02:12Z",
-      "author": "Mike Bohn"
-    },
-    {
-      "title": "Morning Report: Chael Sonnen suggests radical interpretation of existing eye poke rules",
-      "description": "Chael Sonnen digs into the MMA rule book",
-      "url": "https://www.mmafighting.com/ufc/523455/morning-report-chael-sonnen-suggests-radical-interpretation-of-existing-eye-poke-rules",
-      "image": "/fightonomics/agents/mma-news-updater/images/morning-report-chael-sonnen-suggests-radical-interpretation-of-existing-eye-poke-rules-1795894377686.jpeg",
-      "source": "MMA Fighting",
-      "publishedAt": "2026-11-27T13:00:00Z",
-      "author": "Alexander K. Lee"
-    },
-    {
-      "title": "Sawada Vs. Nikolakakos World Title Fight Postponed, Wajima Vs. Siasarani Elevated To ONE SAMURAI 6 Main Event",
-      "description": "The December 2 card gets reshuffled after Nikolakakos suffers an injury.",
-      "url": "https://www.onefc.com/news/sawada-vs-nikolakakos-world-title-fight-postponed-wajima-vs-siasarani-elevated-to-one-samurai-6-main-event/",
-      "image": "/fightonomics/agents/mma-news-updater/images/sawada-vs-nikolakakos-world-title-fight-postponed-wajima-vs-siasarani-elevated-to-one-samurai-6-main-event-1795894377686.jpeg",
-      "source": "Onefc.com",
-      "publishedAt": "2026-11-27T08:35:30Z",
-      "author": "Vijay Kumar"
-    },
-    {
-      "title": "CORTIS舞台遭導播放槍！《REDRED》開場鏡頭全錯位　MMA上傳「修正版」仍未道歉",
-      "description": "[FTNN新聞網]實習記者鄭巧薰／綜合報導韓國知名新人男團CORTIS15日出席MMA頒獎典禮，藉著《REDRED》成功拿下年度歌曲唱片大獎，引起粉絲熱議，不過，當他們在...",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_282fd8c0-b587-4aa1-9949-8620baa162a0",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-11-27T05:29:00Z",
-      "author": null
-    },
-    {
-      "title": "Carlos Prates vows to make Michael Morales ‘look like a wrestler’ at UFC 336",
-      "description": "Carlos Prates scoffed at Michael Morales’ prediction for their upcoming title fight.",
-      "url": "https://www.sherdog.com/news/news/Carlos-Prates-vows-to-make-Michael-Morales-look-like-a-wrestler-at-UFC-336-203761",
-      "image": "/fightonomics/agents/mma-news-updater/images/carlos-prates-vows-to-make-michael-morales-look-like-a-wrestler-at-ufc-336-1795894377688.jpeg",
-      "source": "Sherdog.com",
-      "publishedAt": "2026-11-27T05:12:58Z",
-      "author": "Sayan Nag"
-    },
-    {
-      "title": "The Inner Circle 40 And ONE Friday Fights 180 – Results And Highlights For Every Fight",
-      "description": "We're reporting to you live from the world-famous Lumpinee Stadium. Join us!",
-      "url": "https://www.onefc.com/news/the-inner-circle-40-and-one-friday-fights-180-results-and-highlights-for-every-fight/",
-      "image": "/fightonomics/agents/mma-news-updater/images/the-inner-circle-40-and-one-friday-fights-180-results-and-highlights-for-every-fight-1795894377689.jpeg",
-      "source": "Onefc.com",
-      "publishedAt": "2026-11-27T05:06:54Z",
-      "author": "Bear Frazer"
     }
   ]
 }
