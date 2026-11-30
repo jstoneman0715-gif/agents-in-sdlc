@@ -1,10 +1,19 @@
 {
-  "lastUpdated": "2026-11-29T19:56:23.557Z",
+  "lastUpdated": "2026-11-30T06:59:56.496Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
+    {
+      "title": "Zuckerberg Over Bruce Lee? Sonnen Claims Meta CEO ‘Not An Easy Fight’",
+      "description": "Mark Zuckerberg continues to evolve as a grappler and mixed martial artist, but just how good is the current Meta CEO? Well, Zuckerberg has grown his skills exponentially over the years. The Facebook frontman first started off with grappling and some Brazilia…",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_fbe189dc-04cb-487e-b90c-16ac3214c1cc",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-11-28T20:00:00Z",
+      "author": null
+    },
     {
       "title": "Ex-UFC champ Henry Cejudo reflects on heartbreaking sudden death of famed coach Eddie Cha",
       "description": "Fight Ready MMA striking coach Eddie Cha passes away at 53",
@@ -84,15 +93,6 @@
       "image": null,
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-11-23T17:04:38Z",
-      "author": null
-    },
-    {
-      "title": "Conor McGregor returns to MMA training for final UFC fight",
-      "description": "Conor McGregor is currently out of action, recovering from his ACL injury surgery . Earlier this year, McGregor made his five-year-long MMA comeback against Max Holloway at UFC 329. However, his return did not go according to plan, as he suffered an ACL injur…",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_89e2a74b-2b29-45d2-b073-85b408cd6054",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-11-23T12:28:48Z",
       "author": null
     }
   ]
