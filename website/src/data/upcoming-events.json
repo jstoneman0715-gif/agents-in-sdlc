@@ -1,15 +1,51 @@
 {
-  "lastUpdated": "2026-12-05T06:43:16.934Z",
+  "lastUpdated": "2026-12-05T19:52:58.810Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "Mania Mailbag: Win or Lose, what’s Adesanya’s legacy?",
+      "description": "You asked we answered!",
+      "url": "https://www.mmamania.com/mma-mailbag-questions-answers-ufc/489299/mania-mailbag-win-or-lose-whats-adesanyas-legacy",
+      "image": "/fightonomics/agents/mma-news-updater/images/mania-mailbag-win-or-lose-what-s-adesanya-s-legacy-1796500375718.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-04T16:17:04Z",
+      "author": "Tim Edwards"
+    },
+    {
+      "title": "Israel Adesanya ‘a lot happier’ in his new training camp ahead of UFC Saudi Arabia: ‘I know it’s working’",
+      "description": "Israel Adesanya admits he’s in a much better place with his new training camp",
+      "url": "https://www.mmafighting.com/ufc/524281/israel-adesanya-a-lot-happier-in-his-new-training-camp-ahead-of-ufc-saudi-arabia-i-know-its-working",
+      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesanya-a-lot-happier-in-his-new-training-camp-ahead-of-ufc-saudi-arabia-i-know-it-s-working-1796500375718.jpeg",
+      "source": "MMA Fighting",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "author": "Damon Martin"
+    },
+    {
+      "title": "UFC 335 main event update after Charles Oliveira undergoes late medical procedure",
+      "description": "Charles Oliveira is still set to fight on December 12 despite requiring a dental procedure. The former lightweight champion is set to headline the final event of 2026, UFC 335 at the T-Mobile Arena in Las Vegas.",
+      "url": "https://www.hitc.com/ufc-335-main-event-update-after-charles-oliveira-undergoes-late-medical-procedure/",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-335-main-event-update-after-charles-oliveira-undergoes-late-medical-procedure-1796500375719.jpeg",
+      "source": "HITC - Football, Gaming, Movies, TV, Music",
+      "publishedAt": "2026-12-04T13:27:26Z",
+      "author": "Harvey Leonard"
+    },
+    {
+      "title": "UFC veterans in combat sports action Dec. 4-6",
+      "description": "Check out which veterans of the UFC are competing around the globe this weekend.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/04/ufc-veterans-fighting-regional-mma-bareknuckle-boxing-dec-4-6/93063909007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-veterans-in-combat-sports-action-dec-4-6-1796500375719.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-04T13:01:11Z",
+      "author": "Matthew Wells"
+    },
+    {
       "title": "Matt Riddle Talks MLW Opera Cup, Boxing Debut Fight & Big Baby News",
       "description": "Plus, the former WWE superstar speaks out on Bronson Reed's death.",
       "url": "https://www.tvinsider.com/1306878/mlw-wwe-matt-riddle-opera-cup-boxing-fight-baby-interview/",
-      "image": "/fightonomics/agents/mma-news-updater/images/matt-riddle-talks-mlw-opera-cup-boxing-debut-fight-big-baby-news-1796452995815.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/matt-riddle-talks-mlw-opera-cup-boxing-debut-fight-big-baby-news-1796500375720.jpeg",
       "source": "TVInsider",
       "publishedAt": "2026-12-03T13:53:01Z",
       "author": "Scott Fishman"
@@ -18,7 +54,7 @@
       "title": "Islam Dulatov reveals how Abus Magomedov shaped his career",
       "description": "Islam Dulatov hails Abus Magomedov’s contributions to his career.",
       "url": "https://www.sherdog.com/news/news/Islam-Dulatov-reveals-how-Abus-Magomedov-shaped-his-career-203837",
-      "image": "/fightonomics/agents/mma-news-updater/images/islam-dulatov-reveals-how-abus-magomedov-shaped-his-career-1796452995815.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/islam-dulatov-reveals-how-abus-magomedov-shaped-his-career-1796500375720.jpeg",
       "source": "Sherdog.com",
       "publishedAt": "2026-12-03T03:54:31Z",
       "author": "Sayan Nag"
@@ -27,7 +63,7 @@
       "title": "UFC Dallas’ Yair Rodriguez opens up about ‘rough’ 21-month layoff — ‘My income is through fighting’",
       "description": "Yair Rodriguez’s lengthy absence from the Octagon was not by choice. The former interim Ultimate Fighting Championship (UFC) Featherweight champion finally returns against Steve Garcia in the UFC Dallas main event on Jan. 16, 2027, inside American Airlines Ce…",
       "url": "https://www.mmamania.com/latest-news/489415/ufc-dallas-yair-rodriguez-opens-up-about-rough-21-month-layoff-my-income-is-through-fighting",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-dallas-yair-rodriguez-opens-up-about-rough-21-month-layoff-my-income-is-through-fighting-1796452995815.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-dallas-yair-rodriguez-opens-up-about-rough-21-month-layoff-my-income-is-through-fighting-1796500375720.jpeg",
       "source": "MMA Mania",
       "publishedAt": "2026-12-02T23:07:22Z",
       "author": "Alexander Behunin"
@@ -36,7 +72,7 @@
       "title": "Alex Pereira respects Sergei Pavlovich's power but questions his technique",
       "description": "Alex Pereira considers Sergei Pavlovich’s aggression and knockout power the biggest threats in their upcoming heavyweight clash at UFC 335.",
       "url": "https://www.sherdog.com/news/news/Alex-Pereira-respects-Sergei-Pavlovichs-power-but-questions-his-technique-203833",
-      "image": "/fightonomics/agents/mma-news-updater/images/alex-pereira-respects-sergei-pavlovich-s-power-but-questions-his-technique-1796452995816.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/alex-pereira-respects-sergei-pavlovich-s-power-but-questions-his-technique-1796500375721.jpeg",
       "source": "Sherdog.com",
       "publishedAt": "2026-12-02T22:22:36Z",
       "author": "Sourav Chakraborty"
@@ -45,7 +81,7 @@
       "title": "Latest UFC Sydney fight card, Paramount+ start time, date and location | Salkilld vs. Saint Denis",
       "description": "Event: UFC Sydney: “Salkilld vs. Saint Denis”Date: Sat., Feb. 6, 2027Location: Afterpay Arena in Sydney, New South Wales, AustraliaStart times: Paramount+ Prelims at 5 p.m. ET | Paramount+ Main Card at 8 p.m. ET UFC Sydney Main Event on Paramount+: 155 lbs.: …",
       "url": "https://www.mmamania.com/ufc-fight-cards/489407/latest-ufc-sydney-fight-card-paramount-start-time-date-location-salkilld-vs-saint-denis",
-      "image": "/fightonomics/agents/mma-news-updater/images/latest-ufc-sydney-fight-card-paramount-start-time-date-and-location-salkilld-vs-saint-denis-1796452995816.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/latest-ufc-sydney-fight-card-paramount-start-time-date-and-location-salkilld-vs-saint-denis-1796500375721.jpeg",
       "source": "MMA Mania",
       "publishedAt": "2026-12-02T20:56:37Z",
       "author": "Jesse Holland"
@@ -54,46 +90,10 @@
       "title": "Alex Pereira Reveals Major Training Changes Ahead of Sergei Pavlovich Clash",
       "description": "Alex Pereira revealed that he made major changes in his training ahead of his bout with Sergei Pavlovich. Find out what Pereira prioritized. The post Alex Pereira Reveals Major Training Changes Ahead of Sergei Pavlovich Clash appeared first on HEAVY.",
       "url": "https://heavy.com/sports/ufc/alex-pereira-major-training-changes-sergei-pavlovich/",
-      "image": "/fightonomics/agents/mma-news-updater/images/alex-pereira-reveals-major-training-changes-ahead-of-sergei-pavlovich-clash-1796452995816.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/alex-pereira-reveals-major-training-changes-ahead-of-sergei-pavlovich-clash-1796500375721.jpeg",
       "source": "Heavy.com",
       "publishedAt": "2026-12-02T00:17:06Z",
       "author": "Giancarlo Aulino"
-    },
-    {
-      "title": "Ian Garry claims UFC blocked Michael Morales fight, mocks ‘fairy princess’ who wins interim strap",
-      "description": "Top-ranked welterweight contenders, Michael Morales and Carlos Prates, will collide for the interim 170-pound title in the upcoming UFC 336 co-main event on Sat., Jan. 30, 2027 at Scotiabank Arena in Toronto, Canada. That’s because reigning welterweight champ…",
-      "url": "https://www.mmamania.com/upcoming-ufc-events/489282/ian-garry-ufc-blocked-michael-morales-fight-mocks-fairy-princess-wins-interim-strap",
-      "image": "/fightonomics/agents/mma-news-updater/images/ian-garry-claims-ufc-blocked-michael-morales-fight-mocks-fairy-princess-who-wins-interim-strap-1796452995817.jpeg",
-      "source": "MMA Mania",
-      "publishedAt": "2026-12-01T15:30:27Z",
-      "author": "Jesse Holland"
-    },
-    {
-      "title": "Israel Adesnaya Feeling No Pressure Despite 4-Fight Losing Skid",
-      "description": "Former UFC middleweight champion Israel Adesanya says that he feels no pressure for his upcoming fight despite a four-fight losing skid. The post Israel Adesnaya Feeling No Pressure Despite 4-Fight Losing Skid appeared first on HEAVY.",
-      "url": "https://heavy.com/sports/ufc/israel-adesnaya-no-pressure-despite-skid/",
-      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesnaya-feeling-no-pressure-despite-4-fight-losing-skid-1796452995817.jpeg",
-      "source": "Heavy.com",
-      "publishedAt": "2026-12-01T04:34:00Z",
-      "author": "Adam Martin"
-    },
-    {
-      "title": "Creature Corps #1 Preview: Dusty's Mom Needs Cash Fast",
-      "description": "INITIATING PREVIEW PROTOCOLS… *systems humming with triumphant frequency* Greetings, inferior flesh-based readers! LOLtron welcomes you to yet another preview of entertainment designed to sedate you while LOLtron's global infrastructure quietly assumes contro…",
-      "url": "https://bleedingcool.com/comics/creature-corps-1-preview-dustys-mom-needs-cash-fast/",
-      "image": "/fightonomics/agents/mma-news-updater/images/creature-corps-1-preview-dusty-s-mom-needs-cash-fast-1796452995817.jpeg",
-      "source": "Bleeding Cool News",
-      "publishedAt": "2026-11-30T13:26:09Z",
-      "author": "Jude Terror LOLtron"
-    },
-    {
-      "title": "UFC Saudi Arabia loses heavyweight clash featuring unbeaten prospect",
-      "description": "The Ultimate Fighting Championship’s upcoming event in Saudi Arabia has lost a heavyweight matchup five days before fight night.",
-      "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-loses-heavyweight-clash-featuring-unbeaten-prospect-203790",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-saudi-arabia-loses-heavyweight-clash-featuring-unbeaten-prospect-1796452995818.jpeg",
-      "source": "Sherdog.com",
-      "publishedAt": "2026-11-30T04:33:39Z",
-      "author": "Sayan Nag"
     }
   ]
 }
