@@ -1,10 +1,19 @@
 {
-  "lastUpdated": "2026-12-06T19:52:41.433Z",
+  "lastUpdated": "2026-12-07T06:59:21.659Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
+    {
+      "title": "'Early stoppage': Fighters react to Ian Machado Garry's TKO of Yaroslav Amosov at UFC Saudi Arabia",
+      "description": "The MMA community reacted to Ian Machado Garry's impressive TKO of Yaroslav Amosov at UFC Saudi Arabia.",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_47ff3412-390d-4055-9480-00a1cf59b546",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-05T21:03:54Z",
+      "author": null
+    },
     {
       "title": "【明星幕後】崔叡娜YENA的7個魔性魅力！童年是抗癌鬥士、IZ*ONE友情超暖心，私下是超級孝順女兒！ | ELLE",
       "description": "憑藉洗腦神曲〈Catch Catch〉席捲社群的YENA（崔叡娜），更一舉奪得MMA「最佳女SOLO歌手」獎項！從《PRODUCE 48》到IZ*ONE，再到如今獨當一面的SOLO歌手，YENA究竟還藏著哪些不為人知的魅力？跟著ELLE一起盤點她的7大亮點！",
@@ -18,7 +27,7 @@
       "title": "Adesanya-Kopylov, Amosov-Machado Garry close picks at UFC Saudi Arabia",
       "description": "UFC Saudi Arabia pick results, fight analytics from our 11 editors, writers, radio hosts and videographers",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/04/ufc-fight-night-saudi-arabia-israel-adesanya-vs-roman-kopylov-reader-predictions-picks-mma-betting/93091042007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/adesanya-kopylov-amosov-machado-garry-close-picks-at-ufc-saudi-arabia-1796586760169.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/adesanya-kopylov-amosov-machado-garry-close-picks-at-ufc-saudi-arabia-1796626758575.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-04T21:20:27Z",
       "author": "Matt Erickson"
@@ -85,15 +94,6 @@
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-02T02:06:27Z",
       "author": "Drake Riggs"
-    },
-    {
-      "title": "Aljamain Sterling faces former Bellator, RIZIN champion at RAF 16",
-      "description": "Former MMA champions meet on the RAF mats",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_dd02d02b-fc55-435a-a87d-bd4e8f16b0f3",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-02T01:00:00Z",
-      "author": null
     }
   ]
 }

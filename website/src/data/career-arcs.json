@@ -1,15 +1,78 @@
 {
-  "lastUpdated": "2026-12-06T19:52:41.433Z",
+  "lastUpdated": "2026-12-07T06:59:21.659Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "‘A New Version Is Rising’ – Enkh-Orgil Baatarkhuu Trims His Locks For Tang Kai Clash At The Inner Circle 42",
+      "description": "The Mongolian star chases the ONE Featherweight MMA World Title with a new look on December 11.",
+      "url": "https://www.onefc.com/features/a-new-version-is-rising-enkh-orgil-baatarkhuu-trims-his-locks-for-tang-kai-clash-at-the-inner-circle-42/",
+      "image": "/fightonomics/agents/mma-news-updater/images/a-new-version-is-rising-enkh-orgil-baatarkhuu-trims-his-locks-for-tang-kai-clash-at-the-inner-circle-42-1796626758579.jpeg",
+      "source": "Onefc.com",
+      "publishedAt": "2026-12-06T02:00:00Z",
+      "author": "Chris Mohan"
+    },
+    {
+      "title": "Bonuses! Santos Banks $100K With Massive Upset KO",
+      "description": "Roman Kopylov scored the biggest win of his career earlier today (Sat., Dec. 5, 2026) at UFC Saudi Arabia LIVE on Paramount+ from The Venue in Riyadh, Saudi Arabia, stepping up on three days notice to outlast former UFC middleweight champion Israel Adesanya i…",
+      "url": "https://www.mmamania.com/ufc-bonuses-and-awards/489998/official-ufc-saudi-arabia-post-fight-bonus-winners-adesanya-kopylov-santos",
+      "image": "/fightonomics/agents/mma-news-updater/images/bonuses-santos-banks-100k-with-massive-upset-ko-1796626758579.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-06T01:00:00Z",
+      "author": "Dan Hiergesell"
+    },
+    {
+      "title": "UFC Fight Night Saudi Arabia delays broadcast for military conflict",
+      "description": "Earlier this week a bomb hit a building 10 kilometers away from the fighter hotel, yet the UFC event in Saudi Arabia continued with Saturday’s event. As a way to avoid issues, the UFC delayed the broadcast in case of a disruption in the area. As MMA journalis…",
+      "url": "https://mmapayout.com/2026/12/05/ufc-fight-night-saudi-arabia-delays-broadcast-for-military-conflict/",
+      "image": null,
+      "source": "Mmapayout.com",
+      "publishedAt": "2026-12-06T00:36:58Z",
+      "author": "Jason Cruz"
+    },
+    {
+      "title": "'Hosting an event in an active war zone': UFC sparks outrage with tape delay in Riyadh",
+      "description": "While Saturday’s broadcast of UFC Saudi Arabia on Paramount+ might have looked and seemed like a live broadcast, that wasn’t actually the case. The UFC went ahead with its Fight Night card in Riyadh, headlined by former middleweight champion Israel Adesanya a…",
+      "url": "https://awfulannouncing.com/ufc/saudi-arabia-card-on-significant-tape-delay-amid-missile-fears-in-riyadh.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/hosting-an-event-in-an-active-war-zone-ufc-sparks-outrage-with-tape-delay-in-riyadh-1796626758580.jpeg",
+      "source": "Awful Announcing",
+      "publishedAt": "2026-12-06T00:00:24Z",
+      "author": "Kevin Harrish"
+    },
+    {
+      "title": "Janusz Magdon dies after body shot from Jordy Famboun as GROMDA 27 fight ends in tragedy",
+      "description": "Polish bare-knuckle boxer Janusz Magdon has died after collapsing during his fight against Jordy Famboun at GROMDA 27 in Pionki. The 38-year-old suffered a body shot before falling and convulsing in the ring. Medical staff attempted to revive him, but he coul…",
+      "url": "https://timesofindia.indiatimes.com/sports/international-sports/janusz-magdon-dies-after-body-shot-from-jordy-famboun-as-gromda-27-fight-ends-in-tragedy/articleshow/136491287.cms",
+      "image": "/fightonomics/agents/mma-news-updater/images/janusz-magdon-dies-after-body-shot-from-jordy-famboun-as-gromda-27-fight-ends-in-tragedy-1796626758580.jpeg",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-05T22:34:20Z",
+      "author": "Global Sports Desk"
+    },
+    {
+      "title": "Matches to make after UFC Saudi Arabia",
+      "description": "After a week-long Thanksgiving break, the Ultimate Fighting Championship has returned with another event.",
+      "url": "https://www.sherdog.com/news/articles/Matches-to-make-after-UFC-Saudi-Arabia-203866",
+      "image": "/fightonomics/agents/mma-news-updater/images/matches-to-make-after-ufc-saudi-arabia-1796626758581.jpeg",
+      "source": "Sherdog.com",
+      "publishedAt": "2026-12-05T22:23:36Z",
+      "author": "Tudor Leonte"
+    },
+    {
+      "title": "Roman Kopylov batters, outpoints Israel Adesanya in UFC Saudi Arabia main event",
+      "description": "Israel Adesanya’s mixed martial arts career is now on life support.",
+      "url": "https://www.sherdog.com/news/news/Roman-Kopylov-batters-outpoints-Israel-Adesanya-in-UFC-Saudi-Arabia-main-event-203864",
+      "image": "/fightonomics/agents/mma-news-updater/images/roman-kopylov-batters-outpoints-israel-adesanya-in-ufc-saudi-arabia-main-event-1796626758581.jpeg",
+      "source": "Sherdog.com",
+      "publishedAt": "2026-12-05T22:08:32Z",
+      "author": "Mike Sloan"
+    },
+    {
       "title": "UFC Saudi Arabia tape delay sends social media into frenzy",
       "description": "UFC's decision to delay its Saudi Arabia broadcast over safety concerns sparks backlash from fans and bettors alike.",
       "url": "https://www.thebiglead.com/ufc-saudi-arabia-tape-delay-sends-social-media-into-frenzy/",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-saudi-arabia-tape-delay-sends-social-media-into-frenzy-1796586760175.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-saudi-arabia-tape-delay-sends-social-media-into-frenzy-1796626758581.jpeg",
       "source": "The Big Lead",
       "publishedAt": "2026-12-05T16:13:02Z",
       "author": "Bujade Akinjo"
@@ -18,7 +81,7 @@
       "title": "WWE superstar Alexa Bliss slams 'toxic' reaction to her gruesome injury that left her pleading with referee for help",
       "description": "WWE superstar Alexa Bliss has hit back at the reaction to the gruesome facial injury she suffered during a Women's WarGames match at the 2026 Survivor Series last month.",
       "url": "https://www.dailymail.com/sport/wwe/article-16346683/alexa-bliss-injury-wwe-houston.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/wwe-superstar-alexa-bliss-slams-toxic-reaction-to-her-gruesome-injury-that-left-her-pleading-with-referee-for-help-1796586760175.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/wwe-superstar-alexa-bliss-slams-toxic-reaction-to-her-gruesome-injury-that-left-her-pleading-with-referee-for-help-1796626758582.jpeg",
       "source": "Dailymail.com",
       "publishedAt": "2026-12-05T15:52:22Z",
       "author": "Isabel Baldwin"
@@ -27,73 +90,10 @@
       "title": "UFC Fight Night predictions -- Israel Adesanya vs. Roman Kopylov: Fight card, odds and picks in Saudi Arabia",
       "description": "The former middleweight champion looks to get back on track against a durable veteran on short notice",
       "url": "https://www.cbssports.com/ufc/news/ufc-fight-night-predictions-card-israel-adesanya-roman-kopylov-odds/",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-fight-night-predictions-israel-adesanya-vs-roman-kopylov-fight-card-odds-and-picks-in-saudi-arabia-1796586760176.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-fight-night-predictions-israel-adesanya-vs-roman-kopylov-fight-card-odds-and-picks-in-saudi-arabia-1796626758582.jpeg",
       "source": "CBS Sports",
       "publishedAt": "2026-12-05T13:30:35Z",
       "author": "Shakiel Mahjouri"
-    },
-    {
-      "title": "Justin Gaethje and Eddie Alvarez Look Back on Their UFC 218 Classic on Its 9th Anniversary",
-      "description": "Justin Gaethje looks back on his first MMA defeat suffered against Eddie Alvarez back in December 2017 at UFC 218.",
-      "url": "https://sports.yahoo.com/mma/articles/justin-gaethje-eddie-alvarez-look-130439530.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/justin-gaethje-and-eddie-alvarez-look-back-on-their-ufc-218-classic-on-its-9th-anniversary-1796586760176.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-05T13:04:39Z",
-      "author": "Kshitiz Kumar Singh"
-    },
-    {
-      "title": "UFC Fight Night: Adesanya vs. Kopylov Livestream, Here’s Where to Watch MMA Online for Free",
-      "description": "After UFC 334, the promotion company turns to UFC Fight Night to get a better picture surrounding up-and-coming middleweight contenders. And since Shara Magomedov pulled out of the event due to illness, former-UFC champion Israel Adesanya steps in to take his…",
-      "url": "https://variety.com/2026/shopping/news/watch-ufc-fight-night-adesanya-vs-kopylov-mma-live-online-1236964588/",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-fight-night-adesanya-vs-kopylov-livestream-here-s-where-to-watch-mma-online-for-free-1796586760176.jpeg",
-      "source": "Variety",
-      "publishedAt": "2026-12-05T12:00:00Z",
-      "author": "Rudie Obias"
-    },
-    {
-      "title": "Ian Machado Garry vs. Yaroslav Amosov prediction, pick, start time, odds for UFC Saudi Arabia",
-      "description": "We should be in for a close and contentious decision between Ian Machado Garry and Yaroslav Amosov.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/05/ian-machado-garry-vs-yaroslav-ufc-saudi-arabia-prediction-expert-pick/93094562007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/ian-machado-garry-vs-yaroslav-amosov-prediction-pick-start-time-odds-for-ufc-saudi-arabia-1796586760177.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-05T05:00:18Z",
-      "author": "Dan Tom"
-    },
-    {
-      "title": "Luke Riley vs. Gabriel Santos prediction, pick, start time, odds for UFC Saudi Arabia",
-      "description": "Luke Riley vs. Gabriel Santos might be the toughest pick on the card.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/04/luke-riley-vs-gabriel-santos-ufc-saudi-arabia-prediction-expert-pick/93094518007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/luke-riley-vs-gabriel-santos-prediction-pick-start-time-odds-for-ufc-saudi-arabia-1796586760177.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-05T04:30:29Z",
-      "author": "Dan Tom"
-    },
-    {
-      "title": "Levan Chokheli vs. Islam Dulatov prediction, pick, start time, odds for UFC Saudi Arabia",
-      "description": "Will Levan Chokheli or Islam Dulatov score a finish?",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/04/levan-chokheli-vs-islam-dulatov-ufc-saudi-arabia-prediction-expert-pick/93092989007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/levan-chokheli-vs-islam-dulatov-prediction-pick-start-time-odds-for-ufc-saudi-arabia-1796586760178.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-05T04:00:23Z",
-      "author": "Dan Tom"
-    },
-    {
-      "title": "Mairon Santos vs. Akbar Abdullaev prediction, pick, start time, odds for UFC Saudi Arabia",
-      "description": "Could Akbar Abdullaev's output prove to be too much for Mairon Santos?",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/04/mairon-santos-vs-akbar-abdullaev-ufc-saudi-arabia-prediction-expert-pick/93092753007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/mairon-santos-vs-akbar-abdullaev-prediction-pick-start-time-odds-for-ufc-saudi-arabia-1796586760178.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-05T03:30:15Z",
-      "author": "Dan Tom"
-    },
-    {
-      "title": "Bare-knuckle boxer dead at 38 after horrific injuries from body shot left him convulsing in ring",
-      "description": "Janusz Magdon has been identified as the fighter who was killed Friday, as confirmed by his promoter, GROMDA. He was 38, according to the MMA Junkie blog.",
-      "url": "https://www.dailymail.com/sport/mma/article-16346815/Bare-knuckle-boxer-dead-38-horrific-injuries.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/bare-knuckle-boxer-dead-at-38-after-horrific-injuries-from-body-shot-left-him-convulsing-in-ring-1796586760179.jpeg",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-05T03:22:49Z",
-      "author": "Alex Raskin"
     }
   ]
 }
