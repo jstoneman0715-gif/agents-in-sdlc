@@ -1,15 +1,96 @@
 {
-  "lastUpdated": "2026-12-08T01:16:59.485Z",
+  "lastUpdated": "2026-12-08T10:17:20.531Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "Meet the 12 New Survivalists and the Families Who Hold Their Fate as FOX's Survival Competition Series \"Extracted\" Returns for Season Three",
+      "description": "Season three premieres Thursday, January 7 at 8:00/7:00c on FOX and next day Hulu.",
+      "url": "http://www.thefutoncritic.com/news/2026/12/07/meet-the-12-new-survivalists-and-the-families-who-hold-their-fate-as-foxs-survival-competition-series-extracted-returns-for-season-three-536215/20261207fox01/",
+      "image": null,
+      "source": "Thefutoncritic.com",
+      "publishedAt": "2026-12-07T10:03:00Z",
+      "author": null
+    },
+    {
+      "title": "Mariya Agapova Addresses Fighter Pay Disparity Between UFC and BKFC",
+      "description": "Former UFC women's flyweight fighter Mariya Agapova recently spoke with me on behalf of Combat Sports Fan Page. The Kazakhstani fighter was released by UFC in 2024 after going 2-4 in the promotion. Overall, her MMA record stands at 10-5. Post-UFC, Agapova com…",
+      "url": "https://sports.yahoo.com/mma/articles/mariya-agapova-addresses-fighter-pay-070655718.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/mariya-agapova-addresses-fighter-pay-disparity-between-ufc-and-bkfc-1796725038055.jpeg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-07T07:06:55Z",
+      "author": "Nachiket Jadhav"
+    },
+    {
+      "title": "Israel Adesanya’s New Coach Stands by Former Champion After Fifth Consecutive Loss at UFC Saudi Arabia",
+      "description": "Despite dropping his fifth straight at UFC Saudi Arabia, Israel Adesanya has the support of his new head coach at Unity MMA.",
+      "url": "https://sports.yahoo.com/mma/articles/israel-adesanya-coach-stands-former-065248729.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesanya-s-new-coach-stands-by-former-champion-after-fifth-consecutive-loss-at-ufc-saudi-arabia-1796725038057.jpeg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-07T06:52:48Z",
+      "author": "Kshitiz Kumar Singh"
+    },
+    {
+      "title": "Israel Adesanya Breaks Silence After UFC Saudi Arabia, Reveals Broken Foot During Fight",
+      "description": "Israel Adesanya took to Instagram Stories to reveal the injury he suffered against Roman Kopylov in the main event of UFC Saudi Arabia.",
+      "url": "https://sports.yahoo.com/mma/articles/israel-adesanya-breaks-silence-ufc-053546153.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesanya-breaks-silence-after-ufc-saudi-arabia-reveals-broken-foot-during-fight-1796725038057.jpeg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-07T05:35:46Z",
+      "author": "Kshitiz Kumar Singh"
+    },
+    {
+      "title": "Akbar Abdullaev Wants Mairon Sanatos Rematch After Viral KO",
+      "description": "UFC prospect Akbar Abdullaev wants a rematch against Mairon Santos following his viral head kick KO loss at UFC Saudi Arabia. The post Akbar Abdullaev Wants Mairon Sanatos Rematch After Viral KO appeared first on HEAVY.",
+      "url": "https://heavy.com/sports/ufc/akbar-abdullaev-wants-mairon-sanatos-rematch/",
+      "image": "/fightonomics/agents/mma-news-updater/images/akbar-abdullaev-wants-mairon-sanatos-rematch-after-viral-ko-1796725038058.jpeg",
+      "source": "Heavy.com",
+      "publishedAt": "2026-12-07T05:07:23Z",
+      "author": "Adam Martin"
+    },
+    {
+      "title": "UFC announces $150K bonuses for 2026 Fight of the Year",
+      "description": "The UFC announced at Saturday’s UFC Fight Night that it will award $150,000 bonuses for the 2026 Fight of the Year. While some of the nominees are already out, there may be more added. With the UFC having one more event this Saturday, its possible that one (o…",
+      "url": "https://mmapayout.com/2026/12/06/ufc-announces-150k-bonuses-for-2026-fight-of-the-year/",
+      "image": null,
+      "source": "Mmapayout.com",
+      "publishedAt": "2026-12-07T04:17:41Z",
+      "author": "Jason Cruz"
+    },
+    {
+      "title": "3 Massive Reasons To Watch The Inner Circle 42 On December 11",
+      "description": "Two World Title bouts, former challengers colliding, and a big rematch headline the action in Bangkok.",
+      "url": "https://www.onefc.com/features/3-massive-reasons-to-watch-the-inner-circle-42-on-december-11/",
+      "image": "/fightonomics/agents/mma-news-updater/images/3-massive-reasons-to-watch-the-inner-circle-42-on-december-11-1796725038059.jpeg",
+      "source": "Onefc.com",
+      "publishedAt": "2026-12-07T03:12:31Z",
+      "author": "Kriel Ibarrola"
+    },
+    {
+      "title": "Diego Lopes wants to ‘make the BMF great again’",
+      "description": "Diego Lopes predicts an action-packed bout against Charles Oliveira.",
+      "url": "https://www.sherdog.com/news/news/Diego-Lopes-wants-to-make-the-BMF-great-again-203886",
+      "image": "/fightonomics/agents/mma-news-updater/images/diego-lopes-wants-to-make-the-bmf-great-again-1796725038060.jpeg",
+      "source": "Sherdog.com",
+      "publishedAt": "2026-12-07T02:59:31Z",
+      "author": "Sayan Nag"
+    },
+    {
+      "title": "Demetrious Johnson: 'Hard to watch' Israel Adesanya get 'beat up' at UFC Saudi Arabia",
+      "description": "Demetrious Johnson reacts to his friend and podcast partner Israel Adesanya's loss at UFC Saudi Arabia.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/06/demetrious-johnson-reacts-israel-adesanya-ufc-saudi-arabia-loss/93117593007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/demetrious-johnson-hard-to-watch-israel-adesanya-get-beat-up-at-ufc-saudi-arabia-1796725038060.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-07T01:30:22Z",
+      "author": "Danny Segura"
+    },
+    {
       "title": "Bareknuckle fight ends in six seconds with KO at BKB event",
       "description": "BKB bareknuckle fighter Adel Altamimi needed just six seconds to knock out Liam Howell in their super welterweight fight Saturday in Los Angeles.",
       "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/06/video-bareknuckle-fighter-six-second-knockout/93113052007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/bareknuckle-fight-ends-in-six-seconds-with-ko-at-bkb-event-1796692617926.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/bareknuckle-fight-ends-in-six-seconds-with-ko-at-bkb-event-1796725038061.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-06T23:50:29Z",
       "author": "Josh Peter"
@@ -18,7 +99,7 @@
       "title": "Sean Shelby's Shoes: What's next for Ian Machado Garry after UFC Saudi Arabia win?",
       "description": "What does the future hold for Ian Machado Garry after his UFC Saudi Arabia win? We attempt to play matchmaker.",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/06/ufc-saudi-arabia-matchmaker-ian-machado-garry-next-fight-reaction-analysis-win/93108330007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/sean-shelby-s-shoes-what-s-next-for-ian-machado-garry-after-ufc-saudi-arabia-win-1796692617927.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/sean-shelby-s-shoes-what-s-next-for-ian-machado-garry-after-ufc-saudi-arabia-win-1796725038061.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-06T23:00:42Z",
       "author": "Mike Bohn"
@@ -27,7 +108,7 @@
       "title": "David Benavidez finds new source of power in dominant victory",
       "description": "David Benavidez gained about 15 pounds between the official weigh-in and his fight Saturday said it increased his power in a TKO win against Michal Cieslak.",
       "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/06/boxing-david-benavidez-finds-new-source-of-power/93112925007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/david-benavidez-finds-new-source-of-power-in-dominant-victory-1796692617928.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/david-benavidez-finds-new-source-of-power-in-dominant-victory-1796725038062.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-06T22:10:25Z",
       "author": "Josh Peter"
@@ -36,7 +117,7 @@
       "title": "Ian Machado Garry’s next opponent, more fights to make after UFC Saudi Arabia",
       "description": "Fights to make after UFC Saudi Arabia",
       "url": "https://www.thebiglead.com/ian-machado-garrys-next-opponent-more-fights-to-make-after-ufc-saudi-arabia/",
-      "image": "/fightonomics/agents/mma-news-updater/images/ian-machado-garry-s-next-opponent-more-fights-to-make-after-ufc-saudi-arabia-1796692617929.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/ian-machado-garry-s-next-opponent-more-fights-to-make-after-ufc-saudi-arabia-1796725038062.jpeg",
       "source": "The Big Lead",
       "publishedAt": "2026-12-06T22:09:25Z",
       "author": "Preston Palm"
@@ -54,7 +135,7 @@
       "title": "Mick Maynard's Shoes: What's next for Roman Kopylov after UFC Saudi Arabia win?",
       "description": "What does the future hold for UFC Saudi Arabia main event winner Roman Kopylov? We attempt to play matchmaker.",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/06/ufc-saudi-arabia-matchmaker-roman-kopylov-next-fight-win-israel-adesanya/93108156007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/mick-maynard-s-shoes-what-s-next-for-roman-kopylov-after-ufc-saudi-arabia-win-1796692617932.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/mick-maynard-s-shoes-what-s-next-for-roman-kopylov-after-ufc-saudi-arabia-win-1796725038063.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-06T21:20:20Z",
       "author": "Mike Bohn"
@@ -63,7 +144,7 @@
       "title": "Islam Makhachev praises Ian Garry after stoppage of Yaroslav Amosov",
       "description": "Islam Makhachev congratulated Ian Garry after the Irishman’s stoppage victory over Yaroslav Amosov at UFC Saudi Arabia.",
       "url": "https://www.sherdog.com/news/news/Islam-Makhachev-praises-Ian-Garry-after-stoppage-of-Yaroslav-Amosov-203883",
-      "image": "/fightonomics/agents/mma-news-updater/images/islam-makhachev-praises-ian-garry-after-stoppage-of-yaroslav-amosov-1796692617933.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/islam-makhachev-praises-ian-garry-after-stoppage-of-yaroslav-amosov-1796725038063.jpeg",
       "source": "Sherdog.com",
       "publishedAt": "2026-12-06T21:05:19Z",
       "author": "Sourav Chakraborty"
@@ -72,7 +153,7 @@
       "title": "Diego Lopes reacts to Charles Oliveira's cut before UFC 335, aims to 'make BMF great again'",
       "description": "Diego Lopes has heard nothing concerning about Charles Oliveira's status for UFC 335 despite a cut and a reported dental surgery.",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/06/ufc-335-diego-lopes-make-bmf-title-great-again-charles-oliveira/93116623007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/diego-lopes-reacts-to-charles-oliveira-s-cut-before-ufc-335-aims-to-make-bmf-great-again-1796692617934.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/diego-lopes-reacts-to-charles-oliveira-s-cut-before-ufc-335-aims-to-make-bmf-great-again-1796725038063.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-06T19:40:25Z",
       "author": "Mike Bohn"
@@ -99,91 +180,10 @@
       "title": "UFC Fight Night 295 post-event facts: Ian Machado Garry breaks Conor McGregor record",
       "description": "Ian Machado Garry is now the winningest Irish fighter in octagon history after his UFC Saudi Arabia win.",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/06/ufc-fight-night-295-post-event-facts-ian-machado-garry-breaks-conor-mcgregor-record/93086384007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-fight-night-295-post-event-facts-ian-machado-garry-breaks-conor-mcgregor-record-1796692617937.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-fight-night-295-post-event-facts-ian-machado-garry-breaks-conor-mcgregor-record-1796725038065.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-06T18:01:00Z",
       "author": "Mike Bohn"
-    },
-    {
-      "title": "Full Card Revealed For The Inner Circle 42 On December 11",
-      "description": "Two ONE World Titles are on the line in Bangkok's iconic Lumpinee Stadium on Friday, December 11.",
-      "url": "https://www.onefc.com/news/full-card-revealed-for-the-inner-circle-42-on-december-11/",
-      "image": "/fightonomics/agents/mma-news-updater/images/full-card-revealed-for-the-inner-circle-42-on-december-11-1796692617938.jpeg",
-      "source": "Onefc.com",
-      "publishedAt": "2026-12-06T17:16:14Z",
-      "author": "Bear Frazer"
-    },
-    {
-      "title": "PFL standout Paul Hughes announces third knee surgery setback",
-      "description": "Paul Hughes is targeting a return in Q2 of 2027 after undergoing a third procedure on his injured knee.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/pfl/2026/12/06/pfl-standout-paul-hughes-third-knee-surgery-setback/93114881007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/pfl-standout-paul-hughes-announces-third-knee-surgery-setback-1796692617939.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-06T17:10:30Z",
-      "author": "Mike Bohn"
-    },
-    {
-      "title": "Israel Adesanya issues statement following fifth consecutive UFC loss",
-      "description": "Former champion Israel Adesanya reacts to his loss to Roman Kolpylov at Saturday's UFC Saudi Arabia.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/06/israel-adesanya-issues-statement-following-fifth-consecutive-ufc-loss/93114631007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesanya-issues-statement-following-fifth-consecutive-ufc-loss-1796692617939.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-06T16:19:00Z",
-      "author": "Danny Segura"
-    },
-    {
-      "title": "Mairon Santos: 'I am the biggest prospect in the UFC'",
-      "description": "Mairon Santos took out Akbar Abdullaev, claiming top prospect status for himself.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/06/mairon-santos-ufc-saudi-arabia-post-fight-biggest-prospect/93108549007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/mairon-santos-i-am-the-biggest-prospect-in-the-ufc-1796692617940.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-06T15:30:47Z",
-      "author": "Matthew Wells"
-    },
-    {
-      "title": "Ian Garry’s Fourth-Round TKO of Yaroslav Amosov Sparks Reactions Across MMA World",
-      "description": "With Ian Garry scoring his first TKO win since 2023, the MMA world was impressed with the Irishman's outing at UFC Saudi Arabia.",
-      "url": "https://sports.yahoo.com/mma/articles/ian-garry-fourth-round-tko-144425968.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/ian-garry-s-fourth-round-tko-of-yaroslav-amosov-sparks-reactions-across-mma-world-1796692617941.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-06T14:44:25Z",
-      "author": "Kshitiz Kumar Singh"
-    },
-    {
-      "title": "Mick Maynard's Shoes: What's next for Israel Adesanya after UFC Saudi Arabia loss?",
-      "description": "What does the future hold for Israel Adesanya after his fifth straight loss at UFC Saudi Arabia?",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/06/ufc-saudi-arabia-israel-adesanya-next-fight-analysis-losing-skid-reaction/93108066007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/mick-maynard-s-shoes-what-s-next-for-israel-adesanya-after-ufc-saudi-arabia-loss-1796692617942.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-06T14:40:28Z",
-      "author": "Mike Bohn"
-    },
-    {
-      "title": "Open Thread: Sunday, December 6 — How’s your weekend going?",
-      "description": "﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿Your daily source for off topic chatter with the MMA Mania faithful.",
-      "url": "https://www.mmamania.com/daily_mania_ufc_mma/489298/open-thread-sunday-december-6-hows-your-weekend-going",
-      "image": "/fightonomics/agents/mma-news-updater/images/open-thread-sunday-december-6-how-s-your-weekend-going-1796692617942.jpeg",
-      "source": "MMA Mania",
-      "publishedAt": "2026-12-06T14:05:00Z",
-      "author": "Tim Edwards"
-    },
-    {
-      "title": "Packers vs. Saints prediction: Micah Parsons answers the bell in must-win",
-      "description": "With Micah Parsons returning, back the Green Bay Packers as 5.5-point favorites against Spencer Rattler and the Saints.",
-      "url": "https://nypost.com/2026/12/06/betting/packers-vs-saints-prediction-nfl-week-13-odds-picks-best-bets/",
-      "image": "/fightonomics/agents/mma-news-updater/images/packers-vs-saints-prediction-micah-parsons-answers-the-bell-in-must-win-1796692617943.jpeg",
-      "source": "New York Post",
-      "publishedAt": "2026-12-06T13:30:00Z",
-      "author": "Erich Richter"
-    },
-    {
-      "title": "Liquor worth Rs 43L seized in Buxar, truck driver held",
-      "description": "Buxar excise officials seized 3,582 litres of foreign liquor worth Rs 43 lakh from a straw-laden truck at Veer Kunwar Singh checkpost; driver arrested.",
-      "url": "https://timesofindia.indiatimes.com/city/patna/liquor-worth-rs-43l-seized-in-buxar-truck-driver-held/articleshow/136501103.cms",
-      "image": "/fightonomics/agents/mma-news-updater/images/liquor-worth-rs-43l-seized-in-buxar-truck-driver-held-1796692617944.png",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-06T13:15:13Z",
-      "author": "Save Comments Share Aa + Text Size Small Medium Large Print"
     }
   ]
 }
