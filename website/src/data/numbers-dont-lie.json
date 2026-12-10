@@ -1,10 +1,28 @@
 {
-  "lastUpdated": "2026-12-09T10:20:12.044Z",
+  "lastUpdated": "2026-12-10T02:24:36.492Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
+    {
+      "title": "TUF 28 winner Macy Chiasson indicates MMA retirement: 'Flame is dimming'",
+      "description": "Macy Chiasson announces is walking away from MMA.",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_2769b675-87bc-43c1-9bff-afb05743364b",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-09T01:30:22Z",
+      "author": null
+    },
+    {
+      "title": "Glover Teixeira’s new book, 'Breaking the Rules,' is proof that sometimes truth is far wilder than fiction",
+      "description": "Teixeira's journey from illegal immigrant to unlikely MMA legend stands as one of the most remarkable rises in UFC history.",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c83438b9-b4b9-46f3-b4de-e46d257f85fb",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-08T21:30:21Z",
+      "author": "Chuck Mindenhall"
+    },
     {
       "title": "MMA Junkie Radio #3725: Roberto Solidic interview, UFC Saudi Arabia recap, more",
       "description": "Check out the latest episode of MMA Junkie Radio with \"Gorgeous\" George and \"Goze.\"",
@@ -36,7 +54,7 @@
       "title": "Adesanya-Kopylov, Amosov-Machado Garry close picks at UFC Saudi Arabia",
       "description": "UFC Saudi Arabia pick results, fight analytics from our 11 editors, writers, radio hosts and videographers",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/04/ufc-fight-night-saudi-arabia-israel-adesanya-vs-roman-kopylov-reader-predictions-picks-mma-betting/93091042007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/adesanya-kopylov-amosov-machado-garry-close-picks-at-ufc-saudi-arabia-1796811609253.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/adesanya-kopylov-amosov-machado-garry-close-picks-at-ufc-saudi-arabia-1796869473542.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-04T21:20:27Z",
       "author": "Matt Erickson"
@@ -75,24 +93,6 @@
       "image": null,
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-02T14:27:08Z",
-      "author": null
-    },
-    {
-      "title": "Cro Cop returns to MMA seven years after stroke",
-      "description": "Former UFC star Mirko Cro Cop will return to MMA at the age of 52.",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_e1fb5efb-dee4-4048-b2b7-ae3e8b08b0cb",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-02T12:48:13Z",
-      "author": null
-    },
-    {
-      "title": "MMA Junkie's Submission of the Month for November: Kayla Harrison takes out the GOAT",
-      "description": "Two female fights were among the top nominees for MMA Junkie's Submission of the Month honors in November.",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_565dfff6-7d1c-433e-970a-f0ae4389b02a",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-02T03:00:51Z",
       "author": null
     }
   ]
