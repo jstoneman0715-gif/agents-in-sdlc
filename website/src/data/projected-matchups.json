@@ -1,15 +1,87 @@
 {
-  "lastUpdated": "2026-12-11T05:18:00.778Z",
+  "lastUpdated": "2026-12-11T14:10:45.795Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "The Daily Mania: Thursday",
+      "description": "﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿Your daily source for off topic chatter with the MMA Mania faithful.",
+      "url": "https://www.mmamania.com/daily_mania_ufc_mma/491017/the-daily-mania-thursday",
+      "image": "/fightonomics/agents/mma-news-updater/images/the-daily-mania-thursday-1796998244426.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-10T14:05:00Z",
+      "author": "Tim Edwards"
+    },
+    {
+      "title": "The Inner Circle 42 Weigh-In & Hydration Test Results",
+      "description": "The Inner Circle 42 Weigh-In & Hydration Test Results.",
+      "url": "https://www.onefc.com/press-releases/the-inner-circle-42-weigh-in-hydration-test-results/",
+      "image": "/fightonomics/agents/mma-news-updater/images/the-inner-circle-42-weigh-in-hydration-test-results-1796998244427.jpeg",
+      "source": "Onefc.com",
+      "publishedAt": "2026-12-10T13:56:37Z",
+      "author": "ONE Championship"
+    },
+    {
+      "title": "Muhammad Ali Boxing Revival Act explained: How federal reforms could change boxing",
+      "description": "The Muhammad Ali Boxing Revival Act could reshape the sport. Here's what changes for fighters and why Dana White supports the federal reforms.",
+      "url": "https://www.usatoday.com/story/sports/boxing/2026/12/10/muhammad-ali-boxing-revival-act-explained/93031117007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/muhammad-ali-boxing-revival-act-explained-how-federal-reforms-could-change-boxing-1796998244427.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-10T13:51:39Z",
+      "author": "Elizabeth Flores"
+    },
+    {
+      "title": "Kamaru Usman just hopes Israel Adesanya is honest with himself amid 5-fight skid",
+      "description": "Kamaru Usman wants Israel Adesanya to make the decision about retirement on his own.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/10/ufc-kamaru-usman-israel-adesanya-honest-about-retirement/93156642007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/kamaru-usman-just-hopes-israel-adesanya-is-honest-with-himself-amid-5-fight-skid-1796998244428.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-10T13:50:21Z",
+      "author": "Farah Hannoun"
+    },
+    {
+      "title": "Kyler Phillips eager to test 'super good' Ethyn Ewing at UFC 335",
+      "description": "Kyler Phillips has rave reviews for UFC 335 opponent Ethyn Ewing.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/10/ufc-335-kyler-phillips-eager-test-ethyn-ewing-super-good/93167673007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/kyler-phillips-eager-to-test-super-good-ethyn-ewing-at-ufc-335-1796998244428.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-10T13:01:08Z",
+      "author": "Mike Bohn, Ken Hathaway"
+    },
+    {
+      "title": "How old is Tyson Fury? Age and career timeline, from first boxing fight to facing Anthony Joshua",
+      "description": "Tyson Fury became a star after dethroning Wladimir Klitschko. Here's a breakdown of his career, from when he started to how old he will be when he faces Anthony Joshua.",
+      "url": "https://www.sportingnews.com/us/boxing/news/how-old-tyson-fury-age-career-timeline-boxing/80243780f5006efdedfec896",
+      "image": "/fightonomics/agents/mma-news-updater/images/how-old-is-tyson-fury-age-and-career-timeline-from-first-boxing-fight-to-facing-anthony-joshua-1796998244430.jpeg",
+      "source": "Sporting News",
+      "publishedAt": "2026-12-10T11:00:01Z",
+      "author": "Daniel Yanofsky"
+    },
+    {
+      "title": "The Inner Circle 42 Weigh-In Results: Tang Kai Misses Weight, Stripped Of Featherweight MMA World Title",
+      "description": "Every athlete is cleared, and all five bouts hit live.onefc.com exclusively for subscribers on Friday, December 11.",
+      "url": "https://www.onefc.com/news/weigh-in-results-tang-kai-loses-featherweight-gold-on-the-scales-baatarkhuu-di-bella-and-wang-pass-with-flying-colors-at-the-inner-circle-42/",
+      "image": "/fightonomics/agents/mma-news-updater/images/the-inner-circle-42-weigh-in-results-tang-kai-misses-weight-stripped-of-featherweight-mma-world-title-1796998244431.jpeg",
+      "source": "Onefc.com",
+      "publishedAt": "2026-12-10T10:18:53Z",
+      "author": "Chris Mohan"
+    },
+    {
+      "title": "Chael Sonnen Draws Bizarre Comparison Between UFC’s BMF Title and an Olympic Medal",
+      "description": "Ahead of the BMF title fight between Charles Oliveira and Diego Lopes, the former two-time UFC title challenger has come up with a weird analogy.",
+      "url": "https://sports.yahoo.com/mma/articles/chael-sonnen-draws-bizarre-comparison-060633123.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/chael-sonnen-draws-bizarre-comparison-between-ufc-s-bmf-title-and-an-olympic-medal-1796998244431.jpeg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-10T06:06:33Z",
+      "author": "Kshitiz Kumar Singh"
+    },
+    {
       "title": "Charles Oliveira Says UFC 335 Missed a Massive Opportunity by Choosing Las Vegas Over Brazil",
       "description": "Charles Oliveira believes that UFC 335 should have taken place in Brazil because of the likes of Alex Pereira and Diego Lopes in the headliners.",
       "url": "https://sports.yahoo.com/mma/articles/charles-oliveira-says-ufc-335-050945380.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/charles-oliveira-says-ufc-335-missed-a-massive-opportunity-by-choosing-las-vegas-over-brazil-1796966278873.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/charles-oliveira-says-ufc-335-missed-a-massive-opportunity-by-choosing-las-vegas-over-brazil-1796998244432.jpeg",
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-10T05:09:45Z",
       "author": "Kshitiz Kumar Singh"
@@ -18,82 +90,10 @@
       "title": "Israel Adesanya reflects on fifth consecutive defeat: ‘I’m happy with the performance’",
       "description": "Bringing you the weird and wild from the world of MMA each and every weeknight!",
       "url": "https://www.mmamania.com/ufc-news/490970/israel-adesanya-reflects-on-fifth-consecutive-defeat-im-happy-with-the-performance",
-      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesanya-reflects-on-fifth-consecutive-defeat-i-m-happy-with-the-performance-1796966278873.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesanya-reflects-on-fifth-consecutive-defeat-i-m-happy-with-the-performance-1796998244432.jpeg",
       "source": "MMA Mania",
       "publishedAt": "2026-12-10T04:59:00Z",
       "author": "Andrew Richardson"
-    },
-    {
-      "title": "Charles Oliveira slams critics, defends his BMF title win over Max Holloway",
-      "description": "Charles Oliveira believes those who criticized his performance against Max Holloway don’t understand mixed martial arts.",
-      "url": "https://www.sherdog.com/news/news/Charles-Oliveira-slams-critics-defends-his-BMF-title-win-over-Max-Holloway-203942",
-      "image": "/fightonomics/agents/mma-news-updater/images/charles-oliveira-slams-critics-defends-his-bmf-title-win-over-max-holloway-1796966278873.jpeg",
-      "source": "Sherdog.com",
-      "publishedAt": "2026-12-10T04:31:46Z",
-      "author": "Sayan Nag"
-    },
-    {
-      "title": "Israel Adesanya Not Ready to Retire After UFC Saudi Arabia, Reveals He Was Happy to Go the Full 25 Minutes",
-      "description": "Israel Adesanya does not wish to retire and hopes to return in 2027 after recovering from his foot injury suffered at UFC Saudi Arabia.",
-      "url": "https://sports.yahoo.com/mma/articles/israel-adesanya-not-ready-retire-040346221.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesanya-not-ready-to-retire-after-ufc-saudi-arabia-reveals-he-was-happy-to-go-the-full-25-minutes-1796966278874.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-10T04:03:46Z",
-      "author": "Kshitiz Kumar Singh"
-    },
-    {
-      "title": "Ethyn Ewing wants UFC to re-sign Farid Basharat for one reason",
-      "description": "Ethyn Ewing wants the Ultimate Fighting Championship to re-sign Farid Basharat.",
-      "url": "https://www.sherdog.com/news/news/Ethyn-Ewing-wants-UFC-to-resign-Farid-Basharat-for-one-reason-203939",
-      "image": "/fightonomics/agents/mma-news-updater/images/ethyn-ewing-wants-ufc-to-re-sign-farid-basharat-for-one-reason-1796966278874.jpeg",
-      "source": "Sherdog.com",
-      "publishedAt": "2026-12-10T03:23:40Z",
-      "author": "Sayan Nag"
-    },
-    {
-      "title": "Mairon Santos Explains Double Callout of Patricio Pitbull and Renato Moicano Following UFC Saudi Arabia Knockout",
-      "description": "Mairon Santos entered UFC Saudi Arabia as the underdog, determined to upset Akbar Abdullaev to solidify himself as the next upcoming prospect, and he did just that. Santos fought a technical fight, securing a second-round knockout via head kick, earning himse…",
-      "url": "https://sports.yahoo.com/mma/articles/mairon-santos-explains-double-callout-030927079.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/mairon-santos-explains-double-callout-of-patricio-pitbull-and-renato-moicano-following-ufc-saudi-arabia-knockout-1796966278875.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-10T03:09:27Z",
-      "author": "Bishop Lister"
-    },
-    {
-      "title": "UFC fighter says he received threats over posting Bible photo in Saudi Arabia",
-      "description": "Jafel Filho nearly got in trouble for posting a photo of the Bible.",
-      "url": "https://www.sherdog.com/news/news/UFC-fighter-says-he-received-threats-over-posting-Bible-photo-in-Saudi-Arabia-203938",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-fighter-says-he-received-threats-over-posting-bible-photo-in-saudi-arabia-1796966278876.jpeg",
-      "source": "Sherdog.com",
-      "publishedAt": "2026-12-10T03:02:39Z",
-      "author": "Sayan Nag"
-    },
-    {
-      "title": "Charles Johnson sees similarities to Brandon Moreno but explains how fuel differs",
-      "description": "Charles Johnson has a lot of respect for former UFC flyweight champion Brandon Moreno, and it's hard not to.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/09/ufc-335-charles-johnson-sees-brandon-moreno-golden-opportunity/93161537007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/charles-johnson-sees-similarities-to-brandon-moreno-but-explains-how-fuel-differs-1796966278876.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-10T03:00:54Z",
-      "author": "Nolan King, Jeronimo Guerra"
-    },
-    {
-      "title": "mma-betting-odds-api added to PyPI",
-      "description": "Compare moneylines and props across UFC and 15 other promotions, and track line movement.",
-      "url": "https://pypi.org/project/mma-betting-odds-api/",
-      "image": null,
-      "source": "Pypi.org",
-      "publishedAt": "2026-12-10T02:31:06Z",
-      "author": null
-    },
-    {
-      "title": "Brandon Moreno ready for 'best Charles Johnson ever' at UFC 335",
-      "description": "Brandon Moreno has taken Charles Johnson's erratic performances into account going into their UFC 335 fight.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/09/ufc-335-brandon-moreno-ready-best-charles-johnson-ever/93165897007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/brandon-moreno-ready-for-best-charles-johnson-ever-at-ufc-335-1796966278877.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-10T02:20:20Z",
-      "author": "Mike Bohn, Ken Hathaway"
     }
   ],
   "matchups": [

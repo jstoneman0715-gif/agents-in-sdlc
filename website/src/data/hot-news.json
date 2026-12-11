@@ -1,15 +1,87 @@
 {
-  "lastUpdated": "2026-12-11T05:18:00.778Z",
+  "lastUpdated": "2026-12-11T14:10:45.795Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "The Daily Mania: Thursday",
+      "description": "﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿Your daily source for off topic chatter with the MMA Mania faithful.",
+      "url": "https://www.mmamania.com/daily_mania_ufc_mma/491017/the-daily-mania-thursday",
+      "image": "/fightonomics/agents/mma-news-updater/images/the-daily-mania-thursday-1796998244390.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-10T14:05:00Z",
+      "author": "Tim Edwards"
+    },
+    {
+      "title": "The Inner Circle 42 Weigh-In & Hydration Test Results",
+      "description": "The Inner Circle 42 Weigh-In & Hydration Test Results.",
+      "url": "https://www.onefc.com/press-releases/the-inner-circle-42-weigh-in-hydration-test-results/",
+      "image": "/fightonomics/agents/mma-news-updater/images/the-inner-circle-42-weigh-in-hydration-test-results-1796998244392.jpeg",
+      "source": "Onefc.com",
+      "publishedAt": "2026-12-10T13:56:37Z",
+      "author": "ONE Championship"
+    },
+    {
+      "title": "Muhammad Ali Boxing Revival Act explained: How federal reforms could change boxing",
+      "description": "The Muhammad Ali Boxing Revival Act could reshape the sport. Here's what changes for fighters and why Dana White supports the federal reforms.",
+      "url": "https://www.usatoday.com/story/sports/boxing/2026/12/10/muhammad-ali-boxing-revival-act-explained/93031117007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/muhammad-ali-boxing-revival-act-explained-how-federal-reforms-could-change-boxing-1796998244393.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-10T13:51:39Z",
+      "author": "Elizabeth Flores"
+    },
+    {
+      "title": "Kamaru Usman just hopes Israel Adesanya is honest with himself amid 5-fight skid",
+      "description": "Kamaru Usman wants Israel Adesanya to make the decision about retirement on his own.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/10/ufc-kamaru-usman-israel-adesanya-honest-about-retirement/93156642007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/kamaru-usman-just-hopes-israel-adesanya-is-honest-with-himself-amid-5-fight-skid-1796998244394.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-10T13:50:21Z",
+      "author": "Farah Hannoun"
+    },
+    {
+      "title": "Kyler Phillips eager to test 'super good' Ethyn Ewing at UFC 335",
+      "description": "Kyler Phillips has rave reviews for UFC 335 opponent Ethyn Ewing.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/10/ufc-335-kyler-phillips-eager-test-ethyn-ewing-super-good/93167673007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/kyler-phillips-eager-to-test-super-good-ethyn-ewing-at-ufc-335-1796998244395.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-10T13:01:08Z",
+      "author": "Mike Bohn, Ken Hathaway"
+    },
+    {
+      "title": "How old is Tyson Fury? Age and career timeline, from first boxing fight to facing Anthony Joshua",
+      "description": "Tyson Fury became a star after dethroning Wladimir Klitschko. Here's a breakdown of his career, from when he started to how old he will be when he faces Anthony Joshua.",
+      "url": "https://www.sportingnews.com/us/boxing/news/how-old-tyson-fury-age-career-timeline-boxing/80243780f5006efdedfec896",
+      "image": "/fightonomics/agents/mma-news-updater/images/how-old-is-tyson-fury-age-and-career-timeline-from-first-boxing-fight-to-facing-anthony-joshua-1796998244396.jpeg",
+      "source": "Sporting News",
+      "publishedAt": "2026-12-10T11:00:01Z",
+      "author": "Daniel Yanofsky"
+    },
+    {
+      "title": "The Inner Circle 42 Weigh-In Results: Tang Kai Misses Weight, Stripped Of Featherweight MMA World Title",
+      "description": "Every athlete is cleared, and all five bouts hit live.onefc.com exclusively for subscribers on Friday, December 11.",
+      "url": "https://www.onefc.com/news/weigh-in-results-tang-kai-loses-featherweight-gold-on-the-scales-baatarkhuu-di-bella-and-wang-pass-with-flying-colors-at-the-inner-circle-42/",
+      "image": "/fightonomics/agents/mma-news-updater/images/the-inner-circle-42-weigh-in-results-tang-kai-misses-weight-stripped-of-featherweight-mma-world-title-1796998244397.jpeg",
+      "source": "Onefc.com",
+      "publishedAt": "2026-12-10T10:18:53Z",
+      "author": "Chris Mohan"
+    },
+    {
+      "title": "Chael Sonnen Draws Bizarre Comparison Between UFC’s BMF Title and an Olympic Medal",
+      "description": "Ahead of the BMF title fight between Charles Oliveira and Diego Lopes, the former two-time UFC title challenger has come up with a weird analogy.",
+      "url": "https://sports.yahoo.com/mma/articles/chael-sonnen-draws-bizarre-comparison-060633123.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/chael-sonnen-draws-bizarre-comparison-between-ufc-s-bmf-title-and-an-olympic-medal-1796998244398.jpeg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-10T06:06:33Z",
+      "author": "Kshitiz Kumar Singh"
+    },
+    {
       "title": "Charles Oliveira Says UFC 335 Missed a Massive Opportunity by Choosing Las Vegas Over Brazil",
       "description": "Charles Oliveira believes that UFC 335 should have taken place in Brazil because of the likes of Alex Pereira and Diego Lopes in the headliners.",
       "url": "https://sports.yahoo.com/mma/articles/charles-oliveira-says-ufc-335-050945380.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/charles-oliveira-says-ufc-335-missed-a-massive-opportunity-by-choosing-las-vegas-over-brazil-1796966278843.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/charles-oliveira-says-ufc-335-missed-a-massive-opportunity-by-choosing-las-vegas-over-brazil-1796998244399.jpeg",
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-10T05:09:45Z",
       "author": "Kshitiz Kumar Singh"
@@ -18,7 +90,7 @@
       "title": "Israel Adesanya reflects on fifth consecutive defeat: ‘I’m happy with the performance’",
       "description": "Bringing you the weird and wild from the world of MMA each and every weeknight!",
       "url": "https://www.mmamania.com/ufc-news/490970/israel-adesanya-reflects-on-fifth-consecutive-defeat-im-happy-with-the-performance",
-      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesanya-reflects-on-fifth-consecutive-defeat-i-m-happy-with-the-performance-1796966278844.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesanya-reflects-on-fifth-consecutive-defeat-i-m-happy-with-the-performance-1796998244400.jpeg",
       "source": "MMA Mania",
       "publishedAt": "2026-12-10T04:59:00Z",
       "author": "Andrew Richardson"
@@ -27,7 +99,7 @@
       "title": "Charles Oliveira slams critics, defends his BMF title win over Max Holloway",
       "description": "Charles Oliveira believes those who criticized his performance against Max Holloway don’t understand mixed martial arts.",
       "url": "https://www.sherdog.com/news/news/Charles-Oliveira-slams-critics-defends-his-BMF-title-win-over-Max-Holloway-203942",
-      "image": "/fightonomics/agents/mma-news-updater/images/charles-oliveira-slams-critics-defends-his-bmf-title-win-over-max-holloway-1796966278845.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/charles-oliveira-slams-critics-defends-his-bmf-title-win-over-max-holloway-1796998244400.jpeg",
       "source": "Sherdog.com",
       "publishedAt": "2026-12-10T04:31:46Z",
       "author": "Sayan Nag"
@@ -36,7 +108,7 @@
       "title": "Israel Adesanya Not Ready to Retire After UFC Saudi Arabia, Reveals He Was Happy to Go the Full 25 Minutes",
       "description": "Israel Adesanya does not wish to retire and hopes to return in 2027 after recovering from his foot injury suffered at UFC Saudi Arabia.",
       "url": "https://sports.yahoo.com/mma/articles/israel-adesanya-not-ready-retire-040346221.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesanya-not-ready-to-retire-after-ufc-saudi-arabia-reveals-he-was-happy-to-go-the-full-25-minutes-1796966278846.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesanya-not-ready-to-retire-after-ufc-saudi-arabia-reveals-he-was-happy-to-go-the-full-25-minutes-1796998244401.jpeg",
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-10T04:03:46Z",
       "author": "Kshitiz Kumar Singh"
@@ -45,7 +117,7 @@
       "title": "Ethyn Ewing wants UFC to re-sign Farid Basharat for one reason",
       "description": "Ethyn Ewing wants the Ultimate Fighting Championship to re-sign Farid Basharat.",
       "url": "https://www.sherdog.com/news/news/Ethyn-Ewing-wants-UFC-to-resign-Farid-Basharat-for-one-reason-203939",
-      "image": "/fightonomics/agents/mma-news-updater/images/ethyn-ewing-wants-ufc-to-re-sign-farid-basharat-for-one-reason-1796966278847.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/ethyn-ewing-wants-ufc-to-re-sign-farid-basharat-for-one-reason-1796998244402.jpeg",
       "source": "Sherdog.com",
       "publishedAt": "2026-12-10T03:23:40Z",
       "author": "Sayan Nag"
@@ -54,7 +126,7 @@
       "title": "Mairon Santos Explains Double Callout of Patricio Pitbull and Renato Moicano Following UFC Saudi Arabia Knockout",
       "description": "Mairon Santos entered UFC Saudi Arabia as the underdog, determined to upset Akbar Abdullaev to solidify himself as the next upcoming prospect, and he did just that. Santos fought a technical fight, securing a second-round knockout via head kick, earning himse…",
       "url": "https://sports.yahoo.com/mma/articles/mairon-santos-explains-double-callout-030927079.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/mairon-santos-explains-double-callout-of-patricio-pitbull-and-renato-moicano-following-ufc-saudi-arabia-knockout-1796966278849.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/mairon-santos-explains-double-callout-of-patricio-pitbull-and-renato-moicano-following-ufc-saudi-arabia-knockout-1796998244402.jpeg",
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-10T03:09:27Z",
       "author": "Bishop Lister"
@@ -63,7 +135,7 @@
       "title": "UFC fighter says he received threats over posting Bible photo in Saudi Arabia",
       "description": "Jafel Filho nearly got in trouble for posting a photo of the Bible.",
       "url": "https://www.sherdog.com/news/news/UFC-fighter-says-he-received-threats-over-posting-Bible-photo-in-Saudi-Arabia-203938",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-fighter-says-he-received-threats-over-posting-bible-photo-in-saudi-arabia-1796966278849.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-fighter-says-he-received-threats-over-posting-bible-photo-in-saudi-arabia-1796998244403.jpeg",
       "source": "Sherdog.com",
       "publishedAt": "2026-12-10T03:02:39Z",
       "author": "Sayan Nag"
@@ -72,7 +144,7 @@
       "title": "Charles Johnson sees similarities to Brandon Moreno but explains how fuel differs",
       "description": "Charles Johnson has a lot of respect for former UFC flyweight champion Brandon Moreno, and it's hard not to.",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/09/ufc-335-charles-johnson-sees-brandon-moreno-golden-opportunity/93161537007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/charles-johnson-sees-similarities-to-brandon-moreno-but-explains-how-fuel-differs-1796966278850.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/charles-johnson-sees-similarities-to-brandon-moreno-but-explains-how-fuel-differs-1796998244404.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-10T03:00:54Z",
       "author": "Nolan King, Jeronimo Guerra"
@@ -90,7 +162,7 @@
       "title": "Brandon Moreno ready for 'best Charles Johnson ever' at UFC 335",
       "description": "Brandon Moreno has taken Charles Johnson's erratic performances into account going into their UFC 335 fight.",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/09/ufc-335-brandon-moreno-ready-best-charles-johnson-ever/93165897007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/brandon-moreno-ready-for-best-charles-johnson-ever-at-ufc-335-1796966278853.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/brandon-moreno-ready-for-best-charles-johnson-ever-at-ufc-335-1796998244408.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-10T02:20:20Z",
       "author": "Mike Bohn, Ken Hathaway"
@@ -99,7 +171,7 @@
       "title": "'I don't need the UFC': Jared Gordon addresses UFC release concerns",
       "description": "Jared Gordon isn’t worried about getting cut by the Ultimate Fighting Championship.",
       "url": "https://www.sherdog.com/news/news/I-dont-need-the-UFC-Jared-Gordon-addresses-UFC-release-concerns-203936",
-      "image": "/fightonomics/agents/mma-news-updater/images/i-don-t-need-the-ufc-jared-gordon-addresses-ufc-release-concerns-1796966278854.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/i-don-t-need-the-ufc-jared-gordon-addresses-ufc-release-concerns-1796998244409.jpeg",
       "source": "Sherdog.com",
       "publishedAt": "2026-12-10T02:19:28Z",
       "author": "Sayan Nag"
@@ -108,82 +180,10 @@
       "title": "Tang Kai Vs. Enkh-Orgil Baatarkhuu: 4 Keys To Victory In ONE Featherweight MMA World Title Fight At The Inner Circle 42",
       "description": "Counterstriking, clinch pressure, and submissions could decide a thrilling MMA World Title battle.",
       "url": "https://www.onefc.com/features/tang-kai-vs-enkh-orgil-baatarkhuu-4-keys-to-victory-in-one-featherweight-mma-world-title-fight-at-the-inner-circle-42/",
-      "image": "/fightonomics/agents/mma-news-updater/images/tang-kai-vs-enkh-orgil-baatarkhuu-4-keys-to-victory-in-one-featherweight-mma-world-title-fight-at-the-inner-circle-42-1796966278854.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/tang-kai-vs-enkh-orgil-baatarkhuu-4-keys-to-victory-in-one-featherweight-mma-world-title-fight-at-the-inner-circle-42-1796998244410.jpeg",
       "source": "Onefc.com",
       "publishedAt": "2026-12-10T02:09:30Z",
       "author": "Fachrul Sidiq"
-    },
-    {
-      "title": "Tyson Fury vs. Anthony Joshua can help impact combat sports",
-      "description": "A Netflix documentary about Tyson Fury and his mental health struggles can help spur dialogue about mental health issues in combat sports.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/09/tyson-fury-vs-anthony-joshua-can-help-impact-combat-sports/93164436007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/tyson-fury-vs-anthony-joshua-can-help-impact-combat-sports-1796966278855.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-10T01:45:19Z",
-      "author": "Josh Peter"
-    },
-    {
-      "title": "Broken & forgotten: How UFC 335’s Cody Haddon looks to make up for lost time",
-      "description": "“Regret for wasted time is more wasted time.” — Mason Cooley",
-      "url": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/490649/broken-forgotten-how-ufc-335s-cody-haddon-looks-to-make-up-for-lost-time",
-      "image": "/fightonomics/agents/mma-news-updater/images/broken-forgotten-how-ufc-335-s-cody-haddon-looks-to-make-up-for-lost-time-1796966278855.jpeg",
-      "source": "MMA Mania",
-      "publishedAt": "2026-12-10T01:43:14Z",
-      "author": "Alexander Behunin"
-    },
-    {
-      "title": "Gamebred Bareknuckle MMA fight card, start time, date and location | Pena vs. Holobaugh",
-      "description": "Jorge Masvidal’s promotion, Gamebred Bareknuckle MMA, is back, bringing a very fun card full of former Ultimate Fighting Championship (UFC) fighters. It is the semi-finals of the 16-man Heavyweight and Lightweight tournament, with the winners taking home $500…",
-      "url": "https://www.mmamania.com/bare-knuckle-boxing-results-rules-ppv/490949/gamebred-bareknuckle-mma-fight-card-start-time-date-and-location-pena-vs-holobaugh",
-      "image": "/fightonomics/agents/mma-news-updater/images/gamebred-bareknuckle-mma-fight-card-start-time-date-and-location-pena-vs-holobaugh-1796966278856.jpeg",
-      "source": "MMA Mania",
-      "publishedAt": "2026-12-10T01:09:49Z",
-      "author": "Alexander Behunin"
-    },
-    {
-      "title": "Alex Pereira focused on title shot next, not Josh Hokit rivalry: ‘There’s a plan already’ - MMA Fighting",
-      "description": "<ol><li>Alex Pereira focused on title shot next, not Josh Hokit rivalry: ‘There’s a plan already’  MMA Fighting\r\n</li><li>Johnny Walker slams Josh Hokit over light heavyweight talk  Sherdog\r\n</li><li>Josh Hokit makes peace with Alex Pereira until after UFC 33…",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXh4MGR2NkJrclZ1OFVqRDZ5NmNHYTctdVJSQ2ZVYlo4WE9fZjh0T3g1M0x1eThtZFNLeGR5WXRHUkd4WTJOczNEUXFpNzZybVdLcWg4a0JMREhSbkRxMEZEcWUzcTM1VkVYNWRMdlVPdTdhZDM1cm5vOU1LaVJFdXI4RkxONzQ1c3BPYVdZa3UyNG11cVpTRXltdmtKbUdMc24wNDhwRVNkMXVibmVKZ1JyN0dYX2NzVTBXcXhpM28?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC2dQjUYmpcntJDwqfQndlbpHGIvMWHuCcOW0QjUj8nCYXXQUt7rEE33Dm-6uY46s6alExxT9kB5Z8e_UtQPdXLVIZqUs34",
-      "image": null,
-      "source": "Google News",
-      "publishedAt": "2026-12-10T00:32:00Z",
-      "author": null
-    },
-    {
-      "title": "Brazilian MMA insiders warn Alex Pereira of dangers against Sergei Pavlovich at UFC 335",
-      "description": "Alex Pereira faces a demanding assignment against Sergei Pavlovich in the UFC 335 co-main event Saturday in Las Vegas.",
-      "url": "https://www.sherdog.com/news/articles/Brazilian-MMA-insiders-warn-Alex-Pereira-of-dangers-against-Sergei-Pavlovich-at-UFC-335-203934",
-      "image": "/fightonomics/agents/mma-news-updater/images/brazilian-mma-insiders-warn-alex-pereira-of-dangers-against-sergei-pavlovich-at-ufc-335-1796966278858.jpeg",
-      "source": "Sherdog.com",
-      "publishedAt": "2026-12-10T00:12:08Z",
-      "author": "Marcelo Alonso"
-    },
-    {
-      "title": "Charles Oliveira fires back at critics of non-BMF-style win over Max Holloway",
-      "description": "Charles Oliveira responds to those critics who claim he didn't fight in a BMF manner against Max Holloway.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/09/charles-oliveira-responds-ufc-bmf-style-critics/93166902007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/charles-oliveira-fires-back-at-critics-of-non-bmf-style-win-over-max-holloway-1796966278858.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-09T23:20:29Z",
-      "author": "Danny Segura"
-    },
-    {
-      "title": "UFC's BMF title is nearly dead. It's up to Charles Oliveira to finish it off — or bring it back to life",
-      "description": "Charles Oliveira fought smart in his BMF title victory. Fans hated it. Now he has to decide whether to get dumb and fun against Diego Lopes, or risk draining any last hint of meaning from the BMF belt.",
-      "url": "https://sports.yahoo.com/mma/article/ufc-335-bmf-title-is-nearly-dead-its-up-to-charles-oliveira-to-finish-it-off--or-bring-it-back-to-life-221006813.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-s-bmf-title-is-nearly-dead-it-s-up-to-charles-oliveira-to-finish-it-off-or-bring-it-back-to-life-1796966278859.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-09T22:10:06Z",
-      "author": "Ben Fowlkes"
-    },
-    {
-      "title": "New life at lightweight: Diego Lopes hopes UFC 335 test signals permanence",
-      "description": "Diego Lopes is feeling good at lightweight at UFC 335 – but will that feeling hold?",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/09/ufc-335-diego-lopes-media-day-interview-lightweight-charles-oliveira/93164737007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/new-life-at-lightweight-diego-lopes-hopes-ufc-335-test-signals-permanence-1796966278860.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-09T21:40:15Z",
-      "author": "Nolan King, Ken Hathaway"
     }
   ]
 }
