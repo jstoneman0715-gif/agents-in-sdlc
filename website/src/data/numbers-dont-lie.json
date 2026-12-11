@@ -1,10 +1,19 @@
 {
-  "lastUpdated": "2026-12-10T13:39:34.331Z",
+  "lastUpdated": "2026-12-11T05:18:00.778Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
+    {
+      "title": "Former 'Ultimate Fighter' winner announces MMA retirement",
+      "description": "Macy Chiasson has announced her retirement from mixed martial arts after a decade-long professional career.",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_957af83c-34e5-4615-98f0-3ec40eecbdae",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-09T18:53:10Z",
+      "author": null
+    },
     {
       "title": "Midnight Mania! Fury ‘Won’t Be Upset’ If Beaten By Joshua",
       "description": "Bringing you the weird and wild from the world of MMA each and every weeknight!",
@@ -63,7 +72,7 @@
       "title": "Adesanya-Kopylov, Amosov-Machado Garry close picks at UFC Saudi Arabia",
       "description": "UFC Saudi Arabia pick results, fight analytics from our 11 editors, writers, radio hosts and videographers",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/04/ufc-fight-night-saudi-arabia-israel-adesanya-vs-roman-kopylov-reader-predictions-picks-mma-betting/93091042007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/adesanya-kopylov-amosov-machado-garry-close-picks-at-ufc-saudi-arabia-1796909972480.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/adesanya-kopylov-amosov-machado-garry-close-picks-at-ufc-saudi-arabia-1796966278864.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-04T21:20:27Z",
       "author": "Matt Erickson"
@@ -84,15 +93,6 @@
       "image": null,
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-02T17:00:00Z",
-      "author": null
-    },
-    {
-      "title": "Jon Jones continues side quests away from the UFC by partnering with a new MMA organisation",
-      "description": "As the uncertainty around his UFC status continues, Jon Jones is keeping busy elsewhere. Jones requested his release from Dana White’s promotion after being denied a comeback fight at the White House this past summer.",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_2a81ce1e-f265-429d-9c1e-12e8b8ef2834",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-02T16:37:00Z",
       "author": null
     }
   ]
