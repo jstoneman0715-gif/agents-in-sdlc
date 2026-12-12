@@ -1,10 +1,19 @@
 {
-  "lastUpdated": "2026-12-12T05:07:50.426Z",
+  "lastUpdated": "2026-12-12T14:04:15.567Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
+    {
+      "title": "UFC’s Max Holloway says he’s done with Conor McGregor",
+      "description": "UFC star Conor McGregor believes he has unfinished business left with Max Holloway. At UFC 329, McGregor made his MMA comeback against Holloway . However, just seconds into the fight, McGregor injured his ACL and had to back out . The match was called off, an…",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_cf688397-683e-4b5e-9881-1a160810c2a9",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-11T13:10:34Z",
+      "author": null
+    },
     {
       "title": "Former 'Ultimate Fighter' winner announces MMA retirement",
       "description": "Macy Chiasson has announced her retirement from mixed martial arts after a decade-long professional career.",
@@ -72,7 +81,7 @@
       "title": "Adesanya-Kopylov, Amosov-Machado Garry close picks at UFC Saudi Arabia",
       "description": "UFC Saudi Arabia pick results, fight analytics from our 11 editors, writers, radio hosts and videographers",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/04/ufc-fight-night-saudi-arabia-israel-adesanya-vs-roman-kopylov-reader-predictions-picks-mma-betting/93091042007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/adesanya-kopylov-amosov-machado-garry-close-picks-at-ufc-saudi-arabia-1797052065850.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/adesanya-kopylov-amosov-machado-garry-close-picks-at-ufc-saudi-arabia-1797084252729.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-04T21:20:27Z",
       "author": "Matt Erickson"
@@ -84,15 +93,6 @@
       "image": null,
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-03T01:34:50Z",
-      "author": null
-    },
-    {
-      "title": "‘Brutal reminder’: Pros react to tragic death of Sho Sekihara",
-      "description": "Sho Sekihara’s death has shaken the MMA world",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_262b7383-0202-4330-bf73-8a84da3dca08",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-02T17:00:00Z",
       "author": null
     }
   ]
