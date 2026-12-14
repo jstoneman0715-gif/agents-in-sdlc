@@ -1,10 +1,19 @@
 {
-  "lastUpdated": "2026-12-13T12:20:26.826Z",
+  "lastUpdated": "2026-12-14T03:16:40.210Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
+    {
+      "title": "UFC 335: Oliveira vs. Lopes preview show live stream",
+      "description": "Before the fights get underway, join MMA Junkie's Farah Hannoun and Mike Bohn for a live-streamed preview of UFC 335 in Las Vegas.",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_42a54847-b4a0-4536-91db-88fb577a7b07",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-12T19:45:35Z",
+      "author": null
+    },
     {
       "title": "UFC’s Max Holloway says he’s done with Conor McGregor",
       "description": "UFC star Conor McGregor believes he has unfinished business left with Max Holloway. At UFC 329, McGregor made his MMA comeback against Holloway . However, just seconds into the fight, McGregor injured his ACL and had to back out . The match was called off, an…",
@@ -81,19 +90,10 @@
       "title": "Adesanya-Kopylov, Amosov-Machado Garry close picks at UFC Saudi Arabia",
       "description": "UFC Saudi Arabia pick results, fight analytics from our 11 editors, writers, radio hosts and videographers",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/04/ufc-fight-night-saudi-arabia-israel-adesanya-vs-roman-kopylov-reader-predictions-picks-mma-betting/93091042007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/adesanya-kopylov-amosov-machado-garry-close-picks-at-ufc-saudi-arabia-1797164422707.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/adesanya-kopylov-amosov-machado-garry-close-picks-at-ufc-saudi-arabia-1797218194195.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-04T21:20:27Z",
       "author": "Matt Erickson"
-    },
-    {
-      "title": "MMA Legend Retired After A Stroke In 2019. At 52, He’s Headlining In Munich",
-      "description": "Mirko Cro Cop returns at 52 against Hatef Moeil in the FNC 37 main event on Feb. 6, 2027, in Munich. Here's the date, the opponent and the concerns.",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_4563875d-924b-4fa4-b15a-ef147841355c",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-03T01:34:50Z",
-      "author": null
     }
   ]
 }
