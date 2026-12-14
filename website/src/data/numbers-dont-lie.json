@@ -1,10 +1,28 @@
 {
-  "lastUpdated": "2026-12-14T03:16:40.210Z",
+  "lastUpdated": "2026-12-14T13:05:57.473Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
+    {
+      "title": "UFC 335 post-fight show: Reaction to Alex Pereira, Diego Lopes’ eye-opening knockouts",
+      "description": "MMA Fighting reacts to the final UFC card of 2026",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_18606696-8b45-4ef9-b3f6-ac7f946ab480",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-13T07:21:34Z",
+      "author": null
+    },
+    {
+      "title": "'Ilia next': Fighters react to Diego Lopes' UFC 335 BMF title KO of Charles Oliveira",
+      "description": "The MMA community reacted to Diego Lopes' brutal KO of Charles Oliveira to claim the BMF belt at UFC 335 in the final fight of 2026.",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_73f54a2f-35c6-4486-aea1-0a209a10bb2e",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-13T05:06:08Z",
+      "author": null
+    },
     {
       "title": "UFC 335: Oliveira vs. Lopes preview show live stream",
       "description": "Before the fights get underway, join MMA Junkie's Farah Hannoun and Mike Bohn for a live-streamed preview of UFC 335 in Las Vegas.",
@@ -76,24 +94,6 @@
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-05T21:03:54Z",
       "author": null
-    },
-    {
-      "title": "【明星幕後】崔叡娜YENA的7個魔性魅力！童年是抗癌鬥士、IZ*ONE友情超暖心，私下是超級孝順女兒！ | ELLE",
-      "description": "憑藉洗腦神曲〈Catch Catch〉席捲社群的YENA（崔叡娜），更一舉奪得MMA「最佳女SOLO歌手」獎項！從《PRODUCE 48》到IZ*ONE，再到如今獨當一面的SOLO歌手，YENA究竟還藏著哪些不為人知的魅力？跟著ELLE一起盤點她的7大亮點！",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b831d8ac-4ebc-4f1c-806e-81a74c89aec8",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-04T22:10:00Z",
-      "author": null
-    },
-    {
-      "title": "Adesanya-Kopylov, Amosov-Machado Garry close picks at UFC Saudi Arabia",
-      "description": "UFC Saudi Arabia pick results, fight analytics from our 11 editors, writers, radio hosts and videographers",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/04/ufc-fight-night-saudi-arabia-israel-adesanya-vs-roman-kopylov-reader-predictions-picks-mma-betting/93091042007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/adesanya-kopylov-amosov-machado-garry-close-picks-at-ufc-saudi-arabia-1797218194195.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-04T21:20:27Z",
-      "author": "Matt Erickson"
     }
   ]
 }
