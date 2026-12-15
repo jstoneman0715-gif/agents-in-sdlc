@@ -1,10 +1,19 @@
 {
-  "lastUpdated": "2026-12-14T13:05:57.473Z",
+  "lastUpdated": "2026-12-15T09:29:44.660Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
+    {
+      "title": "The Daily Mania: Sunday",
+      "description": "Here’s your open thread for Sunday. How’s everyone doing today? Also, we got an app! MMA ADJACENT No breaks in sumo. The big boys are on tour ahead of the January tournament. Here’s Hoshoryu taking on Yoshinofuji in some exhibition bouts. Hoshoryu then puts Y…",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8eb6217d-388a-4a37-90ef-84a972b54376",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-13T14:05:00Z",
+      "author": null
+    },
     {
       "title": "UFC 335 post-fight show: Reaction to Alex Pereira, Diego Lopes’ eye-opening knockouts",
       "description": "MMA Fighting reacts to the final UFC card of 2026",
@@ -84,15 +93,6 @@
       "image": null,
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-08T01:16:44Z",
-      "author": null
-    },
-    {
-      "title": "'Early stoppage': Fighters react to Ian Machado Garry's TKO of Yaroslav Amosov at UFC Saudi Arabia",
-      "description": "The MMA community reacted to Ian Machado Garry's impressive TKO of Yaroslav Amosov at UFC Saudi Arabia.",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_47ff3412-390d-4055-9480-00a1cf59b546",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-05T21:03:54Z",
       "author": null
     }
   ]
