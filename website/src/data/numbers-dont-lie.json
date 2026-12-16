@@ -1,10 +1,19 @@
 {
-  "lastUpdated": "2026-12-15T18:55:21.869Z",
+  "lastUpdated": "2026-12-16T05:34:28.120Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
+    {
+      "title": "Midnight Mania Highlights! Lineker Demolishes Brandao In Bare Knuckle Debut",
+      "description": "Bringing you the weird and wild from the world of MMA each and every weeknight!",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_0a9b84a5-7961-4c04-8ad3-afe302e5ef35",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-15T04:59:00Z",
+      "author": null
+    },
     {
       "title": "The Daily Mania: Sunday",
       "description": "Here’s your open thread for Sunday. How’s everyone doing today? Also, we got an app! MMA ADJACENT No breaks in sumo. The big boys are on tour ahead of the January tournament. Here’s Hoshoryu taking on Yoshinofuji in some exhibition bouts. Hoshoryu then puts Y…",
@@ -85,15 +94,6 @@
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-08T21:30:21Z",
       "author": "Chuck Mindenhall"
-    },
-    {
-      "title": "MMA Junkie Radio #3725: Roberto Solidic interview, UFC Saudi Arabia recap, more",
-      "description": "Check out the latest episode of MMA Junkie Radio with \"Gorgeous\" George and \"Goze.\"",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_3f7b959a-10c1-4757-8aaf-ab5479cf5db1",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-08T01:16:44Z",
-      "author": null
     }
   ]
 }
