@@ -1,10 +1,19 @@
 {
-  "lastUpdated": "2026-12-17T05:05:02.649Z",
+  "lastUpdated": "2026-12-17T17:39:33.944Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
+    {
+      "title": "永豐銀MMA非約轉　新增跨裝置驗證機制",
+      "description": "[NOWNEWS今日新聞]為強化金融交易安全並降低詐騙風險，永豐銀行今（16）日宣布，在個人電腦網頁版「MMA金融交易網」非約定轉帳功能，新增跨裝置驗證機制，使用者於個人行動裝置安裝永豐行動銀行App...",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_72617cd8-f905-4ebb-bb26-08fd4a59706b",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-16T07:50:58Z",
+      "author": null
+    },
     {
       "title": "【戰略快評】美加速推動平價無人機 強化海上打擊戰力",
       "description": "◎舒孝煌 美國空軍於本月5日證實，已選定7家公司，展開低成本、半自主無人機的研發設計工作，包含安杜里爾（Anduril）、Chaos Industries、通用原子（General Atomics）、Grid Aero、Otto Aerospace、Shield AI及蜂群航星（Swarm Aero）等業者均已獲得美國空軍合約，將發展名為「大量模組化航空器」（MMA）的無人機設計及原型機。 MMA計畫由美國空軍與戰爭部旗下「國防創新單位」（DIU）共同推動，美國空軍希望在2032年前部署500架低成本、可承受...",
@@ -84,15 +93,6 @@
       "image": null,
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-09T04:59:00Z",
-      "author": null
-    },
-    {
-      "title": "TUF 28 winner Macy Chiasson indicates MMA retirement: 'Flame is dimming'",
-      "description": "Macy Chiasson announces is walking away from MMA.",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_2769b675-87bc-43c1-9bff-afb05743364b",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-09T01:30:22Z",
       "author": null
     }
   ]
