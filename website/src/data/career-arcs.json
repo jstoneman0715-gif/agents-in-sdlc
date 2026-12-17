@@ -1,15 +1,69 @@
 {
-  "lastUpdated": "2026-12-16T20:47:14.888Z",
+  "lastUpdated": "2026-12-17T05:05:02.649Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "Midnight Mania: I Think YOU’D Be Surprised Joe Rogan!",
+      "description": "Bringing you the weird and wild from the world of MMA each and every weeknight!",
+      "url": "https://www.mmamania.com/ufc-news/492679/brendan-schaub-finally-responds-to-joe-rogans-famous-cain-comparison-hes-not-from-our-world",
+      "image": "/fightonomics/agents/mma-news-updater/images/midnight-mania-i-think-you-d-be-surprised-joe-rogan-1797483899806.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-16T04:59:00Z",
+      "author": "Andrew Richardson"
+    },
+    {
+      "title": "GFL 1 fight card, start time, how to watch | Miami Monsters vs. Buenos Aires Gauchos",
+      "description": "Remember when Urijah Faber and Renan Barao were supposed to complete their highly anticipated trilogy that absolutely nobody asked for? Well, a little more than a year and a half after Global Fight League (GFL) canceled its first two events in Los Angeles, Ca…",
+      "url": "https://www.mmamania.com/gfl-global-fight-league/492684/gfl-1-fight-card-start-time-how-to-watch-miami-monsters-vs-buenos-aires-gauchos",
+      "image": "/fightonomics/agents/mma-news-updater/images/gfl-1-fight-card-start-time-how-to-watch-miami-monsters-vs-buenos-aires-gauchos-1797483899806.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-16T02:00:00Z",
+      "author": "Alexander Behunin"
+    },
+    {
+      "title": "Jake Paul offers to forfeit entire fight purse and retire from boxing if Cedric Doumbe beats him",
+      "description": "Paul and Doumbe appeared on \"The Ariel Helwani Show\" Tuesday in a joint face-to-face to preview their Christmas Eve fight — and the banter quickly got heated...",
+      "url": "https://sports.yahoo.com/boxing/article/jake-paul-offers-to-forfeit-entire-fight-purse-and-retire-from-boxing-if-cedric-doumbe-beats-him-012407741.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-offers-to-forfeit-entire-fight-purse-and-retire-from-boxing-if-cedric-doumbe-beats-him-1797483899806.jpeg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-16T01:24:07Z",
+      "author": "Drake Riggs"
+    },
+    {
+      "title": "Ethyn Ewing doing what he envisioned with UFC 335 win",
+      "description": "Not the droids he was looking for? Not at all for Ethyn Ewing. This is playing out exactly how he figured it would.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/15/ufc-335-video-ethyn-ewing-predicted-run-of-success/93245044007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/ethyn-ewing-doing-what-he-envisioned-with-ufc-335-win-1797483899807.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-15T23:00:31Z",
+      "author": "Matt Erickson, Ken Hathaway"
+    },
+    {
+      "title": "Cody Haddon ready for respect, rankings after finishing Gutierrez at UFC 335",
+      "description": "Now that he's 3-0 as a UFC bantamweight, Cody Haddon is ready to get his flowers.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/15/ufc-335-video-cody-haddon-wants-respect-rankings-bantamweight-tko/93242873007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/cody-haddon-ready-for-respect-rankings-after-finishing-gutierrez-at-ufc-335-1797483899807.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-15T22:10:18Z",
+      "author": "Matt Erickson, Ken Hathaway"
+    },
+    {
+      "title": "Guilty plea expected in UFC fight-fixing case, per report, after 5 others plead not guilty",
+      "description": "Of the six men indicted for allegedly rigging UFC fights, five have pleaded not guilty while Isaac Durlgarian is expected to enter a guilty plea.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/15/ufc-fight-fixing-case-isaac-dulgarian-expected-plead-guilty/93250691007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/guilty-plea-expected-in-ufc-fight-fixing-case-per-report-after-5-others-plead-not-guilty-1797483899808.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-15T21:16:42Z",
+      "author": "Josh Peter"
+    },
+    {
       "title": "California approves four-event grounded knee trial for Scott Coker’s Ki MMA",
       "description": "Ki MMA has received approval to allow knees to the head of a grounded opponent during a four-event trial in California.",
       "url": "https://www.sherdog.com/news/news/California-approves-fourevent-grounded-knee-trial-for-Scott-Cokers-Ki-MMA-204014",
-      "image": "/fightonomics/agents/mma-news-updater/images/california-approves-four-event-grounded-knee-trial-for-scott-coker-s-ki-mma-1797454032817.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/california-approves-four-event-grounded-knee-trial-for-scott-coker-s-ki-mma-1797483899808.jpeg",
       "source": "Sherdog.com",
       "publishedAt": "2026-12-15T19:38:26Z",
       "author": "Sourav Chakraborty"
@@ -18,7 +72,7 @@
       "title": "Usman Nurmagomedov hints at upcoming ‘good news’",
       "description": "Will Usman Nurmagomedov announce a signing soon?",
       "url": "https://www.mmafighting.com/pfl/526637/usman-nurmagomedov-hints-at-upcoming-good-news",
-      "image": "/fightonomics/agents/mma-news-updater/images/usman-nurmagomedov-hints-at-upcoming-good-news-1797454032817.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/usman-nurmagomedov-hints-at-upcoming-good-news-1797483899808.jpeg",
       "source": "MMA Fighting",
       "publishedAt": "2026-12-15T19:00:00Z",
       "author": "Alexander K. Lee"
@@ -27,7 +81,7 @@
       "title": "UFC Pound-for-Pound Fighter Rankings: Alex Pereira shows he can still compete with the big boys",
       "description": "'Poatan' reminded many of his brilliant knockout power with his first win at heavyweight to close out 2026",
       "url": "https://www.cbssports.com/ufc/news/ufc-pound-for-pound-fighter-rankings-alex-pereira-top-10/",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-pound-for-pound-fighter-rankings-alex-pereira-shows-he-can-still-compete-with-the-big-boys-1797454032818.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-pound-for-pound-fighter-rankings-alex-pereira-shows-he-can-still-compete-with-the-big-boys-1797483899809.jpeg",
       "source": "CBS Sports",
       "publishedAt": "2026-12-15T17:42:04Z",
       "author": "Brian Campbell"
@@ -36,64 +90,10 @@
       "title": "Former UFC fighter breaks from the pack, will plead guilty to alleged fight-fixing charges on Feb. 1",
       "description": "Former UFC fighters James Krause, Jeff Molina, and Darrick Minner have pleaded not guilty to alleged fight-fixing charges in federal court on Monday. All three fighters were released on $100,000 bond and will return to court at some point in early 2027. As fo…",
       "url": "https://www.mmamania.com/ufc-news/492637/former-ufc-fighter-breaks-from-pack-plead-guilty-alleged-fight-fixing-charges-feb-1",
-      "image": "/fightonomics/agents/mma-news-updater/images/former-ufc-fighter-breaks-from-the-pack-will-plead-guilty-to-alleged-fight-fixing-charges-on-feb-1-1797454032818.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/former-ufc-fighter-breaks-from-the-pack-will-plead-guilty-to-alleged-fight-fixing-charges-on-feb-1-1797483899809.jpeg",
       "source": "MMA Mania",
       "publishedAt": "2026-12-15T17:06:43Z",
       "author": "Jesse Holland"
-    },
-    {
-      "title": "Between the Links: Alex Pereira, Diego Lopes shine at UFC 335, RAF 16, more",
-      "description": "MMA Fighting discusses the biggest topics of the week in combat sports",
-      "url": "https://www.mmafighting.com/ufc/526616/between-the-links-alex-pereira-diego-lopes-shine-at-ufc-335-raf-16-more",
-      "image": "/fightonomics/agents/mma-news-updater/images/between-the-links-alex-pereira-diego-lopes-shine-at-ufc-335-raf-16-more-1797454032818.jpeg",
-      "source": "MMA Fighting",
-      "publishedAt": "2026-12-15T16:30:00Z",
-      "author": "Mike Heck"
-    },
-    {
-      "title": "Israel Adesanya names fighter who's 'right there' to challenge Diego Lopes for BMF",
-      "description": "Israel Adesanya is backing a longtime teammate as Diego Lopes' first UFC BMF title contender.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/15/israel-adesanya-has-name-diego-lopes-first-ufc-bmf-challenger/93232195007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/israel-adesanya-names-fighter-who-s-right-there-to-challenge-diego-lopes-for-bmf-1797454032819.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-15T16:20:24Z",
-      "author": "Mike Bohn"
-    },
-    {
-      "title": "Imane Khelif is back TONIGHT! Olympics gender row boxer, 27, makes professional boxing debut two years on from Paris controversy - and she is fighting 44-year-old with more losses than wins",
-      "description": "Khelif is due to face 44-year-old French fighter Elsa Hemat in her first bout since winning gold in the women's welterweight event at the Paris 2024 Olympics.",
-      "url": "https://www.dailymail.com/sport/boxing/article-16370383/Imane-Khelif-Olympics-gender-row-boxer-professional-boxing-debut-controversy.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/imane-khelif-is-back-tonight-olympics-gender-row-boxer-27-makes-professional-boxing-debut-two-years-on-from-paris-controversy-and-she-is-fighting-44-year-old-with-more-losses-than-wins-1797454032819.jpeg",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-15T10:37:48Z",
-      "author": "Michael Pavitt"
-    },
-    {
-      "title": "“He’s the Perfect BMF Champion” – Daniel Cormier Makes His Feelings Clear on Diego Lopes After UFC 335",
-      "description": "Charles Oliveira's hopes of making another run at lightweight gold took a serious hit at UFC 335, as Diego Lopes handed him a brutal knockout defeat in the main event. The Brazilian barely had time to settle into the contest before finding himself on the rece…",
-      "url": "https://sports.yahoo.com/mma/articles/perfect-bmf-champion-daniel-cormier-041529422.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/he-s-the-perfect-bmf-champion-daniel-cormier-makes-his-feelings-clear-on-diego-lopes-after-ufc-335-1797454032819.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-15T04:15:29Z",
-      "author": "Kshitiz Kumar Singh"
-    },
-    {
-      "title": "Under The Hood: How Tinkering With Classic Cars Rewired Viet Anh Do’s Fighting Mindset",
-      "description": "The Kiwi-Vietnamese's obsession has reshaped his strategy ahead of ONE Fight Night 50 on December 18.",
-      "url": "https://www.onefc.com/features/under-the-hood-how-tinkering-with-classic-cars-rewired-viet-anh-dos-fighting-mindset/",
-      "image": "/fightonomics/agents/mma-news-updater/images/under-the-hood-how-tinkering-with-classic-cars-rewired-viet-anh-do-s-fighting-mindset-1797454032819.jpeg",
-      "source": "Onefc.com",
-      "publishedAt": "2026-12-15T03:22:02Z",
-      "author": "Carlos Cinco"
-    },
-    {
-      "title": "The Thrill and Agony: UFC 335 winner and loser reactions",
-      "description": "The thrill of victory and agony of defeat was seen in the aftermath of UFC 335 with winning and losing fighter reactions.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/mma/blue-corner/2026/12/14/ufc-335-winner-loser-reactions-social-media-x-instagram/93232890007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/the-thrill-and-agony-ufc-335-winner-and-loser-reactions-1797454032820.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-15T03:00:33Z",
-      "author": "Mike Bohn"
     }
   ]
 }
