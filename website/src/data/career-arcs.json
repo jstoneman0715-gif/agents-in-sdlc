@@ -1,15 +1,78 @@
 {
-  "lastUpdated": "2026-12-18T04:32:10.372Z",
+  "lastUpdated": "2026-12-18T17:23:42.270Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "Best of UFC 2026: Justin Gaethje vs. Ilia Topuria earn Fight of the Year honors for incredible battle",
+      "description": "Gaethje and Topuria edged out some incredible fights this year with their showing at UFC Freedom 250",
+      "url": "https://www.cbssports.com/ufc/news/justin-gaethje-ilia-topuria-cbs-sports-ufc-fight-of-the-year-2026/",
+      "image": "/fightonomics/agents/mma-news-updater/images/best-of-ufc-2026-justin-gaethje-vs-ilia-topuria-earn-fight-of-the-year-honors-for-incredible-battle-1797614621046.png",
+      "source": "CBS Sports",
+      "publishedAt": "2026-12-17T17:01:04Z",
+      "author": "Shakiel Mahjouri"
+    },
+    {
+      "title": "Dana White looks back at the biggest moments and storylines from the UFC in 2026",
+      "description": "White discussed a variety of topics with CBS Sports, including UFC Freedom 250, Kayla Harrison, Josh Hokit and more",
+      "url": "https://www.cbssports.com/ufc/news/dana-white-biggest-moments-storylines-ufc-in-2026/",
+      "image": "/fightonomics/agents/mma-news-updater/images/dana-white-looks-back-at-the-biggest-moments-and-storylines-from-the-ufc-in-2026-1797614621047.jpeg",
+      "source": "CBS Sports",
+      "publishedAt": "2026-12-17T15:38:10Z",
+      "author": "Brian Campbell"
+    },
+    {
+      "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje",
+      "description": "Ilia Topuria calls UFC White House defeat ‘a strange experience’",
+      "url": "https://www.mmafighting.com/ufc/526810/ilia-topuria-admits-he-was-throwing-punches-blind-during-ufc-white-house-loss-to-justin-gaethje",
+      "image": "/fightonomics/agents/mma-news-updater/images/ilia-topuria-admits-he-was-throwing-punches-blind-during-ufc-white-house-loss-to-justin-gaethje-1797614621047.jpeg",
+      "source": "MMA Fighting",
+      "publishedAt": "2026-12-17T15:03:54Z",
+      "author": "Alexander K. Lee"
+    },
+    {
+      "title": "Alistair Overeem gets new opponent for Jake Paul vs. Cedric Doumbe card",
+      "description": "Alistair Overeem faces a familiar opponent in his boxing debut",
+      "url": "https://www.mmafighting.com/boxing/526786/alistair-overeem-gets-new-opponent-for-jake-paul-vs-cedric-doumbe-card",
+      "image": "/fightonomics/agents/mma-news-updater/images/alistair-overeem-gets-new-opponent-for-jake-paul-vs-cedric-doumbe-card-1797614621048.jpeg",
+      "source": "MMA Fighting",
+      "publishedAt": "2026-12-17T14:30:00Z",
+      "author": "Damon Martin"
+    },
+    {
+      "title": "UFC Announces Major UK Return With London Fight Night in March 2027",
+      "description": "The UFC has announced its return to the United Kingdom for a Fight Night event on March 20, 2027. The event will take place at The O2 Arena in London, which has hosted most of the promotion’s recent UK cards. The UFC has yet to announce any fights for the eve…",
+      "url": "https://sports.yahoo.com/mma/articles/ufc-announces-major-uk-return-064209491.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-announces-major-uk-return-with-london-fight-night-in-march-2027-1797614621048.jpeg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-17T06:42:09Z",
+      "author": "Nachiket Jadhav"
+    },
+    {
+      "title": "Jon Jones Weighs In on Alex Pereira’s Knockout Victory Over Sergei Pavlovich at UFC 335",
+      "description": "Alex Pereira kept his hopes of becoming a three-division UFC champion alive with a spectacular knockout victory over Sergei Pavlovich. The Brazilian stopped the Russian in the second round of their heavyweight clash at UFC 335 on December 12. It was a vintage…",
+      "url": "https://sports.yahoo.com/mma/articles/jon-jones-weighs-alex-pereira-062807691.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/jon-jones-weighs-in-on-alex-pereira-s-knockout-victory-over-sergei-pavlovich-at-ufc-335-1797614621049.jpeg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-17T06:28:07Z",
+      "author": "Kshitiz Kumar Singh"
+    },
+    {
+      "title": "Charles Oliveira Shares What Triggered His Emotional Reaction During UFC 335 Weight Cut",
+      "description": "It is safe to say that there were signs that Charles Oliveira's UFC 335 campaign was going to end in disaster. For the uninitiated, the former lightweight champion was knocked out in 58 seconds by Diego Lopes in the main event of the December 12 card. And whi…",
+      "url": "https://sports.yahoo.com/mma/articles/charles-oliveira-shares-triggered-emotional-050154945.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/charles-oliveira-shares-what-triggered-his-emotional-reaction-during-ufc-335-weight-cut-1797614621049.jpeg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-17T05:01:54Z",
+      "author": "Kshitiz Kumar Singh"
+    },
+    {
       "title": "Bo Nickal Shares Honest Take on Fighters Who Struggle With Retirement",
       "description": "Bo Nickal shared his honest thoughts on fighters who struggle with knowing when to retire from the sport and move on to something else. The post Bo Nickal Shares Honest Take on Fighters Who Struggle With Retirement appeared first on HEAVY.",
       "url": "https://heavy.com/sports/ufc/bo-nickal-honest-take-fighters-retirement/",
-      "image": "/fightonomics/agents/mma-news-updater/images/bo-nickal-shares-honest-take-on-fighters-who-struggle-with-retirement-1797568327543.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/bo-nickal-shares-honest-take-on-fighters-who-struggle-with-retirement-1797614621050.jpeg",
       "source": "Heavy.com",
       "publishedAt": "2026-12-17T00:57:51Z",
       "author": "Giancarlo Aulino"
@@ -18,7 +81,7 @@
       "title": "Best of UFC 2026: Justin Gaethje wins Fighter of the Year award from CBS Sports after phenomenal year",
       "description": "Gaethje's incredible storybook run to becoming undisputed champion in 2026 was the best story in the sport",
       "url": "https://www.cbssports.com/ufc/news/justin-gaethje-cbs-sports-ufc-fighter-of-the-year/",
-      "image": "/fightonomics/agents/mma-news-updater/images/best-of-ufc-2026-justin-gaethje-wins-fighter-of-the-year-award-from-cbs-sports-after-phenomenal-year-1797568327543.png",
+      "image": "/fightonomics/agents/mma-news-updater/images/best-of-ufc-2026-justin-gaethje-wins-fighter-of-the-year-award-from-cbs-sports-after-phenomenal-year-1797614621050.png",
       "source": "CBS Sports",
       "publishedAt": "2026-12-16T19:34:47Z",
       "author": "Brian Campbell"
@@ -27,55 +90,10 @@
       "title": "What’s next for Deontay Wilder? Retirement or 5 possible opponents for 2027 fights",
       "description": "Many have called for Deontay Wilder to retire, but the former world champion believes he has one more fight left.",
       "url": "https://www.sportingnews.com/us/boxing/news/deontay-wilder-retirement-next-fight-opponents-2027/f382dfe0d2391ae12e75dc9e",
-      "image": "/fightonomics/agents/mma-news-updater/images/what-s-next-for-deontay-wilder-retirement-or-5-possible-opponents-for-2027-fights-1797568327543.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/what-s-next-for-deontay-wilder-retirement-or-5-possible-opponents-for-2027-fights-1797614621051.jpeg",
       "source": "Sporting News",
       "publishedAt": "2026-12-16T19:33:09Z",
       "author": "Daniel Yanofsky"
-    },
-    {
-      "title": "Demetrious Johnson concerned for Charles Oliveira after another brutal KO: 'That takes years off your life'",
-      "description": "\"CTE, concussions, we’ve got to talk about it,\" said Johnson, who urged Oliveira to look at other options outside of the cage.",
-      "url": "https://sports.yahoo.com/mma/article/demetrious-johnson-concerned-for-charles-oliveira-after-another-brutal-ko-that-takes-years-off-your-life-192646122.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/demetrious-johnson-concerned-for-charles-oliveira-after-another-brutal-ko-that-takes-years-off-your-life-1797568327544.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-16T19:26:46Z",
-      "author": "Drake Riggs"
-    },
-    {
-      "title": "UFC 337 odds: Mike Perry expected to slaughter Jorge Masvidal on Feb. 20 in Orlando",
-      "description": "Mike Perry and Jorge Masvidal are scheduled to collide in the upcoming UFC 337 co-main event, recently made official for Sat., Feb. 20, 2027 at Kia Center in Orlando, Florida. Perry, 35, has not seen the inside of the Octagon since falling to Daniel Rodriguez…",
-      "url": "https://www.mmamania.com/ufc-odds/492732/ufc-337-odds-mike-perry-slaughter-jorge-masvidal-feb-20-orlando",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-337-odds-mike-perry-expected-to-slaughter-jorge-masvidal-on-feb-20-in-orlando-1797568327544.jpeg",
-      "source": "MMA Mania",
-      "publishedAt": "2026-12-16T15:19:48Z",
-      "author": "Jesse Holland"
-    },
-    {
-      "title": "Diego Lopes' unique hand wraps explained by UFC cut man following KO win",
-      "description": "Brad Tate has provided more information following fans being stunned by a photo of Diego Lopes’ hand wraps. This past weekend, Lopes demonstrated his power by knocking out Charles Oliveira to win the BMF title in under a minute.",
-      "url": "https://www.hitc.com/ufc-cut-man-explains-diego-lopes-unconventional-hand-wraps-that-leave-his-knuckles-bare/",
-      "image": "/fightonomics/agents/mma-news-updater/images/diego-lopes-unique-hand-wraps-explained-by-ufc-cut-man-following-ko-win-1797568327544.jpeg",
-      "source": "HITC - Football, Gaming, Movies, TV, Music",
-      "publishedAt": "2026-12-16T15:02:04Z",
-      "author": "Kyle Dimond"
-    },
-    {
-      "title": "Morning Report: Bo Nickal accuses Yoel Romero of cheating on scale ahead of RAF weight miss",
-      "description": "Bo Nickal calls out Yoel Romero’s weigh-in shenanigans",
-      "url": "https://www.mmafighting.com/raf-wrestling/526624/morning-report-bo-nickal-accuses-yoel-romero-of-cheating-on-scale-ahead-of-raf-weight-miss",
-      "image": "/fightonomics/agents/mma-news-updater/images/morning-report-bo-nickal-accuses-yoel-romero-of-cheating-on-scale-ahead-of-raf-weight-miss-1797568327545.jpeg",
-      "source": "MMA Fighting",
-      "publishedAt": "2026-12-16T13:00:00Z",
-      "author": "Alexander K. Lee"
-    },
-    {
-      "title": "Alex Pereira Reveals He Blacked Out During Near-Finish Against Sergei Pavlovich at UFC 335",
-      "description": "Alex Pereira silenced the doubters at UFC 335, delivering a statement performance against Sergei Pavlovich in their heavyweight co-main event. The former two-division champion put the Russian away with a devastating left hook in the second round, securing ano…",
-      "url": "https://sports.yahoo.com/mma/articles/alex-pereira-reveals-blacked-during-061317811.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/alex-pereira-reveals-he-blacked-out-during-near-finish-against-sergei-pavlovich-at-ufc-335-1797568327545.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-16T06:13:17Z",
-      "author": "Kshitiz Kumar Singh"
     }
   ]
 }
