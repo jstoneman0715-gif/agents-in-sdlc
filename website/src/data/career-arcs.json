@@ -1,15 +1,78 @@
 {
-  "lastUpdated": "2026-12-19T04:26:00.613Z",
+  "lastUpdated": "2026-12-19T16:31:22.161Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "Mania Mailbag: Gaethje vs. Lopes for the BMF?",
+      "description": "You asked, we answered!",
+      "url": "https://www.mmamania.com/mma-mailbag-questions-answers-ufc/492940/mania-mailbag-gaethje-vs-lopes-for-the-bmf",
+      "image": "/fightonomics/agents/mma-news-updater/images/mania-mailbag-gaethje-vs-lopes-for-the-bmf-1797697879071.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-18T15:05:00Z",
+      "author": "Tim Edwards"
+    },
+    {
+      "title": "Exclusive: How Keith Lee Turned Viral Fame Into Real-World Impact",
+      "description": "The food critic opens up about his Root 100 honor, his Canada Dry holiday campaign, and keeping faith and family at the center of it allRead more...",
+      "url": "https://www.theroot.com/exclusive-how-keith-lee-turned-viral-fame-into-real-wo-2000140762",
+      "image": "/fightonomics/agents/mma-news-updater/images/exclusive-how-keith-lee-turned-viral-fame-into-real-world-impact-1797697879071.jpeg",
+      "source": "The Root",
+      "publishedAt": "2026-12-18T15:02:13Z",
+      "author": "Rashad Grove"
+    },
+    {
+      "title": "UFC Fighter Tim Kennedy’s Near-Deadly Path to Congo",
+      "description": "Tim Kennedy was a big name in the world of media savvy veterans, then a stolen valor controversy sent him down a dangerous path",
+      "url": "https://www.rollingstone.com/culture/culture-features/ufc-tim-kennedy-congo-mission-1235675740/",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-fighter-tim-kennedy-s-near-deadly-path-to-congo-1797697879071.jpeg",
+      "source": "Rolling Stone",
+      "publishedAt": "2026-12-18T14:00:00Z",
+      "author": "Kevin Maurer"
+    },
+    {
+      "title": "Jake Paul considers Anthony Joshua KO a win as he prepares to bully another undersized MMA opponent",
+      "description": "Jake Paul is returning to the boxing ring one year after a brutal KO loss to Anthony Joshua that ended with his jaw broken in two places. Yet as “El Gallo de Dorado” prepares for his Christmas Eve fight with the much smaller MMA fighter Cedric Doumbe, he says…",
+      "url": "https://www.mmamania.com/boxing/492950/jake-paul-considers-anthony-joshua-ko-a-win-as-he-prepares-to-bully-another-undersized-mma-opponent",
+      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-considers-anthony-joshua-ko-a-win-as-he-prepares-to-bully-another-undersized-mma-opponent-1797697879072.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-18T13:19:53Z",
+      "author": "Ryan Harkness"
+    },
+    {
+      "title": "How Arizona law shields UFC fighter from charges in overdose case",
+      "description": "UFC featherweight Tommy McMillen was unlikely to face charges after a suspected overdose in Scottsdale. Here's why.",
+      "url": "https://www.azcentral.com/story/sports/mma/2026/12/18/ufc-fighter-tommy-mcmillen-who-overdosed-in-scottsdale-will-not-face-charges/93287185007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/how-arizona-law-shields-ufc-fighter-from-charges-in-overdose-case-1797697879072.jpeg",
+      "source": "AZCentral",
+      "publishedAt": "2026-12-18T12:04:34Z",
+      "author": "Perry Vandell Arizona Republic"
+    },
+    {
+      "title": "The Young Republicans Don’t Know What to Do Now",
+      "description": "Lara-Nour Walton\n\n\n\nAt their annual gala, the glitz couldn’t hide the disarray brought about by Trumpism’s collapse.\r\n\n\r\n\n\nThe post The Young Republicans Don’t Know What to Do Now appeared first on The Nation.",
+      "url": "https://www.thenation.com/article/politics/ny-young-republican-gala-dispatch/",
+      "image": "/fightonomics/agents/mma-news-updater/images/the-young-republicans-don-t-know-what-to-do-now-1797697879072.jpeg",
+      "source": "Thenation.com",
+      "publishedAt": "2026-12-18T10:00:00Z",
+      "author": "Lara-Nour Walton"
+    },
+    {
+      "title": "Khamzat Chimaev Rejects Backup Fighter Role for Sean Strickland vs. Nassourdine Imavov at UFC 337",
+      "description": "MMA witnessed its fair share of surprises in 2026, but Khamzat Chimaev’s first professional defeat was arguably one of the biggest. Sean Strickland pulled off a major upset at UFC 328, edging out Chimaev via split decision to reclaim the middleweight champion…",
+      "url": "https://sports.yahoo.com/mma/articles/khamzat-chimaev-rejects-backup-fighter-062709387.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/khamzat-chimaev-rejects-backup-fighter-role-for-sean-strickland-vs-nassourdine-imavov-at-ufc-337-1797697879073.jpeg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-18T06:27:09Z",
+      "author": "Kshitiz Kumar Singh"
+    },
+    {
       "title": "Opinion: What Kayla Harrison could gain from a little competitive friction",
       "description": "Kayla Harrison and her teammates are self-sabotaging themselves and WMMA, writes Dayne Fox.",
       "url": "https://www.sherdog.com/news/articles/Opinion-What-Kayla-Harrison-could-gain-from-a-little-competitive-friction-204063",
-      "image": "/fightonomics/agents/mma-news-updater/images/opinion-what-kayla-harrison-could-gain-from-a-little-competitive-friction-1797654359395.png",
+      "image": "/fightonomics/agents/mma-news-updater/images/opinion-what-kayla-harrison-could-gain-from-a-little-competitive-friction-1797697879073.png",
       "source": "Sherdog.com",
       "publishedAt": "2026-12-18T03:40:43Z",
       "author": "x Dayne Fox"
@@ -18,7 +81,7 @@
       "title": "The Hollywood stars who bulked up - from Chris Pratt to Natalie Portman  - as Austin Butler unveils a shredded six-pack for Miami Vice reboot",
       "description": "Landing a major movie role can be life-changing, but for some Hollywood stars, the transformation goes far beyond learning their lines.",
       "url": "https://www.dailymail.com/tvshowbiz/article-16373571/Hollywood-bulked-Chris-Pratt-Natalie-Portman-Austin-Butler.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/the-hollywood-stars-who-bulked-up-from-chris-pratt-to-natalie-portman-as-austin-butler-unveils-a-shredded-six-pack-for-miami-vice-reboot-1797654359395.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/the-hollywood-stars-who-bulked-up-from-chris-pratt-to-natalie-portman-as-austin-butler-unveils-a-shredded-six-pack-for-miami-vice-reboot-1797697879074.jpeg",
       "source": "Dailymail.com",
       "publishedAt": "2026-12-18T01:18:39Z",
       "author": "Caroline Peacock"
@@ -27,73 +90,10 @@
       "title": "Takeru Uchida hopes UFC Japan finally breaks him into big show",
       "description": "Takeru Uchida, who caught some attention in 2022 at just 19 years old, is hoping to have a full-circle moment when the UFC returns to Japan.",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/17/ufc-japan-takeru-uchida-return-road-to-ufc/93278188007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/takeru-uchida-hopes-ufc-japan-finally-breaks-him-into-big-show-1797654359396.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/takeru-uchida-hopes-ufc-japan-finally-breaks-him-into-big-show-1797697879074.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-18T00:00:52Z",
       "author": "Nolan King"
-    },
-    {
-      "title": "Did Alex Pereira's brutal KO at UFC 335 prove he's a future heavyweight champ?",
-      "description": "Alex Pereira got a big win at UFC 335, but does that mean he's destined for heavyweight gold? Answers to that and other reader questions.",
-      "url": "https://sports.yahoo.com/mma/article/did-alex-pereiras-brutal-ko-at-ufc-335-prove-hes-a-future-heavyweight-champ-214536339.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/did-alex-pereira-s-brutal-ko-at-ufc-335-prove-he-s-a-future-heavyweight-champ-1797654359396.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-17T21:45:36Z",
-      "author": "Ben Fowlkes"
-    },
-    {
-      "title": "Boris Mbarga Atangana eyes finish as Bryan Battle seeks a statement at PFL Lyon",
-      "description": "Boris Mbarga Atangana is targeting another Professional Fighters League finish at PFL Lyon, while Bryan Battle aims to answer his critics in Saturday’s middleweight co-main event.",
-      "url": "https://www.sherdog.com/news/news/Boris-Mbarga-Atangana-eyes-finish-as-Bryan-Battle-seeks-a-statement-at-PFL-Lyon-204051",
-      "image": "/fightonomics/agents/mma-news-updater/images/boris-mbarga-atangana-eyes-finish-as-bryan-battle-seeks-a-statement-at-pfl-lyon-1797654359396.jpeg",
-      "source": "Sherdog.com",
-      "publishedAt": "2026-12-17T20:52:54Z",
-      "author": "Sourav Chakraborty"
-    },
-    {
-      "title": "Demetrious Johnson explains one problem with UFC stars competing elsewhere too often",
-      "description": "As often as active UFC fighters compete in RAF and elsewhere, it might not always be a good thing, says Demetrious Johnson.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/17/demetrious-johnson-ufc-stars-grappling-wrestling-too-often-raf/93275887007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/demetrious-johnson-explains-one-problem-with-ufc-stars-competing-elsewhere-too-often-1797654359396.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-17T19:00:34Z",
-      "author": "Farah Hannoun"
-    },
-    {
-      "title": "Best of UFC 2026: Justin Gaethje vs. Ilia Topuria earn Fight of the Year honors for incredible battle",
-      "description": "Gaethje and Topuria edged out some incredible fights this year with their showing at UFC Freedom 250",
-      "url": "https://www.cbssports.com/ufc/news/justin-gaethje-ilia-topuria-cbs-sports-ufc-fight-of-the-year-2026/",
-      "image": "/fightonomics/agents/mma-news-updater/images/best-of-ufc-2026-justin-gaethje-vs-ilia-topuria-earn-fight-of-the-year-honors-for-incredible-battle-1797654359397.png",
-      "source": "CBS Sports",
-      "publishedAt": "2026-12-17T17:01:04Z",
-      "author": "Shakiel Mahjouri"
-    },
-    {
-      "title": "Dana White looks back at the biggest moments and storylines from the UFC in 2026",
-      "description": "White discussed a variety of topics with CBS Sports, including UFC Freedom 250, Kayla Harrison, Josh Hokit and more",
-      "url": "https://www.cbssports.com/ufc/news/dana-white-biggest-moments-storylines-ufc-in-2026/",
-      "image": "/fightonomics/agents/mma-news-updater/images/dana-white-looks-back-at-the-biggest-moments-and-storylines-from-the-ufc-in-2026-1797654359397.jpeg",
-      "source": "CBS Sports",
-      "publishedAt": "2026-12-17T15:38:10Z",
-      "author": "Brian Campbell"
-    },
-    {
-      "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje",
-      "description": "Ilia Topuria calls UFC White House defeat ‘a strange experience’",
-      "url": "https://www.mmafighting.com/ufc/526810/ilia-topuria-admits-he-was-throwing-punches-blind-during-ufc-white-house-loss-to-justin-gaethje",
-      "image": "/fightonomics/agents/mma-news-updater/images/ilia-topuria-admits-he-was-throwing-punches-blind-during-ufc-white-house-loss-to-justin-gaethje-1797654359397.jpeg",
-      "source": "MMA Fighting",
-      "publishedAt": "2026-12-17T15:03:54Z",
-      "author": "Alexander K. Lee"
-    },
-    {
-      "title": "Alistair Overeem gets new opponent for Jake Paul vs. Cedric Doumbe card",
-      "description": "Alistair Overeem faces a familiar opponent in his boxing debut",
-      "url": "https://www.mmafighting.com/boxing/526786/alistair-overeem-gets-new-opponent-for-jake-paul-vs-cedric-doumbe-card",
-      "image": "/fightonomics/agents/mma-news-updater/images/alistair-overeem-gets-new-opponent-for-jake-paul-vs-cedric-doumbe-card-1797654359397.jpeg",
-      "source": "MMA Fighting",
-      "publishedAt": "2026-12-17T14:30:00Z",
-      "author": "Damon Martin"
     }
   ]
 }
