@@ -1,15 +1,177 @@
 {
-  "lastUpdated": "2026-12-22T18:45:38.112Z",
+  "lastUpdated": "2026-12-23T05:17:29.971Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "‘He Didn’t Want To Fight’ – Diogo Reis Reveals How He Coasted To Victory At ONE Fight Night 50",
+      "description": "\"Baby Shark\" looks back on his win over Bebeto Oliveira in Bangkok, Thailand.",
+      "url": "https://www.onefc.com/news/he-didnt-want-to-fight-diogo-reis-reveals-how-he-coasted-to-victory-at-one-fight-night-50/",
+      "image": "/fightonomics/agents/mma-news-updater/images/he-didn-t-want-to-fight-diogo-reis-reveals-how-he-coasted-to-victory-at-one-fight-night-50-1798003047667.jpeg",
+      "source": "Onefc.com",
+      "publishedAt": "2026-12-22T05:01:07Z",
+      "author": "Kriel Ibarrola"
+    },
+    {
+      "title": "Midnight Mania! Hokit Invites Khamzat Collision At 205",
+      "description": "Bringing you the weird and wild from the world of MMA each and every weeknight!",
+      "url": "https://www.mmamania.com/ufc-news/493498/american-wolf-josh-hokit-calls-out-khamzat-for-light-heavyweight-collision",
+      "image": "/fightonomics/agents/mma-news-updater/images/midnight-mania-hokit-invites-khamzat-collision-at-205-1798003047668.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-22T04:59:00Z",
+      "author": "Andrew Richardson"
+    },
+    {
+      "title": "This Date in MMA: 29 years ago, Randy Couture won his first UFC belt",
+      "description": "It's been 29 years since legendary Hall of Famer Randy Couture won his first UFC title.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/21/this-date-mma-history-randy-couture-first-ufc-title-december-21-1997-japan-hall-of-fame-heavyweight/93341701007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/this-date-in-mma-29-years-ago-randy-couture-won-his-first-ufc-belt-1798003047669.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-22T03:00:30Z",
+      "author": "Matt Erickson"
+    },
+    {
+      "title": "California Sues DraftKings, Ramping Up Crackdown on Alleged Illegal Sports Betting",
+      "description": "Attorney General Rob Bonta’s lawsuits against Kalshi and now DraftKings allege the popular online platforms are illegally allowing Californians to place sports bets.",
+      "url": "https://www.kqed.org/news/12115367/california-sues-draftkings-ramping-up-crackdown-on-alleged-illegal-sports-betting",
+      "image": "/fightonomics/agents/mma-news-updater/images/california-sues-draftkings-ramping-up-crackdown-on-alleged-illegal-sports-betting-1798003047670.jpeg",
+      "source": "KQED",
+      "publishedAt": "2026-12-22T02:15:26Z",
+      "author": "Gilare Zada"
+    },
+    {
+      "title": "MMA Junkie Radio #3729: UFC guest Youssef Zalal, RAF, PFL finale, more",
+      "description": "Check out the latest episode of MMA Junkie Radio with \"Gorgeous\" George and \"Goze.\"",
+      "url": "https://mmajunkie.usatoday.com/story/sports/mma/radio/2026/12/21/mma-junkie-radio-3729-ufc-guest-youssef-zalal-raf-pfl-finale-more/93341251007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/mma-junkie-radio-3729-ufc-guest-youssef-zalal-raf-pfl-finale-more-1798003047671.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-22T02:00:31Z",
+      "author": "George Garcia, Brian Garcia"
+    },
+    {
+      "title": "Deiveson Figueiredo says he’ll face Brandon Moreno at UFC BJJ on Jan. 21",
+      "description": "Deiveson Figueiredo says his rivalry with Brandon Moreno will continue in a grappling match at UFC BJJ on Jan. 21.",
+      "url": "https://www.sherdog.com/news/news/Deiveson-Figueiredo-says-hell-face-Brandon-Moreno-at-UFC-BJJ-on-Jan-21-204092",
+      "image": "/fightonomics/agents/mma-news-updater/images/deiveson-figueiredo-says-he-ll-face-brandon-moreno-at-ufc-bjj-on-jan-21-1798003047672.jpeg",
+      "source": "Sherdog.com",
+      "publishedAt": "2026-12-22T01:51:50Z",
+      "author": "Sayan Nag"
+    },
+    {
+      "title": "Alejandra Lara addresses apparent arm injury after Ailin Perez match",
+      "description": "Alejandra Lara suffered an apparent left-arm injury during her grappling match against Ailin Perez at United Global Fights on Sunday at Arena Mobil in Monterrey, Mexico.",
+      "url": "https://www.sherdog.com/news/news/Alejandra-Lara-addresses-apparent-arm-injury-after-Ailin-Perez-match-204091",
+      "image": "/fightonomics/agents/mma-news-updater/images/alejandra-lara-addresses-apparent-arm-injury-after-ailin-perez-match-1798003047672.jpeg",
+      "source": "Sherdog.com",
+      "publishedAt": "2026-12-22T01:38:10Z",
+      "author": "Sayan Nag"
+    },
+    {
+      "title": "Jose Aldo eyes Hype FC bare-knuckle debut & says he must ask UFC first",
+      "description": "Jose Aldo says he is discussing a bare-knuckle boxing debut with Hype FC but must first consult the Ultimate Fighting Championship because he remains under contract.",
+      "url": "https://www.sherdog.com/news/news/Jose-Aldo-eyes-Hype-FC-bareknuckle-debut-says-he-must-ask-UFC-first-204088",
+      "image": "/fightonomics/agents/mma-news-updater/images/jose-aldo-eyes-hype-fc-bare-knuckle-debut-says-he-must-ask-ufc-first-1798003047673.jpeg",
+      "source": "Sherdog.com",
+      "publishedAt": "2026-12-22T01:02:51Z",
+      "author": "Sayan Nag"
+    },
+    {
+      "title": "'Everybody counted me out:' Ryan Garcia relishes his comeback",
+      "description": "Ryan Garcia relishes his turnaround over the past year and a fight against Teofimo Lopez Feb. 6 in Las Vegas promises to be arguably his biggest yet.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/21/ryan-garcia-vs-teofimo-lopez-can-king-rys-ressurection-continue/93340245007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/everybody-counted-me-out-ryan-garcia-relishes-his-comeback-1798003047674.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-22T01:00:20Z",
+      "author": "Josh Peter"
+    },
+    {
+      "title": "Highlights! Moroccan prospect obliterates opponent with 35 second disgusting flying knee",
+      "description": "Turn your volume up for this one. Moroccan Featherweight prospect Imran Chelhani delivered one of the nastiest knockouts of the weekend this past Saturday (Dec. 19, 2026), obliterating Douglas Silva with a flying knee just 35 seconds into their fight at Fight…",
+      "url": "https://www.mmamania.com/regional-mma-news-results/493505/highlights-moroccan-prospect-obliterates-opponent-with-35-second-disgusting-flying-knee",
+      "image": "/fightonomics/agents/mma-news-updater/images/highlights-moroccan-prospect-obliterates-opponent-with-35-second-disgusting-flying-knee-1798003047674.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-22T01:00:00Z",
+      "author": "Alexander Behunin"
+    },
+    {
+      "title": "Spinning Back Clique: 2026 Fighters of the Year announced, Jake Paul returns, MVP MMA in 2027",
+      "description": "On the latest episode of \"Spinning Back Clique,\" the panel goes over MMA Junkie's 2026 Fighters of the Year awards, plus much more.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/mma/spinning-back-clique/2026/12/21/spinning-back-clique-2026-fighters-of-year-announced-jake-paul/93337179007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/spinning-back-clique-2026-fighters-of-the-year-announced-jake-paul-returns-mvp-mma-in-2027-1798003047675.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-21T23:00:55Z",
+      "author": "Danny Segura"
+    },
+    {
+      "title": "$40 Million?! Dana White claims Fedor Emelianenko laughed at historic UFC offer to fight Brock Lesnar (video)",
+      "description": "I’ll take things I’d love to see the paperwork for, for $500, Alex. One of the biggest “what ifs” in mixed martial arts (MMA) history is what would have happened had former PRIDE Heavyweight champion Fedor Emelianenko signed with Ultimate Fighting Championshi…",
+      "url": "https://www.mmamania.com/latest-news/493493/40-million-dana-white-claims-fedor-emelianenko-laughed-at-historic-ufc-offer-to-fight-brock-lesnar-video",
+      "image": "/fightonomics/agents/mma-news-updater/images/40-million-dana-white-claims-fedor-emelianenko-laughed-at-historic-ufc-offer-to-fight-brock-lesnar-video-1798003047675.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-21T23:00:00Z",
+      "author": "Alexander Behunin"
+    },
+    {
+      "title": "ALF League 1 fight card, start time, date and location | Khamzat vs. MVP",
+      "description": "All Legendary Fighters (ALF) League will make its promotional debut on Christmas Day (Fri., Dec. 25, 2026), bringing together some of the biggest names in mixed martial arts (MMA), Brazilian jiu-jitsu (BJJ), wrestling, judo and sambo to compete under a unique…",
+      "url": "https://www.mmamania.com/jiu-jitsu-tournaments/493488/alf-league-1-fight-card-start-time-date-and-location-khamzat-vs-mvp",
+      "image": "/fightonomics/agents/mma-news-updater/images/alf-league-1-fight-card-start-time-date-and-location-khamzat-vs-mvp-1798003047676.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-21T22:00:00Z",
+      "author": "Alexander Behunin"
+    },
+    {
+      "title": "Dana White: Fedor Emelianenko 'laughed at' $40 million offer to fight in UFC",
+      "description": "Dana White says legendary heavyweight Fedor Emelianenko turned down the biggest purse offer in UFC history.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/21/dana-white-fedor-emelianenko-laughed-40-million-ufc-fight-offer/93337175007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/dana-white-fedor-emelianenko-laughed-at-40-million-offer-to-fight-in-ufc-1798003047676.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-21T21:01:18Z",
+      "author": "Mike Bohn"
+    },
+    {
+      "title": "MMA Junkie's 2026 Female Fighter of the Year: Kayla Harrison",
+      "description": "All it took was one win for Kayla Harrison to be named MMA Junkie's Female Fighter of the Year, but what a huge win it was over Amanda Nunes.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/21/ufc-kayla-harrison-female-fighter-of-the-year-2026-mma/93333335007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/mma-junkie-s-2026-female-fighter-of-the-year-kayla-harrison-1798003047676.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-21T20:00:54Z",
+      "author": "Matthew Wells"
+    },
+    {
+      "title": "2026 in Review: The end of PFL",
+      "description": "The Professional Fighters League came to an end in 2026. Its last event was held this past December with an event in Lyon, France. In July, the PFL announced that it was merging with Jake Paul’s Most Valuable Promotions. With MVP dipping its toe into MMA we c…",
+      "url": "https://mmapayout.com/2026/12/21/2026-in-review-the-end-of-pfl/",
+      "image": null,
+      "source": "Mmapayout.com",
+      "publishedAt": "2026-12-21T19:56:30Z",
+      "author": "Jason Cruz"
+    },
+    {
+      "title": "Jake Paul heading toward return fight with healed jaw, brash bravado",
+      "description": "Jake Paul looked and sounded like his old self at open workouts Monday, Dec. 21 ahead of his fight against Cedric Doumbe on Christmas Eve in Doumbe.",
+      "url": "https://www.usatoday.com/story/sports/boxing/2026/12/21/jake-paul-cedric-doumbe-fight-workout-comments-christmas-eve/93335021007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-heading-toward-return-fight-with-healed-jaw-brash-bravado-1798003047678.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-21T19:11:31Z",
+      "author": "Josh Peter"
+    },
+    {
+      "title": "Video: UFC's Ailin Perez breaks ex-Bellator fighter's arm in grappling match",
+      "description": "Ex-Bellator title challenger Alejandra Lara suffered a nasty arm break in grappling match vs. UFC contender Ailin Perez.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/mma/2026/12/21/video-ufc-contender-breaks-ex-bellator-title-challengers-arm/93334224007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/video-ufc-s-ailin-perez-breaks-ex-bellator-fighter-s-arm-in-grappling-match-1798003047679.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-21T18:50:24Z",
+      "author": "Danny Segura"
+    },
+    {
       "title": "Church that espouses white supremacy vandalized. Wotan is displeased at your lack of inclusion [Strange]",
       "description": "Church that espouses white supremacy vandalized. Wotan is displeased at your lack of inclusion",
       "url": "https://www.fark.com/comments/14298822/Church-that-espouses-white-supremacy-vandalized-Wotan-is-displeased-at-your-lack-of-inclusion",
-      "image": "/fightonomics/agents/mma-news-updater/images/church-that-espouses-white-supremacy-vandalized-wotan-is-displeased-at-your-lack-of-inclusion-strange-1797965136880.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/church-that-espouses-white-supremacy-vandalized-wotan-is-displeased-at-your-lack-of-inclusion-strange-1798003047679.jpeg",
       "source": "Fark.com",
       "publishedAt": "2026-12-21T18:26:16Z",
       "author": "The Submitter"
@@ -18,172 +180,10 @@
       "title": "Jake Paul vs. Cedric Doumbe full fight card, rules, start time, ring walks, odds, how to watch Thursday's fight",
       "description": "Jake Paul returns to the boxing ring for the first time in more than a year this Thursday, Dec. 24, when he faces former kickboxing world champion Cedric Doumbe in Dubai. Here's everything you need to know.",
       "url": "https://sports.yahoo.com/boxing/article/jake-paul-vs-cedric-doumbe-full-fight-card-rules-start-time-ring-walks-odds-how-to-watch-thursdays-fight-175558414.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-vs-cedric-doumbe-full-fight-card-rules-start-time-ring-walks-odds-how-to-watch-thursday-s-fight-1797965136881.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-vs-cedric-doumbe-full-fight-card-rules-start-time-ring-walks-odds-how-to-watch-thursday-s-fight-1798003047680.jpeg",
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-21T17:55:58Z",
       "author": "Uncrowned Staff"
-    },
-    {
-      "title": "Naoya Inoue moves up to featherweight to challenge Bruce Carrington for WBC title",
-      "description": "Japanese star Naoya Inoue will aim to win a championship in a fifth different weight class when he meets American Bruce Carrington.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/21/naoya-inoue-books-wbc-featherweight-title-fight-bruce-carrington/93330749007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/naoya-inoue-moves-up-to-featherweight-to-challenge-bruce-carrington-for-wbc-title-1797965136882.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-21T17:01:07Z",
-      "author": "Reuters"
-    },
-    {
-      "title": "Live: Watch Jake Paul vs. Cedric Doumbe open workout video",
-      "description": "Jake Paul and Cedric Doumbe are kicking off fight week with today’s open workouts in Dubai, held just a couple of days in advance of their boxing showdown from nearby Coca-Cola Arena on Christmas Eve. The entire fight card (see it here) will stream on Amazon …",
-      "url": "https://www.mmamania.com/boxing/493465/live-watch-jake-paul-vs-cedric-doumbe-open-workout-video",
-      "image": "/fightonomics/agents/mma-news-updater/images/live-watch-jake-paul-vs-cedric-doumbe-open-workout-video-1797965136883.jpeg",
-      "source": "MMA Mania",
-      "publishedAt": "2026-12-21T16:12:31Z",
-      "author": "Jesse Holland"
-    },
-    {
-      "title": "Best of UFC 2026: Looking back at some of the best submissions, upsets and moments of the year",
-      "description": "UFC provided fans with incredible moments over the last 12 months to savor in this downtime",
-      "url": "https://www.cbssports.com/ufc/news/cbs-sports-ufc-upset-submission-breakout-comeback-moment-of-the-year-2026/",
-      "image": "/fightonomics/agents/mma-news-updater/images/best-of-ufc-2026-looking-back-at-some-of-the-best-submissions-upsets-and-moments-of-the-year-1797965136884.png",
-      "source": "CBS Sports",
-      "publishedAt": "2026-12-21T16:06:22Z",
-      "author": "Shakiel Mahjouri"
-    },
-    {
-      "title": "MMA Junkie's 2026 Male Fighter of the Year: Justin Gaethje",
-      "description": "With wins on massive stages in the UFC's most competitive weight class, Justin Gaethje turned back Father Time and is the Male Fighter of the Year.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/21/ufc-justin-gaethje-male-fighter-year-2026-mma/93328795007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/mma-junkie-s-2026-male-fighter-of-the-year-justin-gaethje-1797965136884.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-21T15:01:36Z",
-      "author": "Matt Erickson"
-    },
-    {
-      "title": "RAF exec: Retired UFC legend ‘definitely coming’ to wrestle for promotion",
-      "description": "Georges St-Pierre could wrestle for RAF in the future",
-      "url": "https://www.mmafighting.com/raf-wrestling/527321/raf-exec-georges-st-pierre-definitely-coming-to-wrestle-for-promotion",
-      "image": "/fightonomics/agents/mma-news-updater/images/raf-exec-retired-ufc-legend-definitely-coming-to-wrestle-for-promotion-1797965136885.jpeg",
-      "source": "MMA Fighting",
-      "publishedAt": "2026-12-21T15:00:00Z",
-      "author": "Alexander K. Lee"
-    },
-    {
-      "title": "The Daily Mania: Monday",
-      "description": "﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿Your daily source for off topic chatter with the MMA Mania faithful.",
-      "url": "https://www.mmamania.com/daily_mania_ufc_mma/493411/the-daily-mania-monday",
-      "image": "/fightonomics/agents/mma-news-updater/images/the-daily-mania-monday-1797965136886.jpeg",
-      "source": "MMA Mania",
-      "publishedAt": "2026-12-21T14:05:00Z",
-      "author": "Tim Edwards"
-    },
-    {
-      "title": "Brandon Moreno candid about UFC title chances: 'I have one last shot'",
-      "description": "Brandon Moreno knows he's only got one more run to reclaim the UFC flyweight title.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/mma/hablemos-mma/2026/12/21/ufc-brandon-moreno-one-last-chance-flyweight-title/93322770007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/brandon-moreno-candid-about-ufc-title-chances-i-have-one-last-shot-1797965136887.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-21T14:01:05Z",
-      "author": "Danny Segura"
-    },
-    {
-      "title": "Mailbag: A new proposal for what the BMF belt should be",
-      "description": "A new proposal for what the BMF title should be",
-      "url": "https://www.mmafighting.com/ufc/527366/mailbag-a-new-proposal-for-what-the-bmf-belt-should-be",
-      "image": "/fightonomics/agents/mma-news-updater/images/mailbag-a-new-proposal-for-what-the-bmf-belt-should-be-1797965136887.jpeg",
-      "source": "MMA Fighting",
-      "publishedAt": "2026-12-21T14:00:00Z",
-      "author": "Jed Meshew"
-    },
-    {
-      "title": "CJI 3: Ruotolo, Jaworski among first 5 BJJ stars confirmed for $1 million tournament",
-      "description": "MMA Mania has learned that verbal agreements are set for five competitors at CJI 3.",
-      "url": "https://www.mmamania.com/bjj-news/493397/cji-3-ruotolo-jaworski-among-first-5-bjj-stars-confirmed-for-1-million-tournament",
-      "image": "/fightonomics/agents/mma-news-updater/images/cji-3-ruotolo-jaworski-among-first-5-bjj-stars-confirmed-for-1-million-tournament-1797965136888.jpeg",
-      "source": "MMA Mania",
-      "publishedAt": "2026-12-21T14:00:00Z",
-      "author": "Anton Tabuena"
-    },
-    {
-      "title": "Jahmyr Gibbs pays tribute to Alex Pereira with UFC-themed touchdown celebration",
-      "description": "Jahmyr Gibbs has once again let his UFC fandom influence his celebrations on the field by tipping his hat to Alex Pereira. On Sunday night, Gibbs rushed for 133 yards and scored two touchdowns in the Detroit Lions’ 27-24 win over the Minnesota Vikings.",
-      "url": "https://www.hitc.com/jahmyr-gibbs-pulls-off-another-ufc-themed-touchdown-celebration-with-homage-to-alex-pereira/",
-      "image": "/fightonomics/agents/mma-news-updater/images/jahmyr-gibbs-pays-tribute-to-alex-pereira-with-ufc-themed-touchdown-celebration-1797965136888.jpeg",
-      "source": "HITC - Football, Gaming, Movies, TV, Music",
-      "publishedAt": "2026-12-21T13:03:28Z",
-      "author": "Kyle Dimond"
-    },
-    {
-      "title": "‘Wrath’ Canceled at Netflix: Brazilian MMA Drama Won’t Get a Season 2",
-      "description": "Despite a three-week run in the global top 10, Netflix has opted not to move forward with a second season of the Brazilian series 'Wrath.'",
-      "url": "https://www.whats-on-netflix.com/news/wrath-netflix-canceled-season-2/",
-      "image": "/fightonomics/agents/mma-news-updater/images/wrath-canceled-at-netflix-brazilian-mma-drama-won-t-get-a-season-2-1797965136889.jpeg",
-      "source": "What's on Netflix",
-      "publishedAt": "2026-12-21T12:16:10Z",
-      "author": "Kasey Moore"
-    },
-    {
-      "title": "Kurosawa Vs. Tanoue, Ishii Vs. Petnamkhong Plus Two More Bouts Added To ONE SAMURAI 7",
-      "description": "Four new matchups bring former Japanese Champions and rising striking stars to Tokyo on January 16.",
-      "url": "https://www.onefc.com/uncategorized/kurosawa-vs-tanoue-ishii-vs-petnamkhong-plus-two-more-bouts-added-to-one-samurai-7/",
-      "image": "/fightonomics/agents/mma-news-updater/images/kurosawa-vs-tanoue-ishii-vs-petnamkhong-plus-two-more-bouts-added-to-one-samurai-7-1797965136889.jpeg",
-      "source": "Onefc.com",
-      "publishedAt": "2026-12-21T09:50:16Z",
-      "author": "Fachrul Sidiq"
-    },
-    {
-      "title": "Overeem's new challenge after 27 years in MMA & kickboxing",
-      "description": "Alistair Overeem has spent 27 years in MMA and kickboxing but will make his professional boxing debut aged 46 against Jimi Manuwa on Saturday.",
-      "url": "https://www.bbc.com/sport/boxing/articles/c30rkq4qnxp7o",
-      "image": "/fightonomics/agents/mma-news-updater/images/overeem-s-new-challenge-after-27-years-in-mma-kickboxing-1797965136890.jpeg",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T08:02:00Z",
-      "author": "Bobbie Jackson BBC Sport Journalist, Paul"
-    },
-    {
-      "title": "Overeem's new challenge after 27 years in MMA & kickboxing",
-      "description": "Alistair Overeem has spent 27 years in MMA and kickboxing but will make his professional boxing debut aged 46 against Jimi Manuwa on Saturday.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/c30rkq4qnxp7o",
-      "image": "/fightonomics/agents/mma-news-updater/images/overeem-s-new-challenge-after-27-years-in-mma-kickboxing-1797965136890.jpeg",
-      "source": "BBC News",
-      "publishedAt": "2026-12-21T08:01:54Z",
-      "author": "Bobbie Jackson, Paul Battison"
-    },
-    {
-      "title": "京城銀行元旦消失！原帳號、金融卡怎麼辦？永豐銀公布使用攻略",
-      "description": "[Newtalk新聞] 永豐銀行、京城銀行於明（2027）年元旦起正式合併，為維護各項業務穩定運作、客戶權益及交易安全，旗下各項數位化服務將自下周一（28日）0時起，依公告排程陸續暫停或終止服務，以利系統轉換。永豐銀行表示，以實體ATM為例，自明年元旦5時起暫停服務，全台計逾80家指定分行將加開新臺幣臨櫃提款服務，客戶持本人身分證及金融卡即可辦理，每日上限12萬元。 永豐銀行表示，原京城客戶即日起至今（2026）年底可至京城各分行，或合併後於永豐MMA金融交易網、永豐行動銀行App「京城專區」及各分行查詢重新配發…",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_1a4d910f-1a93-4cdf-97b3-9925d963e3ea",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-21T07:42:14Z",
-      "author": null
-    },
-    {
-      "title": "Georges St-Pierre Says Islam Makhachev Already Belongs in the UFC GOAT Conversation",
-      "description": "Georges St-Pierre is famously one of the most accomplished UFC fighters of all time. Throughout his career and even after retirement, St-Pierre has demonstrated his dedication to the sport and has embodied what it means to be a martial artist. Many fans, anal…",
-      "url": "https://sports.yahoo.com/mma/articles/georges-st-pierre-says-islam-055003503.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/georges-st-pierre-says-islam-makhachev-already-belongs-in-the-ufc-goat-conversation-1797965136893.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-21T05:50:03Z",
-      "author": "Bishop Lister"
-    },
-    {
-      "title": "Daniel Cormier Explains UFC’s Stance on Islam Makhachev vs. Khamzat Chimaev in RAF",
-      "description": "Islam Makhachev's decision to sign with Real American Freestyle (RAF) has opened the door to several intriguing wrestling matchups. The promotion has already attracted former UFC champions, elite wrestlers and some of the biggest names in combat sports. Howev…",
-      "url": "https://sports.yahoo.com/mma/articles/daniel-cormier-explains-ufc-stance-053804322.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/daniel-cormier-explains-ufc-s-stance-on-islam-makhachev-vs-khamzat-chimaev-in-raf-1797965136893.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-21T05:38:04Z",
-      "author": "Kshitiz Kumar Singh"
-    },
-    {
-      "title": "Georges St-Pierre Wants Justin Gaethje to Cash In With Conor McGregor Fight Before Retirement",
-      "description": "Justin Gaethje's future in the UFC remains one of the biggest talking points in the lightweight division. The American has not fought since his memorable victory over Ilia Topuria at the White House in June 2026, and fans are still waiting to find out whether…",
-      "url": "https://sports.yahoo.com/mma/articles/georges-st-pierre-wants-justin-034110177.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/georges-st-pierre-wants-justin-gaethje-to-cash-in-with-conor-mcgregor-fight-before-retirement-1797965136894.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-21T03:41:10Z",
-      "author": "Kshitiz Kumar Singh"
     }
   ]
 }
