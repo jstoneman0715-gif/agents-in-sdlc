@@ -1,15 +1,69 @@
 {
-  "lastUpdated": "2026-12-24T05:23:13.351Z",
+  "lastUpdated": "2026-12-24T18:18:36.035Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "Jake Paul vs. Cedric Doumbe predictions: Can Doumbe actually beat Paul?",
+      "description": "One year after his devastating knockout loss at the hands of Anthony Joshua, Jake Paul is back in a boxing ring. Can he rediscover his winning ways?",
+      "url": "https://sports.yahoo.com/boxing/article/jake-paul-vs-cedric-doumbe-predictions-can-doumbe-actually-beat-paul-170105466.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-vs-cedric-doumbe-predictions-can-doumbe-actually-beat-paul-1798136313639.jpeg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-23T17:01:05Z",
+      "author": "Darshan Desai"
+    },
+    {
+      "title": "Jake Paul vs. Cedric Doumbe fight prediction, odds, start time, where to watch and PPV price for special event",
+      "description": "The social media star is back with his latest fight slated to take place on Christmas Eve in Dubai",
+      "url": "https://www.cbssports.com/boxing/news/jake-paul-vs-cedric-doumbe-fight-prediction-odds-start-time-where-to-watch-ppv-price/",
+      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-vs-cedric-doumbe-fight-prediction-odds-start-time-where-to-watch-and-ppv-price-for-special-event-1798136313639.jpeg",
+      "source": "CBS Sports",
+      "publishedAt": "2026-12-23T16:05:56Z",
+      "author": "Brent Brookhouse"
+    },
+    {
+      "title": "Mania Mailbag: Who is your favorite fighter right now?",
+      "description": "Hello everyone, we are deep into the dog days of winter. It’s the time when combat sports mostly falls asleep and, with it, so do most MMA writers. We’re still posting a few things here and there, but we’re also enjoying the this brief period of inactivity. T…",
+      "url": "https://www.mmamania.com/mma-mailbag-questions-answers-ufc/493436/mania-mailbag-who-is-your-favorite-fighter-right-now",
+      "image": "/fightonomics/agents/mma-news-updater/images/mania-mailbag-who-is-your-favorite-fighter-right-now-1798136313640.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-23T15:05:00Z",
+      "author": "Tim Edwards"
+    },
+    {
+      "title": "Video: Jake Paul vs. Cedric Doumbe ceremonial weigh-ins, faceoffs (9 a.m. ET)",
+      "description": "Watch Jake Paul and Cedric Doumbe face off one last time before their fight in Dubai.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/23/video-jake-paul-vs-cedric-doumbe-ceremonial-weigh-ins-faceoffs/93359700007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/video-jake-paul-vs-cedric-doumbe-ceremonial-weigh-ins-faceoffs-9-a-m-et-1798136313640.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-23T13:50:10Z",
+      "author": "MMA Junkie"
+    },
+    {
+      "title": "Jake Paul vs. Cedric Doumbe live weigh-in results: Updated weights revealed for 2026 boxing fight",
+      "description": "The Sporting News will provide the Tale of the Tape and weigh-in results for Jake Paul vs. Cedric Doumbe.",
+      "url": "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-weigh-results-live/aae21dab12812eca5a02da19",
+      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-vs-cedric-doumbe-live-weigh-in-results-updated-weights-revealed-for-2026-boxing-fight-1798136313640.jpeg",
+      "source": "Sporting News",
+      "publishedAt": "2026-12-23T13:00:01Z",
+      "author": "Daniel Yanofsky"
+    },
+    {
+      "title": "A broken jaw & a thriving business - why is Paul still fighting?",
+      "description": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
+      "url": "https://www.bbc.com/sport/boxing/articles/cm3rgg9y72dwo",
+      "image": "/fightonomics/agents/mma-news-updater/images/a-broken-jaw-a-thriving-business-why-is-paul-still-fighting-1798136313641.jpeg",
+      "source": "BBC News",
+      "publishedAt": "2026-12-23T07:28:21Z",
+      "author": "Kal Sajad BBC"
+    },
+    {
       "title": "Jon Jones' protégé Gable Steveson gets work in with Daniel Cormier",
       "description": "Gable Steveson spent some time on the mats with coach Daniel Cormier.",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/22/gable-steveson-trains-with-daniel-cormier-jon-jones/93356345007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/jon-jones-prot-g-gable-steveson-gets-work-in-with-daniel-cormier-1798089790901.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/jon-jones-prot-g-gable-steveson-gets-work-in-with-daniel-cormier-1798136313641.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-23T03:31:54Z",
       "author": "Matthew Wells"
@@ -18,7 +72,7 @@
       "title": "Ex-MAGA sports star calls for Donald Trump to be 'impeached immediately' - months after he was kicked out of White House event by Secret Service",
       "description": "Strickland was previously a Trump supporter but has turned on the president, mainly over his connections to convicted sex offender Jeffrey Epstein and former Israeli president Netanyahu.",
       "url": "https://www.dailymail.com/sport/mma/article-16389515/ex-maga-ufc-donald-trump-impeach.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/ex-maga-sports-star-calls-for-donald-trump-to-be-impeached-immediately-months-after-he-was-kicked-out-of-white-house-event-by-secret-service-1798089790902.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/ex-maga-sports-star-calls-for-donald-trump-to-be-impeached-immediately-months-after-he-was-kicked-out-of-white-house-event-by-secret-service-1798136313641.jpeg",
       "source": "Dailymail.com",
       "publishedAt": "2026-12-23T01:18:38Z",
       "author": "Ben Nagle"
@@ -27,7 +81,7 @@
       "title": "Analysts break down 'nasty and violent' Jorge Masvidal vs. Mike Perry fight at UFC 337",
       "description": "Is there any way for the UFC 337 showdown between Jorge Masvidal and Mike Perry isn't entertaining?",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/22/ufc-337-jorge-masvidal-vs-mike-perry-cant-be-boring/93345190007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/analysts-break-down-nasty-and-violent-jorge-masvidal-vs-mike-perry-fight-at-ufc-337-1798089790902.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/analysts-break-down-nasty-and-violent-jorge-masvidal-vs-mike-perry-fight-at-ufc-337-1798136313642.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-23T01:00:30Z",
       "author": "Farah Hannoun"
@@ -36,64 +90,10 @@
       "title": "Sherdog’s 2026 Female Fighter of the Year",
       "description": "Natalia Silva made 2026 a championship year, capturing Ultimate Fighting Championship gold and Sherdog.com’s Female Fighter of the Year award.",
       "url": "https://www.sherdog.com/news/articles/Sherdogs-2026-Female-Fighter-of-the-Year-204095",
-      "image": "/fightonomics/agents/mma-news-updater/images/sherdog-s-2026-female-fighter-of-the-year-1798089790903.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/sherdog-s-2026-female-fighter-of-the-year-1798136313642.jpeg",
       "source": "Sherdog.com",
       "publishedAt": "2026-12-23T00:05:22Z",
       "author": "Mike Sloan"
-    },
-    {
-      "title": "Floyd Mayweather says he bet $1 million against Jake Paul as creditors lurk",
-      "description": "One of the richest subplots around the fight between Jake Paul and Cedric Doumbe involves Floyd Mayweather Jr.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/22/floyd-mayweather-1-million-dollar-bet-against-jake-paul/93350810007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/floyd-mayweather-says-he-bet-1-million-against-jake-paul-as-creditors-lurk-1798089790903.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-22T21:00:49Z",
-      "author": "Josh Peter"
-    },
-    {
-      "title": "Claressa Shields triggers chain reaction involving Ryan Garcia, Devin Haney dads",
-      "description": "Claressa Shields, regardless of gender, is one of the most skilled agitators in boxing.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/22/claressa-shields-chain-reaction-high-profile-boxing-dads-garcia-haney/93343218007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/claressa-shields-triggers-chain-reaction-involving-ryan-garcia-devin-haney-dads-1798089790904.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-22T20:00:29Z",
-      "author": "Josh Peter"
-    },
-    {
-      "title": "Dana White Reveals NEW Details on Failed Brock Lesnar-Fedor Emelianenko Fight: 7 Other UFC Dream Fights We Never Got",
-      "description": "Similar to boxing, mixed martial arts has many dream fights that never happened. This week, UFC CEO Dana White offered […]",
-      "url": "https://sportsnaut.com/ufc/ufc-dream-fights-we-never-got-jon-jones-anderson-silva-ronda-rousey",
-      "image": "/fightonomics/agents/mma-news-updater/images/dana-white-reveals-new-details-on-failed-brock-lesnar-fedor-emelianenko-fight-7-other-ufc-dream-fights-we-never-got-1798089790904.jpeg",
-      "source": "Sportsnaut",
-      "publishedAt": "2026-12-22T18:38:05Z",
-      "author": "Jason Burgos"
-    },
-    {
-      "title": "Cedric Doumbe says his 4-year-old son 'shadowboxes better' than Jake Paul",
-      "description": "Cedric Doumbe has not been speaking positively about Jake Paul’s boxing abilities. The pair will meet in the ring on Christmas Eve, marking Paul’s first outing since having his jaw broken by Anthony Joshua 12 months ago.",
-      "url": "https://www.hitc.com/jake-pauls-skills-dismissed-as-cedric-doumbe-says-his-4-year-old-son-shadowboxes-better/",
-      "image": "/fightonomics/agents/mma-news-updater/images/cedric-doumbe-says-his-4-year-old-son-shadowboxes-better-than-jake-paul-1798089790905.jpeg",
-      "source": "HITC - Football, Gaming, Movies, TV, Music",
-      "publishedAt": "2026-12-22T16:23:56Z",
-      "author": "Harvey Leonard"
-    },
-    {
-      "title": "Video: Jake Paul, Cedric Doumbe have frosty faceoff at final press conference",
-      "description": "The choice of venue made for an interesting fight-week press conference and faceoff between Jake Paul and Cedric Doumbe.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/22/jake-paul-vs-cedric-doumbe-frosty-faceoff-ski-dubai-press-conference/93345814007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/video-jake-paul-cedric-doumbe-have-frosty-faceoff-at-final-press-conference-1798089790905.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-22T16:12:53Z",
-      "author": "Simon Samano"
-    },
-    {
-      "title": "UFC legend: If Justin Gaethje doesn't retire, he should fight Conor McGregor",
-      "description": "Georges St-Pierre wants UFC lightweight champion Justin Gaethje to chase a massive fight before calling it a career.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/22/ufc-georges-st-pierre-justin-gaethje-money-fight-conor-mcgregor/93343920007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-legend-if-justin-gaethje-doesn-t-retire-he-should-fight-conor-mcgregor-1798089790906.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-22T15:01:19Z",
-      "author": "Farah Hannoun"
     }
   ]
 }
