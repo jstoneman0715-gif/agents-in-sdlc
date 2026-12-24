@@ -1,15 +1,69 @@
 {
-  "lastUpdated": "2026-12-23T18:39:43.097Z",
+  "lastUpdated": "2026-12-24T05:23:13.351Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "Jon Jones' protégé Gable Steveson gets work in with Daniel Cormier",
+      "description": "Gable Steveson spent some time on the mats with coach Daniel Cormier.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/22/gable-steveson-trains-with-daniel-cormier-jon-jones/93356345007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/jon-jones-prot-g-gable-steveson-gets-work-in-with-daniel-cormier-1798089790901.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-23T03:31:54Z",
+      "author": "Matthew Wells"
+    },
+    {
+      "title": "Ex-MAGA sports star calls for Donald Trump to be 'impeached immediately' - months after he was kicked out of White House event by Secret Service",
+      "description": "Strickland was previously a Trump supporter but has turned on the president, mainly over his connections to convicted sex offender Jeffrey Epstein and former Israeli president Netanyahu.",
+      "url": "https://www.dailymail.com/sport/mma/article-16389515/ex-maga-ufc-donald-trump-impeach.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/ex-maga-sports-star-calls-for-donald-trump-to-be-impeached-immediately-months-after-he-was-kicked-out-of-white-house-event-by-secret-service-1798089790902.jpeg",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-23T01:18:38Z",
+      "author": "Ben Nagle"
+    },
+    {
+      "title": "Analysts break down 'nasty and violent' Jorge Masvidal vs. Mike Perry fight at UFC 337",
+      "description": "Is there any way for the UFC 337 showdown between Jorge Masvidal and Mike Perry isn't entertaining?",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/22/ufc-337-jorge-masvidal-vs-mike-perry-cant-be-boring/93345190007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/analysts-break-down-nasty-and-violent-jorge-masvidal-vs-mike-perry-fight-at-ufc-337-1798089790902.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-23T01:00:30Z",
+      "author": "Farah Hannoun"
+    },
+    {
+      "title": "Sherdog’s 2026 Female Fighter of the Year",
+      "description": "Natalia Silva made 2026 a championship year, capturing Ultimate Fighting Championship gold and Sherdog.com’s Female Fighter of the Year award.",
+      "url": "https://www.sherdog.com/news/articles/Sherdogs-2026-Female-Fighter-of-the-Year-204095",
+      "image": "/fightonomics/agents/mma-news-updater/images/sherdog-s-2026-female-fighter-of-the-year-1798089790903.jpeg",
+      "source": "Sherdog.com",
+      "publishedAt": "2026-12-23T00:05:22Z",
+      "author": "Mike Sloan"
+    },
+    {
+      "title": "Floyd Mayweather says he bet $1 million against Jake Paul as creditors lurk",
+      "description": "One of the richest subplots around the fight between Jake Paul and Cedric Doumbe involves Floyd Mayweather Jr.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/22/floyd-mayweather-1-million-dollar-bet-against-jake-paul/93350810007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/floyd-mayweather-says-he-bet-1-million-against-jake-paul-as-creditors-lurk-1798089790903.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-22T21:00:49Z",
+      "author": "Josh Peter"
+    },
+    {
+      "title": "Claressa Shields triggers chain reaction involving Ryan Garcia, Devin Haney dads",
+      "description": "Claressa Shields, regardless of gender, is one of the most skilled agitators in boxing.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/22/claressa-shields-chain-reaction-high-profile-boxing-dads-garcia-haney/93343218007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/claressa-shields-triggers-chain-reaction-involving-ryan-garcia-devin-haney-dads-1798089790904.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-22T20:00:29Z",
+      "author": "Josh Peter"
+    },
+    {
       "title": "Dana White Reveals NEW Details on Failed Brock Lesnar-Fedor Emelianenko Fight: 7 Other UFC Dream Fights We Never Got",
       "description": "Similar to boxing, mixed martial arts has many dream fights that never happened. This week, UFC CEO Dana White offered […]",
       "url": "https://sportsnaut.com/ufc/ufc-dream-fights-we-never-got-jon-jones-anderson-silva-ronda-rousey",
-      "image": "/fightonomics/agents/mma-news-updater/images/dana-white-reveals-new-details-on-failed-brock-lesnar-fedor-emelianenko-fight-7-other-ufc-dream-fights-we-never-got-1798051181599.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/dana-white-reveals-new-details-on-failed-brock-lesnar-fedor-emelianenko-fight-7-other-ufc-dream-fights-we-never-got-1798089790904.jpeg",
       "source": "Sportsnaut",
       "publishedAt": "2026-12-22T18:38:05Z",
       "author": "Jason Burgos"
@@ -18,7 +72,7 @@
       "title": "Cedric Doumbe says his 4-year-old son 'shadowboxes better' than Jake Paul",
       "description": "Cedric Doumbe has not been speaking positively about Jake Paul’s boxing abilities. The pair will meet in the ring on Christmas Eve, marking Paul’s first outing since having his jaw broken by Anthony Joshua 12 months ago.",
       "url": "https://www.hitc.com/jake-pauls-skills-dismissed-as-cedric-doumbe-says-his-4-year-old-son-shadowboxes-better/",
-      "image": "/fightonomics/agents/mma-news-updater/images/cedric-doumbe-says-his-4-year-old-son-shadowboxes-better-than-jake-paul-1798051181600.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/cedric-doumbe-says-his-4-year-old-son-shadowboxes-better-than-jake-paul-1798089790905.jpeg",
       "source": "HITC - Football, Gaming, Movies, TV, Music",
       "publishedAt": "2026-12-22T16:23:56Z",
       "author": "Harvey Leonard"
@@ -27,7 +81,7 @@
       "title": "Video: Jake Paul, Cedric Doumbe have frosty faceoff at final press conference",
       "description": "The choice of venue made for an interesting fight-week press conference and faceoff between Jake Paul and Cedric Doumbe.",
       "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/22/jake-paul-vs-cedric-doumbe-frosty-faceoff-ski-dubai-press-conference/93345814007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/video-jake-paul-cedric-doumbe-have-frosty-faceoff-at-final-press-conference-1798051181600.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/video-jake-paul-cedric-doumbe-have-frosty-faceoff-at-final-press-conference-1798089790905.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-22T16:12:53Z",
       "author": "Simon Samano"
@@ -36,64 +90,10 @@
       "title": "UFC legend: If Justin Gaethje doesn't retire, he should fight Conor McGregor",
       "description": "Georges St-Pierre wants UFC lightweight champion Justin Gaethje to chase a massive fight before calling it a career.",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/22/ufc-georges-st-pierre-justin-gaethje-money-fight-conor-mcgregor/93343920007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-legend-if-justin-gaethje-doesn-t-retire-he-should-fight-conor-mcgregor-1798051181601.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-legend-if-justin-gaethje-doesn-t-retire-he-should-fight-conor-mcgregor-1798089790906.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-22T15:01:19Z",
       "author": "Farah Hannoun"
-    },
-    {
-      "title": "Leading third men: The 7 referees who oversaw the most UFC fights in 2026",
-      "description": "There's a new leader atop the most-used UFC referees list.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/22/leading-third-men-the-7-referees-who-oversaw-the-most-ufc-fights-in-2026/93338861007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/leading-third-men-the-7-referees-who-oversaw-the-most-ufc-fights-in-2026-1798051181601.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-22T14:00:47Z",
-      "author": "Nolan King"
-    },
-    {
-      "title": "Does boxing need Jake Paul the promoter more than it needs Jake Paul the fighter?",
-      "description": "A year after Anthony Joshua broke his jaw, Jake Paul returns to the ring on Christmas Eve. But as Paul the fighter struggles to justify his next chapter, Paul the promoter has never had a clearer sense of purpose.",
-      "url": "https://sports.yahoo.com/boxing/article/does-boxing-need-jake-paul-the-promoter-more-than-it-needs-jake-paul-the-fighter-cedric-doumbe-mvp-130000568.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/does-boxing-need-jake-paul-the-promoter-more-than-it-needs-jake-paul-the-fighter-1798051181602.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-22T13:00:00Z",
-      "author": "Elliot Worsell"
-    },
-    {
-      "title": "Jake Paul vs. Cedric Doumbe undercard breakdown and full list of fights before main event",
-      "description": "Multiple titles are on the line during the Jake Paul vs. Cedric Doumbe undercard, while a combat sports legend makes his boxing debut.",
-      "url": "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-undercard-full-list-fights/28ddef17c16f96f40ebea61d",
-      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-vs-cedric-doumbe-undercard-breakdown-and-full-list-of-fights-before-main-event-1798051181602.jpeg",
-      "source": "Sporting News",
-      "publishedAt": "2026-12-22T11:00:01Z",
-      "author": "Daniel Yanofsky"
-    },
-    {
-      "title": "The UFC fighter who also works as a paramedic",
-      "description": "UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.",
-      "url": "https://www.bbc.com/sport/mixed-martial-arts/articles/c6zxv1z9zekno",
-      "image": "/fightonomics/agents/mma-news-updater/images/the-ufc-fighter-who-also-works-as-a-paramedic-1798051181603.jpeg",
-      "source": "BBC News",
-      "publishedAt": "2026-12-22T08:13:39Z",
-      "author": "Paul Battison"
-    },
-    {
-      "title": "Jean Silva Wants Alexander Volkanovski Next as UFC Featherweight Title Race Heats Up",
-      "description": "Alexander Volkanovski remains at the top of the featherweight division and is currently riding a three-fight winning streak in title bouts. His recent run includes two victories over Diego Lopes and, most recently, a win over Movsar Evloev that handed the Rus…",
-      "url": "https://sports.yahoo.com/mma/articles/jean-silva-wants-alexander-volkanovski-070841131.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/jean-silva-wants-alexander-volkanovski-next-as-ufc-featherweight-title-race-heats-up-1798051181603.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-22T07:08:41Z",
-      "author": "Bishop Lister"
-    },
-    {
-      "title": "Islam Makhachev Says He’s Waiting for RAF to Book His Wrestling Debut",
-      "description": "The UFC welterweight champion recently took to Instagram to reveal that he has been training regularly and is ready for an RAF matchup. This comes just days after RAF officially announced the signing of Islam Makhachev. The pound-for-pound king shared a video…",
-      "url": "https://sports.yahoo.com/mma/articles/islam-makhachev-says-waiting-raf-065442624.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/islam-makhachev-says-he-s-waiting-for-raf-to-book-his-wrestling-debut-1798051181604.jpeg",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-22T06:54:42Z",
-      "author": "Nachiket Jadhav"
     }
   ]
 }
