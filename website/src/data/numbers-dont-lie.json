@@ -1,10 +1,19 @@
 {
-  "lastUpdated": "2026-12-25T05:06:03.550Z",
+  "lastUpdated": "2026-12-25T18:19:59.296Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
+    {
+      "title": "The Daily Mania: Christmas Eve",
+      "description": "﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿Your daily source for off topic chatter with the MMA Mania faithful.",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_2b7a36a5-f8f1-4d9e-83a9-2097645ddd95",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-24T14:05:00Z",
+      "author": null
+    },
     {
       "title": "The Daily Mania: Tuesday",
       "description": "﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿Your daily source for off topic chatter with the MMA Mania faithful.",
@@ -84,15 +93,6 @@
       "image": null,
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-13T05:06:08Z",
-      "author": null
-    },
-    {
-      "title": "UFC 335: Oliveira vs. Lopes preview show live stream",
-      "description": "Before the fights get underway, join MMA Junkie's Farah Hannoun and Mike Bohn for a live-streamed preview of UFC 335 in Las Vegas.",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_42a54847-b4a0-4536-91db-88fb577a7b07",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-12T19:45:35Z",
       "author": null
     }
   ]
