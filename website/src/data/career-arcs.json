@@ -1,15 +1,78 @@
 {
-  "lastUpdated": "2026-12-24T18:18:36.035Z",
+  "lastUpdated": "2026-12-25T05:06:03.550Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "Sean Strickland's coach reacts to lack of motivation for UFC 337 title rematch",
+      "description": "Sean Strickland shared a concerning message on social media. His coach laughed about it.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/23/sean-stricklands-coach-reacts-to-lack-of-motivation-for-ufc-337-title-rematch/93368013007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/sean-strickland-s-coach-reacts-to-lack-of-motivation-for-ufc-337-title-rematch-1798175161363.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-24T03:00:44Z",
+      "author": "Matthew Wells, Mike Bohn"
+    },
+    {
+      "title": "Alistair Overeem: Fight vs. Rico Verhoeven is the 'main target' for 2027",
+      "description": "Alistair Overeem has his sight set on former Glory Kickboxing champ Rico Verhoeven.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/23/alistair-overeem-rico-verhoeven-main-target-2027/93367167007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/alistair-overeem-fight-vs-rico-verhoeven-is-the-main-target-for-2027-1798175161364.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-24T02:00:59Z",
+      "author": "Danny Segura"
+    },
+    {
+      "title": "Joe Rogan Condemns UFC Fighters Competing for RAF",
+      "description": "UFC commentator Joe Rogan condemned the fact that so many UFC fighters are competing in RAF for Real American Freestyle. The post Joe Rogan Condemns UFC Fighters Competing for RAF appeared first on HEAVY.",
+      "url": "https://heavy.com/sports/ufc/joe-rogan-condemns-fighters-competing-raf/",
+      "image": "/fightonomics/agents/mma-news-updater/images/joe-rogan-condemns-ufc-fighters-competing-for-raf-1798175161364.jpeg",
+      "source": "Heavy.com",
+      "publishedAt": "2026-12-24T01:47:09Z",
+      "author": "Adam Martin"
+    },
+    {
+      "title": "Where to Watch Jake Paul vs Cédric Doumbé via DAZN Pay Per View Boxing",
+      "description": "Paul returns to the ring after nearly a year off, while MMA fighter Doumbé is back for his first pro boxing match in over 11 years.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-jake-paul-doumbe-dazn-ppv-boxing-dec-24-fight-streams-1236783399/",
+      "image": "/fightonomics/agents/mma-news-updater/images/where-to-watch-jake-paul-vs-c-dric-doumb-via-dazn-pay-per-view-boxing-1798175161364.jpeg",
+      "source": "Hollywood Reporter",
+      "publishedAt": "2026-12-24T01:11:16Z",
+      "author": "Erin Lassner"
+    },
+    {
+      "title": "Ranking every Jake Paul boxing opponent: How Cedric Doumbe compares to Anthony Joshua, Tommy Fury and others",
+      "description": "Here’s a breakdown of Paul’s opponents and where they rank, from his best fights to the bottom of the totem pole.",
+      "url": "https://www.sportingnews.com/us/boxing/news/ranking-every-jake-paul-boxing-opponent/13b0a15b8b1c4ac3bfce9899",
+      "image": "/fightonomics/agents/mma-news-updater/images/ranking-every-jake-paul-boxing-opponent-how-cedric-doumbe-compares-to-anthony-joshua-tommy-fury-and-others-1798175161364.jpeg",
+      "source": "Sporting News",
+      "publishedAt": "2026-12-23T22:23:35Z",
+      "author": "Daniel Yanofsky"
+    },
+    {
+      "title": "UFC top 25 pound-for-pound rankings heading into 2027",
+      "description": "The UFC is in a great place right now. In recent years, some fans have addressed a concern that the top mixed martial arts promotion has a star problem, or lack thereof, but that couldn’t be further from the truth. There are tons of both talented and notewort…",
+      "url": "https://clutchpoints.com/ufc/ufc-top-25-pound-for-pound-rankings-heading-into-2027",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-top-25-pound-for-pound-rankings-heading-into-2027-1798175161365.jpeg",
+      "source": "ClutchPoints",
+      "publishedAt": "2026-12-23T21:49:04Z",
+      "author": "ClutchPoints Bailey Bassett"
+    },
+    {
+      "title": "Jake Paul vs. Cedric Doumbe odds, prediction, time: Picks for Christmas Eve fight card from proven expert",
+      "description": "SportsLine's Josh Nagel reveals his Jake Paul vs. Cedric Doumbe best bets for the Christmas Eve fight in Dubai on DAZN pay-per-view",
+      "url": "https://www.cbssports.com/betting/news/jake-paul-cedric-doumbe-odds-prediction-time-boxing-picks-for-2026-christmas-eve-fight-card/",
+      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-vs-cedric-doumbe-odds-prediction-time-picks-for-christmas-eve-fight-card-from-proven-expert-1798175161365.jpeg",
+      "source": "CBS Sports",
+      "publishedAt": "2026-12-23T21:21:18Z",
+      "author": "Daniel Kohn"
+    },
+    {
       "title": "Jake Paul vs. Cedric Doumbe predictions: Can Doumbe actually beat Paul?",
       "description": "One year after his devastating knockout loss at the hands of Anthony Joshua, Jake Paul is back in a boxing ring. Can he rediscover his winning ways?",
       "url": "https://sports.yahoo.com/boxing/article/jake-paul-vs-cedric-doumbe-predictions-can-doumbe-actually-beat-paul-170105466.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-vs-cedric-doumbe-predictions-can-doumbe-actually-beat-paul-1798136313639.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-vs-cedric-doumbe-predictions-can-doumbe-actually-beat-paul-1798175161365.jpeg",
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-23T17:01:05Z",
       "author": "Darshan Desai"
@@ -18,7 +81,7 @@
       "title": "Jake Paul vs. Cedric Doumbe fight prediction, odds, start time, where to watch and PPV price for special event",
       "description": "The social media star is back with his latest fight slated to take place on Christmas Eve in Dubai",
       "url": "https://www.cbssports.com/boxing/news/jake-paul-vs-cedric-doumbe-fight-prediction-odds-start-time-where-to-watch-ppv-price/",
-      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-vs-cedric-doumbe-fight-prediction-odds-start-time-where-to-watch-and-ppv-price-for-special-event-1798136313639.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-vs-cedric-doumbe-fight-prediction-odds-start-time-where-to-watch-and-ppv-price-for-special-event-1798175161366.jpeg",
       "source": "CBS Sports",
       "publishedAt": "2026-12-23T16:05:56Z",
       "author": "Brent Brookhouse"
@@ -27,73 +90,10 @@
       "title": "Mania Mailbag: Who is your favorite fighter right now?",
       "description": "Hello everyone, we are deep into the dog days of winter. It’s the time when combat sports mostly falls asleep and, with it, so do most MMA writers. We’re still posting a few things here and there, but we’re also enjoying the this brief period of inactivity. T…",
       "url": "https://www.mmamania.com/mma-mailbag-questions-answers-ufc/493436/mania-mailbag-who-is-your-favorite-fighter-right-now",
-      "image": "/fightonomics/agents/mma-news-updater/images/mania-mailbag-who-is-your-favorite-fighter-right-now-1798136313640.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/mania-mailbag-who-is-your-favorite-fighter-right-now-1798175161366.jpeg",
       "source": "MMA Mania",
       "publishedAt": "2026-12-23T15:05:00Z",
       "author": "Tim Edwards"
-    },
-    {
-      "title": "Video: Jake Paul vs. Cedric Doumbe ceremonial weigh-ins, faceoffs (9 a.m. ET)",
-      "description": "Watch Jake Paul and Cedric Doumbe face off one last time before their fight in Dubai.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/23/video-jake-paul-vs-cedric-doumbe-ceremonial-weigh-ins-faceoffs/93359700007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/video-jake-paul-vs-cedric-doumbe-ceremonial-weigh-ins-faceoffs-9-a-m-et-1798136313640.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-23T13:50:10Z",
-      "author": "MMA Junkie"
-    },
-    {
-      "title": "Jake Paul vs. Cedric Doumbe live weigh-in results: Updated weights revealed for 2026 boxing fight",
-      "description": "The Sporting News will provide the Tale of the Tape and weigh-in results for Jake Paul vs. Cedric Doumbe.",
-      "url": "https://www.sportingnews.com/us/boxing/news/jake-paul-vs-cedric-doumbe-weigh-results-live/aae21dab12812eca5a02da19",
-      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-vs-cedric-doumbe-live-weigh-in-results-updated-weights-revealed-for-2026-boxing-fight-1798136313640.jpeg",
-      "source": "Sporting News",
-      "publishedAt": "2026-12-23T13:00:01Z",
-      "author": "Daniel Yanofsky"
-    },
-    {
-      "title": "A broken jaw & a thriving business - why is Paul still fighting?",
-      "description": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
-      "url": "https://www.bbc.com/sport/boxing/articles/cm3rgg9y72dwo",
-      "image": "/fightonomics/agents/mma-news-updater/images/a-broken-jaw-a-thriving-business-why-is-paul-still-fighting-1798136313641.jpeg",
-      "source": "BBC News",
-      "publishedAt": "2026-12-23T07:28:21Z",
-      "author": "Kal Sajad BBC"
-    },
-    {
-      "title": "Jon Jones' protégé Gable Steveson gets work in with Daniel Cormier",
-      "description": "Gable Steveson spent some time on the mats with coach Daniel Cormier.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/22/gable-steveson-trains-with-daniel-cormier-jon-jones/93356345007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/jon-jones-prot-g-gable-steveson-gets-work-in-with-daniel-cormier-1798136313641.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-23T03:31:54Z",
-      "author": "Matthew Wells"
-    },
-    {
-      "title": "Ex-MAGA sports star calls for Donald Trump to be 'impeached immediately' - months after he was kicked out of White House event by Secret Service",
-      "description": "Strickland was previously a Trump supporter but has turned on the president, mainly over his connections to convicted sex offender Jeffrey Epstein and former Israeli president Netanyahu.",
-      "url": "https://www.dailymail.com/sport/mma/article-16389515/ex-maga-ufc-donald-trump-impeach.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/ex-maga-sports-star-calls-for-donald-trump-to-be-impeached-immediately-months-after-he-was-kicked-out-of-white-house-event-by-secret-service-1798136313641.jpeg",
-      "source": "Dailymail.com",
-      "publishedAt": "2026-12-23T01:18:38Z",
-      "author": "Ben Nagle"
-    },
-    {
-      "title": "Analysts break down 'nasty and violent' Jorge Masvidal vs. Mike Perry fight at UFC 337",
-      "description": "Is there any way for the UFC 337 showdown between Jorge Masvidal and Mike Perry isn't entertaining?",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/22/ufc-337-jorge-masvidal-vs-mike-perry-cant-be-boring/93345190007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/analysts-break-down-nasty-and-violent-jorge-masvidal-vs-mike-perry-fight-at-ufc-337-1798136313642.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-23T01:00:30Z",
-      "author": "Farah Hannoun"
-    },
-    {
-      "title": "Sherdog’s 2026 Female Fighter of the Year",
-      "description": "Natalia Silva made 2026 a championship year, capturing Ultimate Fighting Championship gold and Sherdog.com’s Female Fighter of the Year award.",
-      "url": "https://www.sherdog.com/news/articles/Sherdogs-2026-Female-Fighter-of-the-Year-204095",
-      "image": "/fightonomics/agents/mma-news-updater/images/sherdog-s-2026-female-fighter-of-the-year-1798136313642.jpeg",
-      "source": "Sherdog.com",
-      "publishedAt": "2026-12-23T00:05:22Z",
-      "author": "Mike Sloan"
     }
   ]
 }
