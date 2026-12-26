@@ -1,10 +1,19 @@
 {
-  "lastUpdated": "2026-12-26T05:04:19.872Z",
+  "lastUpdated": "2026-12-26T17:19:27.890Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
+    {
+      "title": "MMA Fighting’s 2026 Knockout of the Year: Alexa Grasso vs. Maycee Barber",
+      "description": "Here is MMA Fighting’s 2026 best knockout",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b9439e8f-15c9-4213-a1ef-13ad17ad254a",
+      "image": null,
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-25T14:00:00Z",
+      "author": null
+    },
     {
       "title": "Alistair Overeem wins boxing debut by TKO, calls out Rico Verhoeven",
       "description": "Former MMA champion Alistair Overeem made his boxing debut at age 46, and won by walk-off TKO.",
@@ -84,15 +93,6 @@
       "image": null,
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-13T14:05:00Z",
-      "author": null
-    },
-    {
-      "title": "UFC 335 post-fight show: Reaction to Alex Pereira, Diego Lopes’ eye-opening knockouts",
-      "description": "MMA Fighting reacts to the final UFC card of 2026",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_18606696-8b45-4ef9-b3f6-ac7f946ab480",
-      "image": null,
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-13T07:21:34Z",
       "author": null
     }
   ]

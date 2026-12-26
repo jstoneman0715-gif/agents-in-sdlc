@@ -1,15 +1,42 @@
 {
-  "lastUpdated": "2026-12-26T05:04:19.872Z",
+  "lastUpdated": "2026-12-26T17:19:27.890Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "LIVE! ALF League Results: Khamzat vs. MVP",
+      "description": "Khamzat Chimaev, Michael Page clash in ALF League main event",
+      "url": "https://www.mmafighting.com/ufc/528219/live-alf-league-results-khamzat-vs-mvp",
+      "image": "/fightonomics/agents/mma-news-updater/images/live-alf-league-results-khamzat-vs-mvp-1798305566816.jpeg",
+      "source": "MMA Fighting",
+      "publishedAt": "2026-12-25T16:30:00Z",
+      "author": "Bryan Tucker"
+    },
+    {
+      "title": "Top Five UFC/MMA ‘Submissions Of The Year’ Of 2026",
+      "description": "Merry Christmas everyone! As the year winds down and the UFC layoff continues, it’s a perfect time to look back over the most eventful moments of 2026. Specifically, we’ll be talking about the best tapout wins of the year, although we didn’t have any title fi…",
+      "url": "https://www.mmamania.com/ufc-news/493171/ufc-mma-best-submissions-of-the-year-2026-top-5-list",
+      "image": "/fightonomics/agents/mma-news-updater/images/top-five-ufc-mma-submissions-of-the-year-of-2026-1798305566817.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-25T15:15:00Z",
+      "author": "Andrew Richardson"
+    },
+    {
+      "title": "MMA what? MVP will let Cedric Doumbe decide which sport he wants to fight in next",
+      "description": "The future of Most Valuable Promotions’ MMA operation remains unclear following MVP’s big Jake Paul vs. Cedric Doumbe event on Christmas Eve. MVP and PFL announced a merger back in July, set to go into effect at the start of 2027. We’re now less than a week a…",
+      "url": "https://www.mmamania.com/latest-news/494090/mma-what-mvp-will-let-cedric-doumbe-decide-which-sport-he-wants-to-fight-in-next",
+      "image": "/fightonomics/agents/mma-news-updater/images/mma-what-mvp-will-let-cedric-doumbe-decide-which-sport-he-wants-to-fight-in-next-1798305566817.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-25T12:29:27Z",
+      "author": "Ryan Harkness"
+    },
+    {
       "title": "UFC 2026 rewind: One memorable (or forgotten) moment from every event | Wonderboy’s perfect goodbye, Pt. 4",
       "description": "With 43 total Ultimate Fighting Championship (UFC) events throughout 2026 — on top of all the other promotions such as Professional Fighters League (PFL), Real American Freestyle (RAF), and Bare Knuckle Fighting Championship (BKFC) — combat sports fans have p…",
       "url": "https://www.mmamania.com/ufc-news/493626/ufc-2026-rewind-best-moments-knockouts-wonderboy-pereira-part-4",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-2026-rewind-one-memorable-or-forgotten-moment-from-every-event-wonderboy-s-perfect-goodbye-pt-4-1798261458555.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-2026-rewind-one-memorable-or-forgotten-moment-from-every-event-wonderboy-s-perfect-goodbye-pt-4-1798305566817.jpeg",
       "source": "MMA Mania",
       "publishedAt": "2026-12-25T03:00:00Z",
       "author": "Alexander Behunin"
@@ -18,7 +45,7 @@
       "title": "Cedric Doumbe may have knocked Jake Paul out of the wrong career and into the right one",
       "description": "Jake Paul has gone much further as a boxer than most of us ever expected. But after two consecutive knockout losses, it's time for him to recognize where his real value to combat sports lies.",
       "url": "https://sports.yahoo.com/boxing/article/cedric-doumbe-may-have-knocked-jake-paul-out-of-the-wrong-career-and-into-the-right-one-024954157.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/cedric-doumbe-may-have-knocked-jake-paul-out-of-the-wrong-career-and-into-the-right-one-1798261458555.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/cedric-doumbe-may-have-knocked-jake-paul-out-of-the-wrong-career-and-into-the-right-one-1798305566818.jpeg",
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-25T02:49:54Z",
       "author": "Ben Fowlkes"
@@ -27,7 +54,7 @@
       "title": "ICYMI: Everything That Went Down In ONE Championship In December 2026",
       "description": "Relive everything that went down in ONE Championship in December 2026, from title changes to contract winners.",
       "url": "https://www.onefc.com/features/icymi-everything-that-went-down-in-one-championship-in-december-2026/",
-      "image": "/fightonomics/agents/mma-news-updater/images/icymi-everything-that-went-down-in-one-championship-in-december-2026-1798261458556.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/icymi-everything-that-went-down-in-one-championship-in-december-2026-1798305566818.jpeg",
       "source": "Onefc.com",
       "publishedAt": "2026-12-25T02:48:31Z",
       "author": "Kriel Ibarrola"
@@ -36,7 +63,7 @@
       "title": "VIDEO: Former PFL Fighter Cedric Doumbe KOs Jake Paul in Boxing",
       "description": "Former PFL fighter Cedric Doumbe scored an incredible knockout win over Jake Paul in a boxing match on Christmas Eve. The post VIDEO: Former PFL Fighter Cedric Doumbe KOs Jake Paul in Boxing appeared first on HEAVY.",
       "url": "https://heavy.com/sports/ufc/edric-doumbe-kos-jake-paul-boxing/",
-      "image": "/fightonomics/agents/mma-news-updater/images/video-former-pfl-fighter-cedric-doumbe-kos-jake-paul-in-boxing-1798261458556.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/video-former-pfl-fighter-cedric-doumbe-kos-jake-paul-in-boxing-1798305566819.jpeg",
       "source": "Heavy.com",
       "publishedAt": "2026-12-25T01:57:37Z",
       "author": "Adam Martin"
@@ -45,7 +72,7 @@
       "title": "MVP CEO Nakisa Bidarian 'not surprised' by Jake Paul's KO loss to Cedric Doumbe",
       "description": "MVP CEO Nakisa Bidarian knew his friend and business partner Jake Paul was in for a tough fight.",
       "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/24/mvp-ceo-not-surprised-jake-pauls-ko-loss-cedric-doumbe/93375619007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/mvp-ceo-nakisa-bidarian-not-surprised-by-jake-paul-s-ko-loss-to-cedric-doumbe-1798261458556.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/mvp-ceo-nakisa-bidarian-not-surprised-by-jake-paul-s-ko-loss-to-cedric-doumbe-1798305566819.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-25T01:30:28Z",
       "author": "Danny Segura"
@@ -54,46 +81,10 @@
       "title": "‘I feel very good to knock my boss out’: Cedric Doumbe reacts to brutal knockout win over Jake Paul",
       "description": "Cedric Doumbe remains undecided on his next move in combat sports",
       "url": "https://www.mmafighting.com/boxing/528198/i-feel-very-good-to-knock-my-boss-out-cedric-doumbe-reacts-to-brutal-knockout-win-over-jake-paul",
-      "image": "/fightonomics/agents/mma-news-updater/images/i-feel-very-good-to-knock-my-boss-out-cedric-doumbe-reacts-to-brutal-knockout-win-over-jake-paul-1798261458557.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/i-feel-very-good-to-knock-my-boss-out-cedric-doumbe-reacts-to-brutal-knockout-win-over-jake-paul-1798305566819.jpeg",
       "source": "MMA Fighting",
       "publishedAt": "2026-12-25T01:30:00Z",
       "author": "Damon Martin"
-    },
-    {
-      "title": "UFC 2026 rewind: One memorable (or forgotten) moment from every event | McGregor’s disastrous return, Pt. 3",
-      "description": "With 43 total Ultimate Fighting Championship (UFC) events throughout 2026 — on top of all the other promotions such as Professional Fighters League (PFL), Real American Freestyle (RAF), and Bare Knuckle Fighting Championship (BKFC) — combat sports fans have p…",
-      "url": "https://www.mmamania.com/latest-news/493621/ufc-2026-rewind-one-memorable-or-forgotten-moment-from-every-event-mcgregors-disastrous-return-pt-3",
-      "image": "/fightonomics/agents/mma-news-updater/images/ufc-2026-rewind-one-memorable-or-forgotten-moment-from-every-event-mcgregor-s-disastrous-return-pt-3-1798261458557.jpeg",
-      "source": "MMA Mania",
-      "publishedAt": "2026-12-25T01:00:00Z",
-      "author": "Alexander Behunin"
-    },
-    {
-      "title": "Jake Paul knows how to sell a fight. Does he know when to save himself?",
-      "description": "Jake Paul faces a clear option after suffering a sixth-round knockout loss to Cedric Doumbe on Christmas Eve a year after suffering a broken jaw.",
-      "url": "https://www.usatoday.com/story/sports/boxing/2026/12/24/jake-paul-knockout-loss-cedric-doumbe-boxing-should-retire/93375664007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-knows-how-to-sell-a-fight-does-he-know-when-to-save-himself-1798261458557.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-25T00:47:29Z",
-      "author": "Josh Peter"
-    },
-    {
-      "title": "Cedric Doumbe expects Jake Paul to be 'man of his word,' retire after KO loss",
-      "description": "Cedric Doumbe says \"Jake Paul is not a boxer anymore\" after his brutal knockout loss.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/24/cedric-doumbe-jake-paul-must-retire-knockout-loss-reaction/93375659007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/cedric-doumbe-expects-jake-paul-to-be-man-of-his-word-retire-after-ko-loss-1798261458557.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-25T00:39:53Z",
-      "author": "Mike Bohn"
-    },
-    {
-      "title": "Cedric Doumbe knocks out YouTuber-turned-boxer Jake Paul in 6th round",
-      "description": "YouTuber-turned-boxer Jake Paul was knocked out by Cedric Doumbe early Friday morning in another brutal defeat after returning to the ring following a one-year absence.",
-      "url": "https://www.cbc.ca/sports/jake-paul-cedric-doumbe-ko-dubai-9.7474753",
-      "image": "/fightonomics/agents/mma-news-updater/images/cedric-doumbe-knocks-out-youtuber-turned-boxer-jake-paul-in-6th-round-1798261458558.jpeg",
-      "source": "CBC News",
-      "publishedAt": "2026-12-25T00:37:20Z",
-      "author": null
     }
   ]
 }
