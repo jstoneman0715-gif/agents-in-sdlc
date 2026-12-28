@@ -1,15 +1,78 @@
 {
-  "lastUpdated": "2026-12-28T05:20:40.161Z",
+  "lastUpdated": "2026-12-28T21:58:46.857Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "Fighter Ian Machado Garry Hyped Up Wants to Join the UFC",
+      "description": "Jason Jackson, the former Bellator MMA welterweight champion whom Ian Machado Garry recently hyped up, wants to join the UFC.Following his knockout win over Yaroslav Amosov at UFC Saudi Arabia earlier this month, Machado Garry urged the UFC to sign Jackson, t…",
+      "url": "https://heavy.com/sports/ufc/fighter-ian-machado-garry-hyped-up/",
+      "image": "/fightonomics/agents/mma-news-updater/images/fighter-ian-machado-garry-hyped-up-wants-to-join-the-ufc-1798495124489.jpeg",
+      "source": "Heavy.com",
+      "publishedAt": "2026-12-27T21:28:46Z",
+      "author": "Adam Martin"
+    },
+    {
+      "title": "This Date in MMA: Rashad Evans vs. Forrest Griffin 'TUF' winners title fight",
+      "description": "It's been 18 years since the first time two \"Ultimate Fighter\" winners met for a UFC title.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/27/ufc-92-rashad-evans-vs-forrest-griffin-ultimate-fighter-winners-title-december-27-2008-mma-history/93388433007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/this-date-in-mma-rashad-evans-vs-forrest-griffin-tuf-winners-title-fight-1798495124490.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-27T19:00:41Z",
+      "author": "Matt Erickson"
+    },
+    {
+      "title": "Jason Jackson reacts to Ian Machado Garry’s public shoutout, hopes UFC comes calling: ‘I’m ready right now’",
+      "description": "Jason Jackson is ready for his shot to join the UFC roster",
+      "url": "https://www.mmafighting.com/ufc/527672/jason-jackson-reacts-to-ian-machado-garrys-public-shoutout-hopes-ufc-comes-calling-im-ready-right-now",
+      "image": "/fightonomics/agents/mma-news-updater/images/jason-jackson-reacts-to-ian-machado-garry-s-public-shoutout-hopes-ufc-comes-calling-i-m-ready-right-now-1798495124490.jpeg",
+      "source": "MMA Fighting",
+      "publishedAt": "2026-12-27T16:00:00Z",
+      "author": "Damon Martin"
+    },
+    {
+      "title": "UFC Vegas 125 officially adds three fights to Las Vegas card",
+      "description": "Three fights have been added to the first 2027 event at the Meta APEX.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/27/ufc-fight-night-297-officially-adds-three-fights-to-las-vegas-card/93385906007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-vegas-125-officially-adds-three-fights-to-las-vegas-card-1798495124491.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-27T14:01:36Z",
+      "author": "Matthew Wells"
+    },
+    {
+      "title": "MMA Fighting’s 2026 Breakthrough of the Year: Josh Hokit",
+      "description": "Josh Hokit is MMA Fighting’s breakout star of 2026",
+      "url": "https://www.mmafighting.com/ufc/527942/mma-fightings-2026-breakthrough-of-the-year-josh-hokit",
+      "image": "/fightonomics/agents/mma-news-updater/images/mma-fighting-s-2026-breakthrough-of-the-year-josh-hokit-1798495124491.jpeg",
+      "source": "MMA Fighting",
+      "publishedAt": "2026-12-27T14:00:00Z",
+      "author": "Alexander K. Lee"
+    },
+    {
+      "title": "Conor McGregor back on top as most drug-tested UFC fighter in 2026",
+      "description": "Conor McGregor’s comeback fight against Max Holloway was a complete disaster inside the cage, ending in a minute due to a knee injury suffered by “The Notorious” on the first jump kick attack of the evening. But McGregor can still enter 2027 with three record…",
+      "url": "https://www.mmamania.com/ufc-news/494347/conor-mcgregor-back-on-top-as-most-drug-tested-ufc-fighter-in-2026",
+      "image": "/fightonomics/agents/mma-news-updater/images/conor-mcgregor-back-on-top-as-most-drug-tested-ufc-fighter-in-2026-1798495124492.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-27T14:00:00Z",
+      "author": "Ryan Harkness"
+    },
+    {
+      "title": "UFC Cleveland’s Joe Pyfer fed up with constant negativity surrounding MMA – ‘I hate the sport as a whole’",
+      "description": "Joe Pyfer has fallen out of love with mixed martial arts (MMA). The No. 6-ranked Ultimate Fighting Championship (UFC) Middleweight contender returns to action against super prospect Bo Nickal in the main event of UFC Cleveland on Sat., Feb. 13, 2027, inside R…",
+      "url": "https://www.mmamania.com/latest-news/494310/ufc-clevelands-joe-pyfer-fed-up-with-constant-negativity-surrounding-mma-i-hate-the-sport-as-a-whole",
+      "image": "/fightonomics/agents/mma-news-updater/images/ufc-cleveland-s-joe-pyfer-fed-up-with-constant-negativity-surrounding-mma-i-hate-the-sport-as-a-whole-1798495124492.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-27T13:00:00Z",
+      "author": "Alexander Behunin"
+    },
+    {
       "title": "Cédric Doumbé Saw One Thing Inside The Ring After Knocking Out Jake Paul That Proved How Little Respect He Got",
       "description": "Cédric Doumbé says Jake Paul's face-off with KSI shows he was underestimated. See what Nakisa Bidarian and Cris Cyborg said about the scene after the knockou...",
       "url": "https://www.forbes.com/sites/brianmazique/2026/12/26/cdric-doumb-saw-one-thing-inside-the-ring-after-knocking-out-jake-paul-that-proved-how-little-respect-he-got/",
-      "image": "/fightonomics/agents/mma-news-updater/images/c-dric-doumb-saw-one-thing-inside-the-ring-after-knocking-out-jake-paul-that-proved-how-little-respect-he-got-1798435237936.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/c-dric-doumb-saw-one-thing-inside-the-ring-after-knocking-out-jake-paul-that-proved-how-little-respect-he-got-1798495124493.jpeg",
       "source": "Forbes",
       "publishedAt": "2026-12-27T01:39:29Z",
       "author": "Brian Mazique"
@@ -18,7 +81,7 @@
       "title": "Former UFC signee Ahmad Hassanzada convicted of sexually assaulting children",
       "description": "A fighter arrested weeks before his scheduled UFC debut on child sex crimes has been convicted.",
       "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/26/ufc-news-ahmad-hassanzada-assault-arrest/93383364007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/former-ufc-signee-ahmad-hassanzada-convicted-of-sexually-assaulting-children-1798435237937.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/former-ufc-signee-ahmad-hassanzada-convicted-of-sexually-assaulting-children-1798495124493.jpeg",
       "source": "USA Today",
       "publishedAt": "2026-12-26T22:30:35Z",
       "author": "Nolan King"
@@ -27,73 +90,10 @@
       "title": "Most Delayed KO Ever?",
       "description": "One of the most delayed knockouts you’ll ever see played out last night (Dec. 25, 2026) at ACA 211 from inside KSK Arena in St. Petersburg, Russia, as one MMA fighter collapsed in defeat after suffering a strike nobody saw. The holiday weekend limited combat …",
       "url": "https://www.mmamania.com/latest-news/494284/most-delayed-knockout-ever-mma-fighter-suffers-mystery-strike-before-toppling-to-the-canvas-untouched-video",
-      "image": "/fightonomics/agents/mma-news-updater/images/most-delayed-ko-ever-1798435237937.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/most-delayed-ko-ever-1798495124494.jpeg",
       "source": "MMA Mania",
       "publishedAt": "2026-12-26T22:00:00Z",
       "author": "Dan Hiergesell"
-    },
-    {
-      "title": "Jake Paul Walks Back Retirement Pledge After Knockout as KSI Says Their Fight Is Signed",
-      "description": "Jake Paul had promised to retire if he lost to Cédric Doumbé. Minutes after Doumbé knocked him out in Dubai, Paul turned to longtime rival KSI and asked, “Are you going to sign the contract?” “I will sign,” KSI replied. The British YouTuber and boxer said he’…",
-      "url": "https://wealthofgeeks.com/jake-paul-walks-back-retirement-pledge-after-knockout-as-ksi-says-their-fight-is-signed/",
-      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-walks-back-retirement-pledge-after-knockout-as-ksi-says-their-fight-is-signed-1798435237938.jpeg",
-      "source": "Wealthofgeeks.com",
-      "publishedAt": "2026-12-26T14:30:37Z",
-      "author": "Marija Mrakovic"
-    },
-    {
-      "title": "Changing of the guard: Every new UFC champion crowned in 2026",
-      "description": "The UFC title landscape has changed a lot over the past 12 months. Take a dive into the names and numbers.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/26/changing-of-the-guard-every-new-ufc-champion-crowned-2026/93354594007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/changing-of-the-guard-every-new-ufc-champion-crowned-in-2026-1798435237938.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-26T14:15:20Z",
-      "author": "Matthew Wells"
-    },
-    {
-      "title": "'That's not my place': Joe Rogan explains why he didn't push back on Josh Hokit's Michelle Obama comment",
-      "description": "Joe Rogan took plenty of heat in June for staying quiet when Josh Hokit used his post-fight interview at UFC Freedom 250 to call former first lady Michelle Obama “a man.” Six months later, Rogan says he still doesn’t think it was his job to step in. Hokit mad…",
-      "url": "https://awfulannouncing.com/ufc/joe-rogan-push-back-josh-hokit-michelle-obama-comment-not-my-place.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/that-s-not-my-place-joe-rogan-explains-why-he-didn-t-push-back-on-josh-hokit-s-michelle-obama-comment-1798435237939.jpeg",
-      "source": "Awful Announcing",
-      "publishedAt": "2026-12-26T01:00:50Z",
-      "author": "Kevin Harrish"
-    },
-    {
-      "title": "Top Five UFC/MMA ‘Knockouts Of The Year’ Of 2026",
-      "description": "Merry Christmas everyone! As the year winds down and the UFC layoff continues, it’s a perfect time to look back over the most eventful moments of 2026. In this case, we’re talking big picture. Top-to-bottom, what were the best and most memorable fight cards o…",
-      "url": "https://www.mmamania.com/ufc-news/493849/ufc-mma-best-events-of-the-year-2026-top-5-list",
-      "image": "/fightonomics/agents/mma-news-updater/images/top-five-ufc-mma-knockouts-of-the-year-of-2026-1798435237939.jpeg",
-      "source": "MMA Mania",
-      "publishedAt": "2026-12-26T01:00:00Z",
-      "author": "Andrew Richardson"
-    },
-    {
-      "title": "Jaden Ortega announces UFC debut fight",
-      "description": "Jaden Ortega lost on Dana White's Contender Series – but still earned a UFC contract.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/25/ufc-news-jaden-ortega-vs-jonny-parsons/93378577007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/jaden-ortega-announces-ufc-debut-fight-1798435237940.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-25T23:00:51Z",
-      "author": "Nolan King"
-    },
-    {
-      "title": "Jake Paul Issues Statement After KO Loss to Cedric Doumbe",
-      "description": "Jake Paul issued a statement after he was brutally knocked out in his boxing match against former PFL fighter Cedric Doumbe. The post Jake Paul Issues Statement After KO Loss to Cedric Doumbe appeared first on HEAVY.",
-      "url": "https://heavy.com/sports/ufc/jake-paul-issues-statement-cedric-doumbe/",
-      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-issues-statement-after-ko-loss-to-cedric-doumbe-1798435237940.jpeg",
-      "source": "Heavy.com",
-      "publishedAt": "2026-12-25T22:21:18Z",
-      "author": "Adam Martin"
-    },
-    {
-      "title": "2026 Year in Review Ki MMA is born",
-      "description": "Scott Coker is returning to the sport of MMA as Ki MMA. The new promotion is bringing a lot of the old Bellator crew back to bring back a vision of MMA that seems to have been lost with the UFC. A Coker promotion usually means a tournament and that is the cas…",
-      "url": "https://mmapayout.com/2026/12/25/2026-year-in-review-ki-mma-is-born/",
-      "image": null,
-      "source": "Mmapayout.com",
-      "publishedAt": "2026-12-25T21:58:21Z",
-      "author": "Jason Cruz"
     }
   ]
 }
