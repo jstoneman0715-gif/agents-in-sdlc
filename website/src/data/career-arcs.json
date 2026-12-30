@@ -1,15 +1,60 @@
 {
-  "lastUpdated": "2026-12-30T05:30:52.767Z",
+  "lastUpdated": "2026-12-30T19:02:56.747Z",
   "heroImages": {
     "fighters": [],
     "analytics": null
   },
   "articles": [
     {
+      "title": "2026 Year in Review – UFC gambling scandal",
+      "description": "A grand jury indicted James Krause, Darrick Minner, Jeffrey Molina and two bookmakers for an allege scheme to rig fights and place bets on them using insider information to place fraudulent wagers. A hearing in January will determine discovery and a trial for…",
+      "url": "https://mmapayout.com/2026/12/29/2026-year-in-review-ufc-gambling-scandal/",
+      "image": null,
+      "source": "Mmapayout.com",
+      "publishedAt": "2026-12-29T17:26:00Z",
+      "author": "Jason Cruz"
+    },
+    {
+      "title": "MMA Junkie's 2026 Newcomer of the Year: Damian Pinas",
+      "description": "No UFC debut fighter had the impact Damian Pinas did in 2026, making him MMA Junkie's Newcomer of the Year.",
+      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/29/ufc-newcomer-of-the-year-damian-pinas-2026/93251267007/",
+      "image": "/fightonomics/agents/mma-news-updater/images/mma-junkie-s-2026-newcomer-of-the-year-damian-pinas-1798657374157.jpeg",
+      "source": "USA Today",
+      "publishedAt": "2026-12-29T15:30:33Z",
+      "author": "Danny Segura"
+    },
+    {
+      "title": "Don’t believe his lies! Paul vs. KSI ‘fight is on’ despite Jake’s retirement talk",
+      "description": "Don’t believe all the hype surrounding Jake Paul’s suggested retirement from boxing, because he has a signed deal to fight KSI next. Paul is now on a two fight losing skid that includes getting his jaw broken in two places by Anthony Joshua last December and …",
+      "url": "https://www.mmamania.com/boxing/494477/dont-believe-his-lies-paul-vs-ksi-fight-is-on-despite-jakes-retirement-talk",
+      "image": "/fightonomics/agents/mma-news-updater/images/don-t-believe-his-lies-paul-vs-ksi-fight-is-on-despite-jake-s-retirement-talk-1798657374157.jpeg",
+      "source": "MMA Mania",
+      "publishedAt": "2026-12-29T13:10:07Z",
+      "author": "Ryan Harkness"
+    },
+    {
+      "title": "The 2026 MITHY Awards: MMA's best (and most serious) sendoff for the year that was",
+      "description": "From the \"TL;DR Moment Of the Year\" to \"Best Fighter To Be Cut For Being Boring,\"  Chuck Mindenhall crowns MMA's miscellany as only he can.",
+      "url": "https://sports.yahoo.com/mma/article/the-2026-mithy-awards-mmas-best-and-most-serious-sendoff-dana-white-alexander-volkanovski-islam-makhachev-justin-gaethje-120000986.html",
+      "image": "/fightonomics/agents/mma-news-updater/images/the-2026-mithy-awards-mma-s-best-and-most-serious-sendoff-for-the-year-that-was-1798657374158.jpeg",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "author": "Chuck Mindenhall"
+    },
+    {
+      "title": "Inside Nick Fuentes’ AmFest Coup — MAMA",
+      "description": "The Rave, the Rally, and the Afterparty",
+      "url": "https://mamathemagazine.com/inside-nick-fuentes-amfest-coup/",
+      "image": "/fightonomics/agents/mma-news-updater/images/inside-nick-fuentes-amfest-coup-mama-1798657374159.jpeg",
+      "source": "Mamathemagazine.com",
+      "publishedAt": "2026-12-29T05:47:02Z",
+      "author": "dkaluta"
+    },
+    {
       "title": "All The ONE Championship Fighters Who Won Main Roster Contracts This Year",
       "description": "Meet the 18 men and women who earned US$100,000 main roster contracts in 2026.",
       "url": "https://www.onefc.com/features/all-the-one-championship-fighters-who-won-main-roster-contracts-this-year/",
-      "image": "/fightonomics/agents/mma-news-updater/images/all-the-one-championship-fighters-who-won-main-roster-contracts-this-year-1798608649760.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/all-the-one-championship-fighters-who-won-main-roster-contracts-this-year-1798657374159.jpeg",
       "source": "Onefc.com",
       "publishedAt": "2026-12-29T05:14:53Z",
       "author": "Vijay Kumar"
@@ -18,7 +63,7 @@
       "title": "Midnight Mania! Batman Boots Bullet From Armenia",
       "description": "Bringing you the weird and wild from the world of MMA each and every weeknight!",
       "url": "https://www.mmamania.com/ufc-news/494432/even-arman-tsarukyan-believes-shara-bullet-went-too-far-in-chikadze-attack-he-doesnt-need-to-be-here",
-      "image": "/fightonomics/agents/mma-news-updater/images/midnight-mania-batman-boots-bullet-from-armenia-1798608649760.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/midnight-mania-batman-boots-bullet-from-armenia-1798657374160.jpeg",
       "source": "MMA Mania",
       "publishedAt": "2026-12-29T04:59:00Z",
       "author": "Andrew Richardson"
@@ -27,7 +72,7 @@
       "title": "Jake Paul contemplating his retirement from boxing",
       "description": "Jake Paul is weighing up his options, with retirement from boxing a real possibility.",
       "url": "https://sports.yahoo.com/boxing/articles/jake-paul-contemplating-retirement-boxing-030000052.html",
-      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-contemplating-his-retirement-from-boxing-1798608649760.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-contemplating-his-retirement-from-boxing-1798657374161.jpeg",
       "source": "Yahoo Entertainment",
       "publishedAt": "2026-12-29T03:00:00Z",
       "author": "Joshua Ryan"
@@ -36,7 +81,7 @@
       "title": "Khamzat Chimaev ranks Khabib & Fedor above Islam Makhachev in MMA tier list",
       "description": "Khamzat Chimaev placed Khabib Nurmagomedov and Fedor Emelianenko at the top of his fighter rankings during a recent tier-list exercise.",
       "url": "https://www.sherdog.com/news/news/Khamzat-Chimaev-ranks-Khabib-Fedor-above-Islam-Makhachev-in-MMA-tier-list-204143",
-      "image": "/fightonomics/agents/mma-news-updater/images/khamzat-chimaev-ranks-khabib-fedor-above-islam-makhachev-in-mma-tier-list-1798608649761.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/khamzat-chimaev-ranks-khabib-fedor-above-islam-makhachev-in-mma-tier-list-1798657374161.jpeg",
       "source": "Sherdog.com",
       "publishedAt": "2026-12-29T02:39:15Z",
       "author": "Sayan Nag"
@@ -45,55 +90,10 @@
       "title": "Jake Paul's Contract To Fight KSI Is Reportedly Signed, But 2 Straight Knockout Losses Have Him Asking If He Should Fight At All",
       "description": "Is Jake Paul retiring from boxing? See what he said in Dubai after the Cédric Doumbé knockout, where the KSI fight stands and why MVP may still need him in the ring.",
       "url": "https://www.forbes.com/sites/brianmazique/2026/12/28/jake-pauls-contract-to-fight-ksi-is-reportedly-signed-but-2-straight-knockout-losses-have-him-asking-if-he-should-fight-at-all/",
-      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-s-contract-to-fight-ksi-is-reportedly-signed-but-2-straight-knockout-losses-have-him-asking-if-he-should-fight-at-all-1798608649761.jpeg",
+      "image": "/fightonomics/agents/mma-news-updater/images/jake-paul-s-contract-to-fight-ksi-is-reportedly-signed-but-2-straight-knockout-losses-have-him-asking-if-he-should-fight-at-all-1798657374162.jpeg",
       "source": "Forbes",
       "publishedAt": "2026-12-29T01:59:12Z",
       "author": "Brian Mazique"
-    },
-    {
-      "title": "Joe Rogan stands by how he handled Josh Hokit's derogatory Michelle Obama comment",
-      "description": "As far as Joe Rogan is concerned, he handled Josh Hokit's derogatory comment about Michelle Obama the way he should've – by saying nothing.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/28/joe-rogan-defends-handling-josh-hokit-michelle-obama-remark-ufc-freedom-250-interview/93399397007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/joe-rogan-stands-by-how-he-handled-josh-hokit-s-derogatory-michelle-obama-comment-1798608649762.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-29T00:15:20Z",
-      "author": "Simon Samano"
-    },
-    {
-      "title": "Sherdog’s 2026 Entrance of the Year",
-      "description": "Justin Gaethje’s title fight against Ilia Topuria at UFC Freedom 250 felt special before either fighter entered the Octagon.",
-      "url": "https://www.sherdog.com/news/articles/Sherdogs-2026-Entrance-of-the-Year-204115",
-      "image": "/fightonomics/agents/mma-news-updater/images/sherdog-s-2026-entrance-of-the-year-1798608649762.jpeg",
-      "source": "Sherdog.com",
-      "publishedAt": "2026-12-29T00:12:08Z",
-      "author": "Tyler Treese"
-    },
-    {
-      "title": "MMA Junkie’s 2026 Under-the-Radar Fighter of the Year: Abdul Rakhman Yakhyaev",
-      "description": "An undefeated Chechen prospect with a slew of first-round finishes flew went more unheralded than he should have been in 2026.",
-      "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/28/under-radar-fighter-of-year-abdul-rakhman-yakhyaev-ufc-mma-2026-awards/93399101007/",
-      "image": "/fightonomics/agents/mma-news-updater/images/mma-junkie-s-2026-under-the-radar-fighter-of-the-year-abdul-rakhman-yakhyaev-1798608649763.jpeg",
-      "source": "USA Today",
-      "publishedAt": "2026-12-28T23:00:36Z",
-      "author": "Dan Tom"
-    },
-    {
-      "title": "Sherdog’s 2026 Knockout of the Year",
-      "description": "Fights aren’t fought on paper.",
-      "url": "https://www.sherdog.com/news/articles/Sherdogs-2026-Knockout-of-the-Year-204136",
-      "image": "/fightonomics/agents/mma-news-updater/images/sherdog-s-2026-knockout-of-the-year-1798608649763.jpeg",
-      "source": "Sherdog.com",
-      "publishedAt": "2026-12-28T21:39:34Z",
-      "author": "J.L. Kirven"
-    },
-    {
-      "title": "BKB vs. BKFC? Bare Knuckle Boxing CEO Talks Crossover Fights, BIG 2027 Plans, Britain Hart Signing & Mike Perry",
-      "description": "Could we get a Bare Knuckle Fighting Championship (BKFC) vs. Bare Knuckle Boxing (BKB) event one day? If it’s up […]",
-      "url": "https://sportsnaut.com/boxing/bkb-ceo-talks-bkfc-crossover-fights-2027-plans-britain-hart-mike-perry",
-      "image": "/fightonomics/agents/mma-news-updater/images/bkb-vs-bkfc-bare-knuckle-boxing-ceo-talks-crossover-fights-big-2027-plans-britain-hart-signing-mike-perry-1798608649764.jpeg",
-      "source": "Sportsnaut",
-      "publishedAt": "2026-12-28T17:36:07Z",
-      "author": "Jason Burgos"
     }
   ]
 }
